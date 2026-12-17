@@ -1,6 +1,6 @@
 # Privacy policy — working draft
 
-> **Not approved for publication or collection.** This template is a starting point only. Confirm the applicable privacy laws, the organization's legal status, the responsible organization/person, and all purposes before use. Obtain qualified privacy review.
+ > **Not approved for publication or collection.** This template is a starting point only. OIPC BC's 28 April 2026 Political Campaign Activity Guidance states that PIPA applies to the collection, use, and disclosure of personal information by political parties in British Columbia. Confirm the applicable privacy laws, the organization's legal status, the responsible organization/person, and all purposes before use. Obtain qualified privacy review. See `docs/compliance/legal-research-2026-12-17.md`.
 
 ## Organization and contact
 
