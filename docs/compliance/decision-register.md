@@ -33,4 +33,10 @@
 | D-008 | Approve non-election fiscal host/platform | Not approved | Platform terms and accounting/tax/legal review |
 | D-009 | Approve party name and visual identity | Proposed | Name/mark search and human decision |
 
+
+| D-010 | Treat Open Collective as a possible non-election ledger only; distinguish platform from fiscal host and review host eligibility separately | Evaluation only; no account or host selected | Official Open Collective documentation, host terms, Canadian accounting/tax/privacy/legal review |
+| D-011 | Use FSA for schema validation and deterministic read-only assembly planning | Implemented in draft PRs; no executor or operational mutation enabled | Human review of FSA PR #1582 and NDGLSP PR #2 |
+| D-012 | Treat the seven levels as an organizing taxonomy adapted to local law, not a universal Canadian government hierarchy | Adopted as a drafting constraint; final structure open | Jurisdiction-by-jurisdiction official-source matrix |
+| D-013 | Keep personal member/elector/donor information out of Git and development fixtures | Current project safeguard | Privacy impact assessment and approved secure system before any future collection |
+
 No automated process may change a row to approved.
