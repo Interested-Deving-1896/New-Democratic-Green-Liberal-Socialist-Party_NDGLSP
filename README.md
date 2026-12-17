@@ -1,0 +1,66 @@
+# New Democratic Green Liberal Socialist Party (NDGLSP)
+
+A developing, member-governed Canadian political and civic organization blueprint.
+
+> Democracy at the base. Green in the bones. Public in the frame. Community in the soil.
+
+## Purpose
+
+This repository develops the NDGLSP founding discussion into a transparent, modular project: governance drafts, a four-layer policy framework, a multi-level organizing model, a British Columbia local-organizing pilot, and open financial-accountability infrastructure.
+
+The repository is a working proposal. It does **not** establish a registered political party, elector organization, legal entity, or authority to solicit or spend regulated political contributions.
+
+## Founding framework
+
+The project is organized around four mutually reinforcing layers:
+
+1. **Democratic bedrock** — member accountability, participatory decision-making, transparent budgets, proportional representation, and meaningful recall/review mechanisms.
+2. **Eco/green and health foundation** — ecological limits, biodiversity and watershed protection, preventive public health, universal healthcare and pharmacare aspirations.
+3. **Liberal public frame** — civil liberties, rebuilding strategic public assets through accountable public institutions, and strong labour rights and unionization.
+4. **Socialist community ecosystem** — worker cooperatives, community land trusts, non-market housing, public services, mutual aid, and locally rooted wealth-building.
+
+## Proposed organizational levels
+
+The source blueprint describes seven organizing levels, adapted to the jurisdictional structures that actually exist:
+
+- Federal
+- Provincial and territorial
+- Regional / upper-tier
+- County (where applicable)
+- Municipal
+- District / special-purpose board (where applicable)
+- Township / local community
+
+Not every province uses every tier or permits a party-branded organization at every tier. Local structures must be adapted to each jurisdiction's laws.
+
+## Repository map
+
+- `docs/blueprint.md` — source-derived overview and design principles.
+- `docs/governance/constitution-draft.md` — constitutional and bylaw working draft.
+- `docs/policy/platform.md` — seven-level policy framework.
+- `docs/organization/architecture.md` — branch model and subsidiarity.
+- `docs/bc-pilot/launch-plan.md` — proposed BC local elector-organization pilot.
+- `docs/privacy/pipa-policy-draft.md` — privacy-policy working draft; not ready for use until reviewed.
+- `docs/finance/open-collective.md` — Open Collective and financial-separation design.
+- `docs/compliance/validation-register.md` — legal and factual claims requiring verification.
+- `CONTRIBUTING.md` — contribution and review expectations.
+
+## Status and safeguards
+
+- All constitutional, policy, registration, privacy, and finance materials are drafts.
+- Legal requirements, forms, thresholds, deadlines, eligibility rules, and jurisdictional powers must be checked against current official sources before action.
+- Do not collect membership data, donations, or elector declarations using draft forms or infrastructure.
+- Keep regulated campaign funds and non-election community funds operationally and legally separate. Do not route campaign contributions or campaign expenses through a general-purpose crowdfunding or fiscal-hosting platform unless the responsible regulator and qualified counsel confirm the arrangement is lawful.
+- No candidate endorsement, registration filing, public fundraising, spending, or legal incorporation is authorized by this repository.
+
+## Source
+
+The initial design is based on the uploaded Markdown export of a Gemini discussion supplied for this project, including its four-layer stack, seven-level architecture, constitution/platform/registration outline, BC pilot concept, membership/privacy drafts, and Open Collective proposal. The original shared discussion is linked here: https://share.gemini.google/fLBK8ATW9mjf
+
+## How to help
+
+Start with the open questions in `docs/compliance/validation-register.md`. Contributions should identify whether a statement is a source-derived proposal, a researched fact, or an implementation decision. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Disclaimer
+
+This repository is organizational research and drafting material, not legal, financial, tax, privacy, or electoral advice. Obtain qualified advice and written confirmation from the relevant electoral authority before relying on any proposed structure or procedure.
