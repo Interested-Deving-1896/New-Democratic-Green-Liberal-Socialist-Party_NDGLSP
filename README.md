@@ -61,6 +61,20 @@ The initial design is based on the uploaded Markdown export of a Gemini discussi
 
 Start with the open questions in `docs/compliance/validation-register.md`. Contributions should identify whether a statement is a source-derived proposal, a researched fact, or an implementation decision. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## FSA-assisted development
+
+Fork-Sync-All (FSA) is being used as the repository engineering and automation layer, following the manifest, schema, fail-closed validation, read-only planning, and CI pattern used for Canada Government Engine.
+
+- `config/fsa-project-profile.yml` — NDGLSP's machine-readable FSA project profile.
+- `schemas/ndglsp-project-profile.schema.json` — profile contract.
+- `scripts/validate_project_profile.py` and `tests/test_project_profile.py` — fail-closed validation and regression tests.
+- `.github/workflows/validate-ndglsp-profile.yml` — read-only pull-request/push checks.
+- `docs/automation/fork-sync-all-integration.md` — automation boundary and safeguards.
+- `docs/roadmap.md` — staged end-to-end workstreams.
+- `docs/compliance/decision-register.md` — source, evidence, and human decision status.
+
+FSA can validate and plan repository work; it cannot adopt policy, register an organization, collect personal information, process campaign funds, or make candidate/financial/legal decisions. See the integration document for the full boundary.
+
 ## Disclaimer
 
 This repository is organizational research and drafting material, not legal, financial, tax, privacy, or electoral advice. Obtain qualified advice and written confirmation from the relevant electoral authority before relying on any proposed structure or procedure.
