@@ -1,0 +1,57 @@
+# NDGLSP development roadmap
+
+> All items below are project work proposals. No constitutional text, platform plank, legal structure, or launch plan is adopted by this roadmap.
+
+## Workstream 1 — source of truth and decisions
+- Preserve the uploaded Gemini discussion as the founding source.
+- Maintain a terminology map and source-to-document traceability.
+- Record every material amendment with rationale, reviewer, date, and status.
+- Separate source-derived proposals, independently verified facts, options, and approved decisions.
+
+## Workstream 2 — governance and constitution
+- Refine the four-layer stack and seven-level organizing model.
+- Define branch creation, recognition, delegation, representation, and dispute resolution.
+- Resolve membership categories and voting eligibility without conflating internal membership with statutory elector declarations.
+- Design fair petition, referendum, confidence, appeal, and conflict-of-interest processes.
+- Keep numerical thresholds from the source as unratified options until deliberated.
+
+## Workstream 3 — jurisdiction and legal validation
+- Build separate federal, provincial/territorial, and local legal matrices.
+- Verify current Elections Canada and provincial/territorial electoral authority requirements.
+- For any BC pilot, identify the exact local authority and legal form before relying on local elector-organization rules.
+- Validate party name, corporate structure, financial-agent roles, contribution/expense rules, reporting, and privacy obligations.
+- Record primary-source URL, version/effective date, checked date, exact claim, jurisdiction, and reviewer.
+
+## Workstream 4 — policy platform
+- Expand each of the four layers into policy proposals.
+- Assign each proposal to the government level that actually has authority.
+- Add costing, implementation options, distributional and environmental impact, labour implications, measurable outcomes, and trade-offs.
+- Do not present proposals as adopted platform commitments.
+
+## Workstream 5 — BC pilot feasibility
+- Compare candidate local jurisdictions and applicable legal pathways.
+- Verify all membership/elector thresholds, forms, deadlines, official roles, contribution rules, and disclosure duties against current Elections BC materials and legislation.
+- Treat the source's 50-member and 75-person figures as unverified research leads.
+- Do not collect signups or personal information while the legal and privacy gates remain unresolved.
+
+## Workstream 6 — privacy and data governance
+- Complete a privacy impact assessment before selecting any membership, CRM, survey, mailing, or payment system.
+- Define data controller roles, purpose limitation, consent, retention, access, security, breach response, and service-provider review.
+- Use synthetic fixtures only in development and tests.
+- Keep all personal membership and donor records out of this public repository.
+
+## Workstream 7 — non-election finance
+- Evaluate Open Collective and alternatives for non-election community projects only.
+- Verify terms, fiscal-host arrangements, fees, tax/accounting implications, and Canadian availability.
+- Keep statutory campaign funds, contributions, expenses, accounts, and filings segregated under the legally responsible financial officer.
+- Do not process funds through repository automation.
+
+## Workstream 8 — digital infrastructure and accessibility
+- Define a public website, accessible documentation, bilingual/localization approach, issue and proposal intake, and transparent decision records.
+- Design any future member platform only after privacy, legal, threat-model, and governance review.
+- Require accessibility testing, security review, backups, and incident response.
+
+## Workstream 9 — founding and launch readiness
+- Prepare founding-group review materials, draft communications, decision records, and a public FAQ.
+- Require documented approval of governance, privacy, legal, finance, and communications gates.
+- Do not claim registration, official status, electoral eligibility, or government affiliation unless verified and authorized.
