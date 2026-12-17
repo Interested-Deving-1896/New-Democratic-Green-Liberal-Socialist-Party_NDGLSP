@@ -16,6 +16,18 @@
 - Keep numerical thresholds from the source as unratified options until deliberated.
 
 ## Workstream 3 — jurisdiction and legal validation
+- Use `docs/organization/jurisdiction-matrix-template.md` to map each province/territory and exact local authority.
+- Distinguish internal chapters, incorporated associations, registered parties, electoral district associations, elector organizations, and candidate committees.
+- Keep Indigenous governments and rights-holders outside the party's proposed branch hierarchy and respect their distinct status.
+- Record source versions, effective dates, checked dates, and independent review for every legal claim.
+
+## Workstream 3A — governance operating model
+- Use `docs/governance/operating-model.md` to define decision classes, member rights, meeting procedures, delegated authority, conflicts, due process, and appeals.
+- Treat source-proposed petition and referendum thresholds as options pending member deliberation.
+
+## Workstream 3B — policy development controls
+- Use `docs/policy/proposal-template.md` for jurisdiction, evidence, cost, alternatives, trade-offs, implementation, and measurable outcomes.
+- Require all four-layer review notes and record dissent and uncertainty.
 - Build separate federal, provincial/territorial, and local legal matrices.
 - Verify current Elections Canada and provincial/territorial electoral authority requirements.
 - For any BC pilot, identify the exact local authority and legal form before relying on local elector-organization rules.
@@ -52,6 +64,11 @@
 - Require accessibility testing, security review, backups, and incident response.
 
 ## Workstream 9 — founding and launch readiness
+- Use `docs/compliance/readiness-gates.md` as the required staged approval model.
+- Keep repository CI and FSA planning read-only; legal filings, financial operations, data collection, and public launch require separate human authorization.
+- Use `docs/digital/architecture.md` to define security, privacy, accessibility, and public/private data boundaries before selecting services.
+
+## Workstream 9A — founding and launch readiness
 - Prepare founding-group review materials, draft communications, decision records, and a public FAQ.
 - Require documented approval of governance, privacy, legal, finance, and communications gates.
 - Do not claim registration, official status, electoral eligibility, or government affiliation unless verified and authorized.
