@@ -39,6 +39,11 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `docs/governance/constitution-draft.md` — constitutional and bylaw working draft.
 - `docs/policy/platform.md` — seven-level policy framework.
 - `docs/organization/architecture.md` — branch model and subsidiarity.
+- `docs/organization/jurisdiction-matrix-template.md` — jurisdiction-by-jurisdiction research worksheet.
+- `docs/governance/operating-model.md` — proposed member governance and due-process model.
+- `docs/policy/proposal-template.md` — reusable four-layer policy proposal and impact template.
+- `docs/compliance/readiness-gates.md` — staged founding, legal, privacy, finance, and launch gates.
+- `docs/digital/architecture.md` — public, membership, finance, and security boundaries.
 - `docs/bc-pilot/launch-plan.md` — proposed BC local elector-organization pilot.
 - `docs/privacy/pipa-policy-draft.md` — privacy-policy working draft; not ready for use until reviewed.
 - `docs/finance/open-collective.md` — Open Collective and financial-separation design.
