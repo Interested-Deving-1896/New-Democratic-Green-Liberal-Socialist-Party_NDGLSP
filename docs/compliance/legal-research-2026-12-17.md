@@ -17,7 +17,7 @@ The current Elections Canada checklist describes a three-stage process: applicat
 
 The checklist also describes ongoing eligible-party obligations, including annual registry confirmation and triennial membership declarations. The exact current deadlines, forms, statutory requirements, and transition to registered status must be checked against the current Canada Elections Act and Elections Canada's live guidance before action.
 
-**Important source-status caution:** the March 2026 Political Financing Handbook located during this review explicitly says it is archived and no longer in effect; Elections Canada's registry page says handbooks are being updated to reflect recently passed legislation. Do not rely on that archived handbook as current authority. Use the live checklist, current Act, current forms, and Elections Canada confirmation.
+**Source-status correction (18 December 2026):** the live Elections Canada registration checklist currently links to and refers users to the Political Financing Handbook. The earlier statement that the March 2026 handbook was archived and no longer in effect is not supported by the live checklist and should not be repeated without confirming the current handbook status directly with Elections Canada. Use the live checklist, current consolidated Canada Elections Act, current forms, and direct Elections Canada confirmation. See the 18 December 2026 addendum for the subsequently identified federal privacy provisions in sections 446.2–446.7.
 
 Sources:
 - https://www.elections.ca/content.aspx?dir=pol%2Freg%2Fcckl&document=index&lang=e&section=pol
@@ -50,7 +50,7 @@ Sources:
 
 ## 3. British Columbia privacy — OIPC and PIPA
 
-The BC Office of the Information and Privacy Commissioner (OIPC) lists its *Political Campaign Activity Guidance*, dated 28 April 2026. Its summary states that BC's Personal Information Protection Act (PIPA) applies to collection, use, and disclosure of personal information by political parties in British Columbia.
+The BC Office of the Information and Privacy Commissioner (OIPC) lists its *Political Campaign Activity Guidance*, dated April 2026. It states that PIPA governs political organizations' collection, use, and disclosure of personal information in BC, including federal political organizations operating in BC. This guidance predates the federal Canada Elections Act amendments adding sections 446.2–446.7 in 2026. Read it together with the 18 December 2026 addendum: section 446.4 now creates a scoped federal rule concerning when provincial or territorial privacy legislation can be required of eligible or registered federal parties and covered persons acting in the specified electoral capacity. The interaction and scope for separate affiliates, BC elector organizations, and non-electoral activity require legal advice; neither source should be applied categorically without that analysis.
 
 The guidance describes privacy-management practices including a transparent privacy policy, reasonable security arrangements, personal-information inventory, risk assessments, training for employees and volunteers, retention limits, secure destruction, access-control auditing, role-based access, and service-provider safeguards.
 
@@ -71,4 +71,4 @@ Sources:
 6. Continue separate research for each province/territory and each local authority; BC local rules do not establish a Canada-wide branch-registration model.
 7. Treat the federal checklist as a first-pass current official source, but verify all details against the current Canada Elections Act and current Elections Canada forms because the handbook registry reports recent legislative updates.
 
-**Checked:** 17 December 2026. **Reviewer:** research draft; independent legal/privacy review outstanding.
+**Original snapshot checked:** 17 December 2026. **Correction/addendum:** 18 December 2026; see `legal-research-addendum-2026-12-18.md`. **Reviewer:** research draft; independent legal/privacy review outstanding.
