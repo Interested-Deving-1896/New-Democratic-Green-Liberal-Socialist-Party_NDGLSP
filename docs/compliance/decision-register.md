@@ -41,4 +41,6 @@
 
 | D-014 | Apply the current Canada Elections Act political-party privacy provisions and assess their interaction with BC PIPA entity-by-entity and activity-by-activity | Research updated 18 December 2026; counsel review outstanding | Current Canada Elections Act ss. 446.2–446.7, OIPC BC April 2026 guidance, Elections Canada, and qualified counsel |
 
+| D-015 | Use a preliminary constitutional authority map to screen policy proposals and preserve source-proposed membership/democracy thresholds as unratified options | Drafted 18 December 2026; policy research and member deliberation outstanding | Constitution Act, 1867 ss. 91, 92 and 92A; proposal-specific legislation; founding-group decisions |
+
 No automated process may change a row to approved.
