@@ -1,6 +1,6 @@
 # Privacy policy — working draft
 
-> **Not approved for publication or collection.** This template is a starting point only. OIPC BC's 28 April 2026 Political Campaign Activity Guidance states that PIPA applies to the collection, use, and disclosure of personal information by political parties in British Columbia. Confirm the applicable privacy laws, the organization's legal status, the responsible organization/person, and all purposes before use. Obtain qualified privacy review. See `docs/compliance/legal-research-2026-12-17.md`.
+> **Not approved for publication or collection.** This template is a starting point only, not a compliant policy. OIPC BC's April 2026 Political Campaign Activity Guidance discusses PIPA's application to political organizations in BC, including federal political organizations operating in BC. The Canada Elections Act was subsequently amended in 2026 to add sections 446.2–446.7, including a scoped rule in section 446.4 about provincial/territorial privacy statutes for eligible and registered federal parties and covered actors in specified electoral activity. The applicable regime may differ by entity and activity. Obtain qualified legal/privacy advice before adapting or publishing this draft. See `docs/compliance/legal-research-addendum-2026-12-18.md` and `docs/compliance/legal-research-2026-12-17.md`.
 
 ## Organization and contact
 
@@ -44,6 +44,10 @@ Provide a process to request access and correction. Adopt a retention schedule t
 ## 6. Security and incident response
 
 Use role-based access, multi-factor authentication, encryption in transit and at rest where feasible, secure backups, device protections, access logs, and prompt revocation when roles change. Maintain an incident-response plan covering containment, assessment, notification, documentation, and regulator engagement where required.
+
+### Federal eligible/registered party policy requirements — not yet implemented
+
+If this policy is ever used by a federal eligible or registered party, it must be reviewed against Canada Elections Act sections 446.2–446.7. Among other statutory content, that regime requires a bilingual plain-language public policy, an identified privacy officer, descriptions of personal-information activities and training, proportionate safeguards, breach response and qualifying individual notice, equivalent protection for transferred information, annual privacy-officer/delegate participation in the Chief Electoral Officer's privacy meeting, and specified prohibitions. This draft does not yet establish those requirements as operational controls.
 
 ## 7. Service providers and cross-border processing
 
