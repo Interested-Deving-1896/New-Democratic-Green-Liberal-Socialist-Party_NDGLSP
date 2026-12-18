@@ -20,6 +20,7 @@
 - Distinguish internal chapters, incorporated associations, registered parties, electoral district associations, elector organizations, and candidate committees.
 - Keep Indigenous governments and rights-holders outside the party's proposed branch hierarchy and respect their distinct status.
 - Record source versions, effective dates, checked dates, and independent review for every legal claim.
+- Incorporate the 18 December 2026 federal/BC legal research addendum, especially the Canada Elections Act sections 446.2–446.7 privacy regime and its scoped interaction with BC privacy law; obtain counsel review before relying on it.
 
 ## Workstream 3A — governance operating model
 - Use `docs/governance/operating-model.md` to define decision classes, member rights, meeting procedures, delegated authority, conflicts, due process, and appeals.
