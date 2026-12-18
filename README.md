@@ -42,12 +42,14 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `docs/organization/jurisdiction-matrix-template.md` — jurisdiction-by-jurisdiction research worksheet.
 - `docs/governance/operating-model.md` — proposed member governance and due-process model.
 - `docs/policy/proposal-template.md` — reusable four-layer policy proposal and impact template.
+- `docs/policy/constitutional-authority-map.md` — preliminary federal/provincial/local authority screen and proposal register.
 - `docs/compliance/readiness-gates.md` — staged founding, legal, privacy, finance, and launch gates.
 - `docs/digital/architecture.md` — public, membership, finance, and security boundaries.
 - `docs/bc-pilot/launch-plan.md` — proposed BC local elector-organization pilot.
 - `docs/privacy/pipa-policy-draft.md` — privacy-policy working draft; not ready for use until reviewed.
 - `docs/finance/open-collective.md` — Open Collective and financial-separation design.
 - `docs/compliance/validation-register.md` — legal and factual claims requiring verification.
+- `docs/compliance/legal-research-2026-12-17.md` and `docs/compliance/legal-research-addendum-2026-12-18.md` — dated federal/BC official-source research, including the 2026 federal political-party privacy provisions.
 - `CONTRIBUTING.md` — contribution and review expectations.
 
 ## Status and safeguards
