@@ -43,7 +43,7 @@
 ## Workstream 5 — BC pilot feasibility
 - Compare candidate local jurisdictions and applicable legal pathways.
 - Verify all membership/elector thresholds, forms, deadlines, official roles, contribution rules, and disclosure duties against current Elections BC materials and legislation.
-- Treat the source's 50-member and 75-person figures as unverified research leads.
+- The reviewed Elections BC overview supports a minimum of 50 members in each jurisdiction for elector-organization registration; recheck the current guide and exact local route before relying on it. Treat the source's 75-person figure as an optional planning buffer, not a statutory requirement identified in the reviewed sources. See `docs/compliance/legal-research-2026-12-17.md`.
 - Do not collect signups or personal information while the legal and privacy gates remain unresolved.
 
 ## Workstream 6 — privacy and data governance
