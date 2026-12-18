@@ -28,6 +28,7 @@
 
 ## Workstream 3B — policy development controls
 - Use `docs/policy/proposal-template.md` for jurisdiction, evidence, cost, alternatives, trade-offs, implementation, and measurable outcomes.
+- Use `docs/policy/constitutional-authority-map.md` as a preliminary federal/provincial/local authority screen; its entries are research leads, not final legal determinations.
 - Require all four-layer review notes and record dissent and uncertainty.
 - Build separate federal, provincial/territorial, and local legal matrices.
 - Verify current Elections Canada and provincial/territorial electoral authority requirements.
