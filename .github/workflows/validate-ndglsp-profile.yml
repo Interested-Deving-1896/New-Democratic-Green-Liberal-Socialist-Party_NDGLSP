@@ -25,8 +25,8 @@ jobs:
     name: Validate FSA project profile
     runs-on: ubuntu-latest
     steps:
-      # This repository uses SHA-256 Git object IDs; fetch the exact source archive
-      # rather than relying on the runner's SHA-1 Git checkout implementation.
+      # Validate the exact pull-request head commit, not GitHub's synthetic
+      # pull-request merge ref, so the tested source matches the proposed changes.
       - name: Download exact source archive
         env:
           SOURCE_REPOSITORY: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
