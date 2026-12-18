@@ -39,4 +39,6 @@
 | D-012 | Treat the seven levels as an organizing taxonomy adapted to local law, not a universal Canadian government hierarchy | Adopted as a drafting constraint; final structure open | Jurisdiction-by-jurisdiction official-source matrix |
 | D-013 | Keep personal member/elector/donor information out of Git and development fixtures | Current project safeguard | Privacy impact assessment and approved secure system before any future collection |
 
+| D-014 | Apply the current Canada Elections Act political-party privacy provisions and assess their interaction with BC PIPA entity-by-entity and activity-by-activity | Research updated 18 December 2026; counsel review outstanding | Current Canada Elections Act ss. 446.2–446.7, OIPC BC April 2026 guidance, Elections Canada, and qualified counsel |
+
 No automated process may change a row to approved.
