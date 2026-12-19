@@ -16,7 +16,7 @@
 - No party or elector organization registration is represented as completed.
 - No legal threshold, form, deadline, contribution rule, or privacy-law conclusion is validated by the Gemini discussion alone.
 - The source's membership-age and petition/vote thresholds are design options requiring member deliberation and legal review.
-- The source's BC pilot membership threshold, recruitment buffer, forms, contribution limits, and disclosure timing remain unverified.
+- The BC elector-organization threshold is verified in LECFA s. 30.07(1)(b) and s. 30.07(4)(a): at least 50 electors who are members in each jurisdiction sought. The source's 75-person buffer remains an optional planning proposal; the source's E2–E6 form reference remains unconfirmed. Current forms, contribution limits, and filing deadlines must be rechecked before any future activity.
 - The source's Open Collective proposal is limited to a possible non-election community-finance use case pending terms, accounting, tax, privacy, and legal review.
 
 ## Decision log
@@ -42,5 +42,7 @@
 | D-014 | Apply the current Canada Elections Act political-party privacy provisions and assess their interaction with BC PIPA entity-by-entity and activity-by-activity | Research updated 18 December 2026; counsel review outstanding | Current Canada Elections Act ss. 446.2–446.7, OIPC BC April 2026 guidance, Elections Canada, and qualified counsel |
 
 | D-015 | Use a preliminary constitutional authority map to screen policy proposals and preserve source-proposed membership/democracy thresholds as unratified options | Drafted 18 December 2026; policy research and member deliberation outstanding | Constitution Act, 1867 ss. 91, 92 and 92A; proposal-specific legislation; founding-group decisions |
+
+| D-016 | Map British Columbia's public local-election jurisdictions separately from internal party tiers, and correct the LECFA 50-member citation to s. 30.07 rather than s. 18 | Research updated 18 December 2026; exact pilot jurisdiction and entity form not selected | Current LECFA ss. 1, 5, 19–21 and 30.06–30.12; Community Charter; Local Government Act; Societies Act; Elections BC and qualified counsel |
 
 No automated process may change a row to approved.
