@@ -41,14 +41,19 @@ Key points for the research record:
 The current Elections BC overview and the Local Elections Campaign Financing Act (LECFA) support the following limited findings for a proposed BC elector organization:
 
 - An elector organization must register before sponsoring election advertising or incurring election expenses; the Elections BC overview also states registration must precede endorsing candidates or receiving campaign contributions.
-- LECFA section 18 requires a membership of at least 50 electors of the jurisdiction for which the organization seeks to endorse a candidate, at the relevant declaration point.
-- The organization must have a financial agent under section 19, a campaign account under section 20, and at least two responsible principal officials under section 21.
+- **Correction to the earlier draft of this addendum:** the 50-elector membership threshold is in LECFA s. 30.07(1)(b), with the corresponding signed declaration in s. 30.07(4)(a). It is **not** in s. 18. Section 18 concerns a candidate campaign account.
+- The organization must have a financial agent under s. 19, a campaign account for each election campaign where required under s. 20, and at least two responsible principal officials under s. 21.
+- Section 30.06 requires registration before endorsing a candidate, accepting a campaign contribution, entering a campaign-financing arrangement, or incurring an election expense. Section 30.07(2) lists application information, including intended jurisdictions, officials, financial-agent and bank-account information, and an assets/liabilities statement.
+- LECFA s. 5(2) treats campaigning in each jurisdiction as a separate election campaign when an elector organization intends to endorse in more than one jurisdiction at the same time. The exact multi-jurisdiction structure and accounting implications require Elections BC confirmation.
 - The Elections BC registration guide's self-screening list and application forms are 4461 (Authorization), 4462 (Administration), 4463 (Account Information), 4464 (Financial Agent Appointment), and 4465 (Statement of Assets and Liabilities). Verify the currently posted guide and form versions before use.
 - The financial agent is responsible for statutory financing compliance. LECFA sections 19–20 govern appointment and campaign accounts. Elections BC's overview describes eligible contributor restrictions and reporting deadlines; exact limits and current filing requirements must be checked for the relevant election and date.
 
 **Do not infer that a federal party registration automatically registers a BC elector organization.** These are distinct statutory regimes, authorities, entities, and purposes. A federal party, an internal BC chapter, an incorporated society, an elector organization, and a candidate campaign must not be treated as one legal or financial person merely because they share a name or affiliation.
 
+**Detailed BC mapping:** see `docs/compliance/bc-jurisdiction-and-entity-research-2026-12-18.md` for the local-authority map, separate society pathway, election-administration split, timing, and privacy implications.
+
 **Sources**
+- LECFA, ss. 5, 18–21 and 30.06–30.12: https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/14018
 - Elections BC, Elector Organizations: https://www3.elections.bc.ca/local-elections/elector-organizations/
 - Elections BC, Guide to Elector Organization Registration: https://elections.bc.ca/docs/lecfa/4460-elector-organization-registration-guide.pdf
 - BC Local Elections Campaign Financing Act: https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/14018
