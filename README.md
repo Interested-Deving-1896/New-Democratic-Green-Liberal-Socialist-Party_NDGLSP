@@ -39,10 +39,19 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `docs/governance/constitution-draft.md` — constitutional and bylaw working draft.
 - `docs/policy/platform.md` — seven-level policy framework.
 - `docs/organization/architecture.md` — branch model and subsidiarity.
+- `docs/organization/jurisdiction-matrix-template.md` — jurisdiction-by-jurisdiction research worksheet.
+- `docs/governance/operating-model.md` — proposed member governance and due-process model.
+- `docs/policy/proposal-template.md` — reusable four-layer policy proposal and impact template.
+- `docs/policy/constitutional-authority-map.md` — preliminary federal/provincial/local authority screen and proposal register.
+- `docs/compliance/readiness-gates.md` — staged founding, legal, privacy, finance, and launch gates.
+- `docs/digital/architecture.md` — public, membership, finance, and security boundaries.
 - `docs/bc-pilot/launch-plan.md` — proposed BC local elector-organization pilot.
 - `docs/privacy/pipa-policy-draft.md` — privacy-policy working draft; not ready for use until reviewed.
 - `docs/finance/open-collective.md` — Open Collective and financial-separation design.
 - `docs/compliance/validation-register.md` — legal and factual claims requiring verification.
+- `docs/compliance/decision-register.md` — evidence classes, unresolved questions, and human decision log.
+- `docs/compliance/legal-research-2026-12-17.md` and `docs/compliance/legal-research-addendum-2026-12-18.md` — dated federal/BC official-source research, including the 2026 federal political-party privacy provisions.
+- `docs/compliance/bc-jurisdiction-and-entity-research-2026-12-18.md` — BC local-authority mapping, elector-organization statutory pathway, separate society route, privacy implications, and 2026 election timing.
 - `CONTRIBUTING.md` — contribution and review expectations.
 
 ## Status and safeguards
@@ -60,6 +69,20 @@ The initial design is based on the uploaded Markdown export of a Gemini discussi
 ## How to help
 
 Start with the open questions in `docs/compliance/validation-register.md`. Contributions should identify whether a statement is a source-derived proposal, a researched fact, or an implementation decision. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## FSA-assisted development
+
+Fork-Sync-All (FSA) is being used as the repository engineering and automation layer, following the manifest, schema, fail-closed validation, read-only planning, and CI pattern used for Canada Government Engine.
+
+- `config/fsa-project-profile.yml` — NDGLSP's machine-readable FSA project profile.
+- `schemas/ndglsp-project-profile.schema.json` — profile contract.
+- `scripts/validate_project_profile.py` and `tests/test_project_profile.py` — fail-closed validation and regression tests.
+- `.github/workflows/validate-ndglsp-profile.yml` — read-only pull-request/push checks.
+- `docs/automation/fork-sync-all-integration.md` — automation boundary and safeguards.
+- `docs/roadmap.md` — staged end-to-end workstreams.
+- `docs/compliance/decision-register.md` — source, evidence, and human decision status.
+
+FSA can validate and plan repository work; it cannot adopt policy, register an organization, collect personal information, process campaign funds, or make candidate/financial/legal decisions. See the integration document for the full boundary.
 
 ## Disclaimer
 

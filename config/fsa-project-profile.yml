@@ -1,0 +1,63 @@
+# FSA-assisted project profile. This is a planning contract, not party authorization.
+schema_version: 1
+project:
+  id: ndglsp
+  name: New Democratic Green Liberal Socialist Party
+  repository: Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP
+  source_basis: Uploaded Gemini Discussion Markdown and linked discussion
+  status: draft
+  visibility: public
+governance_model:
+  organizing_levels:
+    - federal
+    - provincial_territorial
+    - regional
+    - county
+    - municipal
+    - district
+    - township
+  ideological_stack:
+    - democratic_bedrock
+    - eco_green_skeleton
+    - liberal_public_frame
+    - socialist_community_ecosystem
+  subsidiarity: inverted
+workstreams:
+  - id: source-and-decisions
+    status: drafting
+    human_review_required: true
+  - id: governance-and-constitution
+    status: proposed
+    human_review_required: true
+  - id: jurisdiction-mapping
+    status: proposed
+    human_review_required: true
+  - id: policy-platform
+    status: proposed
+    human_review_required: true
+  - id: legal-validation
+    status: research
+    human_review_required: true
+  - id: bc-local-pilot
+    status: proposed
+    human_review_required: true
+  - id: privacy-and-data-governance
+    status: proposed
+    human_review_required: true
+  - id: non-election-finance
+    status: proposed
+    human_review_required: true
+  - id: digital-infrastructure-and-accessibility
+    status: proposed
+    human_review_required: true
+  - id: launch-readiness
+    status: proposed
+    human_review_required: true
+safeguards:
+  no_membership_data: true
+  no_donor_data: true
+  no_campaign_finance: true
+  no_candidate_endorsement: true
+  no_legal_registration: true
+  no_automatic_merge: true
+  read_only_planning: true

@@ -1,0 +1,48 @@
+# Source and decision register
+
+## Evidence classes
+
+| Class | Meaning | Permitted use |
+|---|---|---|
+| Source proposal | Wording or idea from the uploaded Gemini discussion | Preserve and attribute; not proof of law or adoption |
+| Verified fact | Supported by current authoritative evidence | State with source, jurisdiction, and checked date |
+| Research inference | A reasoned interpretation or design option | Label as provisional and explain assumptions |
+| Human decision | Explicitly approved by the authorized party/founding process | Record decision-maker, process, date, and scope |
+
+## Current baseline
+
+- Founding identity, four-layer stack, seven organizing levels, inverted subsidiarity, and the proposed BC local pilot are source-derived proposals.
+- The constitution, bylaws, policy framework, privacy policy, organizational architecture, and finance approach remain drafts.
+- No party or elector organization registration is represented as completed.
+- No legal threshold, form, deadline, contribution rule, or privacy-law conclusion is validated by the Gemini discussion alone.
+- The source's membership-age and petition/vote thresholds are design options requiring member deliberation and legal review.
+- The BC elector-organization threshold is verified in LECFA s. 30.07(1)(b) and s. 30.07(4)(a): at least 50 electors who are members in each jurisdiction sought. The source's 75-person buffer remains an optional planning proposal; the source's E2–E6 form reference remains unconfirmed. Current forms, contribution limits, and filing deadlines must be rechecked before any future activity.
+- The source's Open Collective proposal is limited to a possible non-election community-finance use case pending terms, accounting, tax, privacy, and legal review.
+
+## Decision log
+
+| ID | Decision / question | Current status | Required authority or evidence |
+|---|---|---|---|
+| D-001 | Adopt the four-layer ideological stack | Proposed | Founding membership deliberation |
+| D-002 | Adopt the seven-level organizing model | Proposed; local mapping required | Founding decision plus jurisdiction research |
+| D-003 | Define the federal/provincial affiliation model | Open | Constitutional and legal review |
+| D-004 | Select initial legal entity and registration pathway | Open | Current official guidance and qualified counsel |
+| D-005 | Select a BC local pilot authority | Not selected | Feasibility comparison and regulator requirements |
+| D-006 | Approve membership eligibility and voting rules | Open | Member decision and legal/privacy review |
+| D-007 | Approve privacy policy and member data system | Not approved | Privacy impact assessment and qualified review |
+| D-008 | Approve non-election fiscal host/platform | Not approved | Platform terms and accounting/tax/legal review |
+| D-009 | Approve party name and visual identity | Proposed | Name/mark search and human decision |
+
+
+| D-010 | Treat Open Collective as a possible non-election ledger only; distinguish platform from fiscal host and review host eligibility separately | Evaluation only; no account or host selected | Official Open Collective documentation, host terms, Canadian accounting/tax/privacy/legal review |
+| D-011 | Use FSA for schema validation and deterministic read-only assembly planning | Implemented in draft PRs; no executor or operational mutation enabled | Human review of FSA PR #1582 and NDGLSP PR #2 |
+| D-012 | Treat the seven levels as an organizing taxonomy adapted to local law, not a universal Canadian government hierarchy | Adopted as a drafting constraint; final structure open | Jurisdiction-by-jurisdiction official-source matrix |
+| D-013 | Keep personal member/elector/donor information out of Git and development fixtures | Current project safeguard | Privacy impact assessment and approved secure system before any future collection |
+
+| D-014 | Apply the current Canada Elections Act political-party privacy provisions and assess their interaction with BC PIPA entity-by-entity and activity-by-activity | Research updated 18 December 2026; counsel review outstanding | Current Canada Elections Act ss. 446.2–446.7, OIPC BC April 2026 guidance, Elections Canada, and qualified counsel |
+
+| D-015 | Use a preliminary constitutional authority map to screen policy proposals and preserve source-proposed membership/democracy thresholds as unratified options | Drafted 18 December 2026; policy research and member deliberation outstanding | Constitution Act, 1867 ss. 91, 92 and 92A; proposal-specific legislation; founding-group decisions |
+
+| D-016 | Map British Columbia's public local-election jurisdictions separately from internal party tiers, and correct the LECFA 50-member citation to s. 30.07 rather than s. 18 | Research updated 18 December 2026; exact pilot jurisdiction and entity form not selected | Current LECFA ss. 1, 5, 19–21 and 30.06–30.12; Community Charter; Local Government Act; Societies Act; Elections BC and qualified counsel |
+
+No automated process may change a row to approved.
