@@ -25,6 +25,7 @@
 - Use `docs/compliance/bc-provincial-party-and-finance-research-2026-12-18.md` for the distinct provincial Election Act party pathway, registration prerequisites, annual reporting, contribution eligibility/limits, and membership-dues implications. Resolve entity choice and obtain electoral-finance advice before any dues, contributions, or registration activity.
 - Use `docs/compliance/ontario-provincial-party-and-municipal-finance-research-2026-12-18.md` for Ontario's distinct EFA registration routes, contribution and membership-fee rules, transfer restrictions, and municipal-election firewall. Do not model Ontario municipal chapters as party-controlled electoral organizations.
 - Use `docs/compliance/alberta-provincial-party-and-finance-research-2026-12-19.md` for Alberta's three party-qualification routes, mandatory eligible incorporation, finance/reporting research, and municipal/local-party separation. The proposed NDGLSP name has a high-priority unresolved conflict with restricted words listed in an older Elections Alberta guide; obtain current written regulator confirmation before any name reservation or public branding. Reconcile all older guide details against the post-Bill-54, Bill-14, and Bill-23 legislation.
+- Use `docs/compliance/saskatchewan-provincial-party-and-finance-research-2026-12-19.md` for Saskatchewan's 2,500-voter petition route (with geographic distribution), E-509/E-510 forms, chief official agent/auditor roles, contribution rules, tax-credit pathway, and the distinction between constituency associations and internal organizing tiers. Confirm the current Act and local-election rules before any activity.
 - Continue one jurisdiction at a time; do not assume that a shared affiliation agreement creates one legal entity or permits cross-border transfers.
 
 ## Workstream 3A — governance operating model
@@ -40,6 +41,7 @@
 - For any BC pilot, identify the exact local authority and legal form before relying on local elector-organization rules.
 - For Ontario, assess provincial party, constituency-association, and municipal third-party-advertiser rules separately; no municipal-party financial involvement is assumed.
 - For Alberta, assess provincial party registration, the required incorporated form, local-party rules in Edmonton and Calgary, and other municipal election rules separately; do not treat a provincial registration as local electoral authorization.
+- For Saskatchewan, verify the party petition and officer requirements, current contribution/tax-receipt rules, and municipal law separately; do not treat constituency associations or internal chapters as a universal local electoral structure.
 - Validate party name, corporate structure, financial-agent roles, contribution/expense rules, reporting, and privacy obligations.
 - Record primary-source URL, version/effective date, checked date, exact claim, jurisdiction, and reviewer.
 
