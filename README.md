@@ -50,6 +50,7 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `docs/finance/open-collective.md` — Open Collective and financial-separation design.
 - `docs/compliance/validation-register.md` — legal and factual claims requiring verification.
 - `docs/compliance/legal-research-2026-12-17.md` and `docs/compliance/legal-research-addendum-2026-12-18.md` — dated federal/BC official-source research, including the 2026 federal political-party privacy provisions.
+- `docs/compliance/bc-jurisdiction-and-entity-research-2026-12-18.md` — BC local-authority mapping, elector-organization statutory pathway, separate society route, privacy implications, and 2026 election timing.
 - `CONTRIBUTING.md` — contribution and review expectations.
 
 ## Status and safeguards
