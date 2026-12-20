@@ -54,3 +54,9 @@
 | D-021 | Treat Manitoba party registration, voter-register petition route, membership-fee contribution treatment, finance/reporting duties, advertising code, and municipal pathways as a distinct regime | Research updated 19 December 2026; petition mechanics, detailed finance/privacy rules, and municipal pathways remain open | Current *The Election Financing Act* ss. 4–9, 20–21, 27–30, 31–39, 61.1, 62, 71–72; Elections Manitoba current forms and guides; municipal legislation and qualified Manitoba counsel |
 
 No automated process may change a row to approved.
+
+
+## Additional jurisdiction research status — Nova Scotia (20 December 2026)
+
+- Nova Scotia's *Elections Act* s. 180 defines a provincial party by its primary purpose of fielding House of Assembly candidates and requires a petition with at least 25 electors in each of 10 districts, two principal officers, official agent(s), auditor, party account/depository details, and a recent audited financial statement. The reviewed statute permits only resident-individual contributions, caps the aggregate at $5,000 per calendar year per party/its EDAs/candidates, prohibits organizational and anonymous contributions, and caps cash at $100 annually. Party annual financial and tax-receipt reports are due April 30. The statutory PDF reviewed is dated 26 March 2025; 2026 amendments and current forms/guidance remain a mandatory verification item. See the 20 December 2026 Nova Scotia research note.
+- This is a research finding, not a human decision to register in Nova Scotia, collect signatures, accept contributions, appoint financial officers, or field candidates. No automated process may approve or operationalize it.
