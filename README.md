@@ -56,7 +56,7 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `docs/compliance/ontario-provincial-party-and-municipal-finance-research-2026-12-18.md` — Ontario provincial-party registration, membership-fee rules, transfer restrictions, and municipal-election separation.
 - `docs/compliance/alberta-provincial-party-and-finance-research-2026-12-19.md` — Alberta party qualification, mandatory incorporation, currentness caveats after 2025–2026 amendments, name-screening risk, and municipal separation.
 - `docs/compliance/saskatchewan-provincial-party-and-finance-research-2026-12-19.md` — Saskatchewan party-petition threshold, E-509/E-510 application forms, chief official agent/auditor roles, contributions, tax credits, and unresolved municipal/privacy work.
-- `docs/compliance/manitoba-provincial-party-and-finance-research-2026-12-19.md` — Manitoba party qualification and petition routes, name rules, financial officer/auditor requirements, contributions and membership fees, reporting, advertising ethics, and municipal separation.
+- `docs/compliance/manitoba-provincial-party-and-finance-research-2026-12-19.md` — Manitoba party qualification and petition routes, name rules, financial officer/auditor requirements, contributions and membership fees, reporting, and advertising ethics.\n- `docs/compliance/manitoba-municipal-election-finance-research-2026-12-19.md` — Manitoba municipal candidate-finance rules, municipality-specific expense bylaws, contribution ceilings, reporting, Winnipeg's separate materials, and third-party/party distinctions.
 - `CONTRIBUTING.md` — contribution and review expectations.
 
 ## Status and safeguards
