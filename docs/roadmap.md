@@ -85,3 +85,9 @@
 - Prepare founding-group review materials, draft communications, decision records, and a public FAQ.
 - Require documented approval of governance, privacy, legal, finance, and communications gates.
 - Do not claim registration, official status, electoral eligibility, or government affiliation unless verified and authorized.
+
+
+## Jurisdiction research continuation — Nova Scotia
+
+- Use `docs/compliance/nova-scotia-provincial-party-and-finance-research-2026-12-20.md` for the *Elections Act* s. 180 party definition, petition of at least 25 electors in each of 10 electoral districts, Form 3, two principal officers, official agent(s), auditor, party accounts, $5,000 resident-individual annual contribution cap, $100 annual cash cap, and April 30 reporting.
+- Before relying on this snapshot, reconcile the 26 March 2025 statutory consolidation with all 2026 amendments, regulations, current Elections Nova Scotia forms, and current Chief Electoral Officer instructions. Research Nova Scotia municipal-election finance separately.
