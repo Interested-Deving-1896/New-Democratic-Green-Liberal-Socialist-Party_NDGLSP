@@ -92,3 +92,8 @@ FSA can validate and plan repository work; it cannot adopt policy, register an o
 ## Disclaimer
 
 This repository is organizational research and drafting material, not legal, financial, tax, privacy, or electoral advice. Obtain qualified advice and written confirmation from the relevant electoral authority before relying on any proposed structure or procedure.
+
+
+## Additional provincial research — Nova Scotia
+
+- `docs/compliance/nova-scotia-provincial-party-and-finance-research-2026-12-20.md` — Nova Scotia party registration, distributed petition threshold, Form 3, official agents/auditor, contribution rules, reporting, and unresolved 2026 statutory-currentness questions.
