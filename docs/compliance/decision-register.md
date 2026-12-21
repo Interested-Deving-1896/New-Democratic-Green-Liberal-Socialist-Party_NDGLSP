@@ -160,3 +160,14 @@ No automated process may change a row to approved.
 - Indigenous governments and rights-holders remain distinct from party hierarchy and party administration.
 
 | D-030 | Adopt a jurisdiction-aware Canadian architecture; keep seven levels conceptual, separate membership/elector/contributor/candidate eligibility, and prohibit unreviewed cross-jurisdiction finance/data pooling | Comparative research snapshot 20 December 2026; no entity, registration, data, finance, or campaign decision made | All jurisdiction-specific notes linked in the matrix; current statutes/regulations/forms; written election-regulator guidance; qualified federal/provincial/territorial counsel; privacy and accounting review |
+
+
+## Privacy architecture decision — 20 December 2026
+
+- Establish a proposed privacy/data-governance baseline that is entity- and activity-specific. Do not assume a single national privacy policy, Privacy Officer, database, or consent covers every federal, provincial, territorial, municipal, candidate, and community activity.
+- No default central member/elector/donor database. Maintain separate purpose-limited systems and explicit access/transfer agreements. Statutory elector lists must not be reused as general-purpose membership/CRM data.
+- No real personal information in GitHub or public project systems. Synthetic-only fixtures. This includes member/elector/petition/donor/volunteer/candidate records, addresses, signatures, card numbers, payment details, and private complaints.
+- No live data collection or processing until the applicable PIA, legal authority, notice, public-disclosure analysis, retention schedule, security controls, processor review, training, and governing-body authorization are complete.
+- Québec's public support-slip rules and the federal CEA's scoped privacy regime are explicit high-priority design constraints. Other provincial/territorial privacy obligations require separate legal analysis.
+
+| D-031 | Establish entity/activity-specific privacy governance, prohibit real personal data in Git/public project systems, and require approved PIAs before collection or processing | Proposed architecture dated 20 December 2026; not adopted as a public policy and not authorization to collect data | Applicable federal/provincial/territorial privacy and electoral laws; OIPC BC guidance; CEA ss. 446.2–446.7; Élections Québec DGE-202.2-VA; jurisdiction-specific counsel and independent privacy review |
