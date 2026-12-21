@@ -137,3 +137,15 @@ No automated process may change a row to approved.
 - These are research findings only. No candidate, endorsement, Official Agent, campaign account, contribution, local party, or campaign activity has been approved.
 
 | D-028 | Treat the NWT as a consensus-government jurisdiction with no territorial party-registration mechanism; keep candidate campaign finance, municipal/local, school, privacy, and community activity separate | Research updated 20 December 2026; no party, candidate, financial, data, or local-structure decision made | *Elections and Plebiscites Act* and current Elections NWT guidance; current municipal/local-government and school-election rules; ATIPP Act; qualified NWT electoral-finance/privacy counsel |
+
+
+## Additional jurisdiction research status — Nunavut (20 December 2026)
+
+- The official *Nunavut Elections Act* consolidation current to 22 September 2025 and current Elections Nunavut materials establish a candidate/financial-agent electoral-finance framework. No formal territorial party-registration or party-level finance mechanism was identified; written CEO confirmation is required before treating that as final.
+- Section 13.1 restricts campaigning by non-resident individuals and by entities not established under Nunavut law and not carrying on compliant business in Nunavut, subject to a narrow good-faith support/public-policy statement exception. Contributions can only be made during the election period after candidate acceptance and to the financial agent.
+- The $2,500 total donor contribution cap applies per candidate/election period, subject to transportation/accommodation exception. Anonymous contributions are capped at $100 each and $2,500 aggregate; fundraising events have a distinct reporting exception. Unincorporated association contributions require source lists or public inspection for more than 25 sources.
+- Candidate combined pre-election/election spending is capped at $30,000, with narrow exceptions. The financial agent must open the campaign account before contributions and no later than 21 days before election day. Candidate financial return is due before the end of the post-election period (generally 60 days) and becomes public.
+- Elections Nunavut administers territorial, municipal, and DEA elections. The next municipal general election is listed as 25 October 2027; exact Part VII application and forms must be verified for each event.
+- These are research findings only. No party, candidate, financial agent, account, contribution, personal data, local slate, or campaign activity has been approved.
+
+| D-029 | Treat Nunavut as a candidate-centred electoral-finance jurisdiction unless Elections Nunavut confirms a formal party route; keep municipal/DEA, privacy, and community finance separately validated | Research updated 20 December 2026; no party, candidate, finance, data, or local-structure decision made | *Nunavut Elections Act*, official consolidation current 22 September 2025, ss. 13.1, 168–181; Elections Nunavut current candidate/finance/municipal guidance; qualified Nunavut electoral-finance/privacy counsel |
