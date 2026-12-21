@@ -126,3 +126,14 @@ No automated process may change a row to approved.
 - These are research findings only. No CEO meeting, application, 100-member signature collection, name decision, elector-list access, registration, dues, contributions, local slate, or campaign activity has been undertaken.
 
 | D-027 | Treat Yukon territorial party registration, broad-source financing, reporting/privacy, municipal/LAC elections, school elections, and community finance as separate unresolved workstreams | Research updated 20 December 2026; no registration, finance, data, or local-structure decision made | *Elections Act*, ss. 44–47, 370–401; Elections Yukon current party/finance/reporting guidance; May 2026 annual/election report; *Municipal Act* and municipal/LAC manuals; qualified Yukon electoral-finance/privacy counsel |
+
+
+## Additional jurisdiction research status — Northwest Territories (20 December 2026)
+
+- Elections NWT expressly states that consensus government is a defining feature, there is no law prohibiting territorial political parties, but there is **no mechanism to register a territorial political party** and no statutory party leadership or party-financing provisions. This means NDGLSP cannot currently obtain a party ballot label or party-level financing status for an NWT territorial election.
+- Candidate campaigns are the regulated finance unit. Only NWT residents/entities may contribute; each contributor is limited to $1,500 per candidate; anonymous contributions are capped at $100 per donor and $1,500 total per campaign; the Official Agent controls contributions and campaign spending; and total candidate spending is capped at $30,000. Contributions cannot be accepted before a person becomes an official candidate. Candidate Financial Report is due within 60 business days and becomes public.
+- The next Territorial General Election is listed as 5 October 2027. This is a planning date only; no campaign activity is authorized.
+- Municipal/local advisory and school elections are separate systems. No party registration or municipal party finance pathway was established in this research. The Act PDF linked by Elections NWT is dated 20 November 2018 and must be reconciled with current amendments.
+- These are research findings only. No candidate, endorsement, Official Agent, campaign account, contribution, local party, or campaign activity has been approved.
+
+| D-028 | Treat the NWT as a consensus-government jurisdiction with no territorial party-registration mechanism; keep candidate campaign finance, municipal/local, school, privacy, and community activity separate | Research updated 20 December 2026; no party, candidate, financial, data, or local-structure decision made | *Elections and Plebiscites Act* and current Elections NWT guidance; current municipal/local-government and school-election rules; ATIPP Act; qualified NWT electoral-finance/privacy counsel |
