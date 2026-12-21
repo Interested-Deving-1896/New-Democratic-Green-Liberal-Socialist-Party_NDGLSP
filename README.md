@@ -123,3 +123,8 @@ This repository is organizational research and drafting material, not legal, fin
 ## Additional territorial research — Yukon
 
 - `docs/compliance/yukon-territorial-party-registration-and-finance-2026-12-20.md` — 100-member registration signatures, no registration fee, CEO meeting/application process, name-confusion test/no advance name reservation, two-candidate requirement, unrestricted contributor classes and amount limits, $50 anonymous/unincorporated-group controls, $250 public-disclosure threshold, annual March 31 revenue return, election reporting deadline discrepancy, and separate municipal/LAC/school elections.
+
+
+## Additional territorial research — Northwest Territories
+
+- `docs/compliance/northwest-territories-electoral-model-and-candidate-finance-2026-12-20.md` — consensus-government model with no territorial party-registration or party-financing mechanism; candidate-only $1,500 contribution cap per donor, NWT-resident donor eligibility, $100 anonymous cap per donor/$1,500 campaign total, $30,000 candidate spending limit, 60-business-day report, and distinct municipal/school systems.
