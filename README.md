@@ -103,3 +103,8 @@ This repository is organizational research and drafting material, not legal, fin
 ## Additional provincial research — Prince Edward Island
 
 - `docs/compliance/prince-edward-island-provincial-party-and-municipal-finance-research-2026-12-20.md` — *Election Act* s. 24 party-registration routes, 0.35% petition formula, $1,000 fee, name-confusion review, official-agent/auditor sequence, PEI-resident individual contributions, 2026 $3,400 limit, membership-fee treatment, annual/election reporting, municipal candidate-centred bylaws, and the dated 2019 *Election Expenses Act* consolidation caveat.
+
+
+## Additional provincial research — New Brunswick
+
+- `docs/compliance/new-brunswick-provincial-party-and-municipal-finance-research-2026-12-20.md` — 10-district-association/10-candidate/convention qualification route, party-name confusion rule, statutory officer roles, Bill 18 (Royal Assent 11 December 2026) residency and $50 annual limit adjustments, $25 membership-dues exception, financial reporting, third-party advertising, and separate municipal candidate-finance rules.
