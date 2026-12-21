@@ -192,3 +192,13 @@
 - Use `docs/policy/policy-plank-template.md` to require jurisdiction/authority mapping, evidence, cost ranges, alternatives, distributional impacts, rights-holder input, privacy/accessibility, measurable outcomes, and explicit member adoption records.
 - Do not treat the seven-level concept as a universal government hierarchy; each policy must be assigned to the actual competent authority. Indigenous rights-holders remain distinct.
 - No AI or committee may auto-adopt policies or make public commitments. Only the member body authorized by adopted constitution/bylaws can confer adopted-platform status.
+
+
+## Governance package — 20 December 2026
+
+- Review `docs/governance/constitution-draft.md` as an expanded discussion draft; it remains unadopted and has no legal effect.
+- Use `docs/governance/decision-rights-and-eligibility-matrix.md` to keep internal membership, statutory elector/declarant status, petition eligibility, contribution eligibility, candidacy, regulated officers, volunteers and community participation distinct.
+- Use `docs/governance/internal-voting-and-meeting-procedures-options.md` to deliberate meeting, internal election, petition, referendum, endorsement, discipline and appeal procedures.
+- Founding members must decide all reserved matters, quorum, notice, voting eligibility, delegation, branch recognition, committee mandates, discipline and appeals before ratification.
+- The source's age-14 internal membership proposal and 10%/25%/60% thresholds remain explicitly unratified. Do not use them operationally.
+- Obtain independent constitutional, electoral-finance, privacy and governance review before adoption. No membership data, statutory declarations, funds, legal filings or endorsements are authorized.
