@@ -113,3 +113,8 @@ This repository is organizational research and drafting material, not legal, fin
 ## Additional provincial research — Newfoundland and Labrador
 
 - `docs/compliance/newfoundland-and-labrador-provincial-party-and-municipal-finance-research-2026-12-20.md` — three party-registration routes (12 candidates or 1,000-elector petition), no registration fee, CFO/auditor and 90-day assets/liabilities statement, individual/corporate/union contributions without a contribution cap, $25 annual dues exception, public disclosure over $100, annual/campaign reporting, CPI-indexed expense limits, and separate municipal contribution disclosure.
+
+
+## Additional provincial research — Québec
+
+- `docs/compliance/quebec-provincial-and-municipal-party-authorization-finance-2026-12-20.md` — 100 qualified-elector member authorization threshold, $500 refundable deposit, name reservation and confusion screening, 100-member ongoing/annual-list obligations, two-candidate rule, statutory party authorities, elector-only $100 contribution limit plus election-year amount, $25 dues exception, municipal party thresholds (100/50/25 by population), and member-data/public-record safeguards.
