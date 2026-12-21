@@ -133,3 +133,8 @@ This repository is organizational research and drafting material, not legal, fin
 ## Additional territorial research — Nunavut
 
 - `docs/compliance/nunavut-electoral-model-and-candidate-finance-2026-12-20.md` — no formal party-registration/party-finance route identified; candidate-only finance under the 2025 *Elections Act* consolidation; $2,500 donor cap, $100 anonymous cap per gift/$2,500 aggregate, $30,000 campaign spending limit, NWT-residency/territorial-entity campaigning restrictions, financial-agent controls, public returns, and distinct municipal/DEA election rules.
+
+
+## Canadian jurisdiction comparison matrix
+
+- `docs/compliance/canadian-jurisdiction-comparison-matrix-2026-12-20.md` — side-by-side synthesis of federal, all provinces, and all territories, including registration routes, contribution/dues differences, municipal/local structures, privacy, name-screening, and currentness caveats. It preserves the seven-level organizing proposal as a conceptual model rather than a universal legal hierarchy.
