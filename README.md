@@ -128,3 +128,8 @@ This repository is organizational research and drafting material, not legal, fin
 ## Additional territorial research — Northwest Territories
 
 - `docs/compliance/northwest-territories-electoral-model-and-candidate-finance-2026-12-20.md` — consensus-government model with no territorial party-registration or party-financing mechanism; candidate-only $1,500 contribution cap per donor, NWT-resident donor eligibility, $100 anonymous cap per donor/$1,500 campaign total, $30,000 candidate spending limit, 60-business-day report, and distinct municipal/school systems.
+
+
+## Additional territorial research — Nunavut
+
+- `docs/compliance/nunavut-electoral-model-and-candidate-finance-2026-12-20.md` — no formal party-registration/party-finance route identified; candidate-only finance under the 2025 *Elections Act* consolidation; $2,500 donor cap, $100 anonymous cap per gift/$2,500 aggregate, $30,000 campaign spending limit, NWT-residency/territorial-entity campaigning restrictions, financial-agent controls, public returns, and distinct municipal/DEA election rules.
