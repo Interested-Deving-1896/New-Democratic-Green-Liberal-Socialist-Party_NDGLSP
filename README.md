@@ -98,3 +98,8 @@ This repository is organizational research and drafting material, not legal, fin
 ## Additional provincial research — Nova Scotia
 
 - `docs/compliance/nova-scotia-provincial-party-and-finance-research-2026-12-20.md` — Nova Scotia party registration, distributed petition threshold, Form 3, official agents/auditor, contribution rules, reporting, and unresolved 2026 statutory-currentness questions.
+
+
+## Additional provincial research — Prince Edward Island
+
+- `docs/compliance/prince-edward-island-provincial-party-and-municipal-finance-research-2026-12-20.md` — *Election Act* s. 24 party-registration routes, 0.35% petition formula, $1,000 fee, name-confusion review, official-agent/auditor sequence, PEI-resident individual contributions, 2026 $3,400 limit, membership-fee treatment, annual/election reporting, municipal candidate-centred bylaws, and the dated 2019 *Election Expenses Act* consolidation caveat.
