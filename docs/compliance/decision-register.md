@@ -149,3 +149,14 @@ No automated process may change a row to approved.
 - These are research findings only. No party, candidate, financial agent, account, contribution, personal data, local slate, or campaign activity has been approved.
 
 | D-029 | Treat Nunavut as a candidate-centred electoral-finance jurisdiction unless Elections Nunavut confirms a formal party route; keep municipal/DEA, privacy, and community finance separately validated | Research updated 20 December 2026; no party, candidate, finance, data, or local-structure decision made | *Nunavut Elections Act*, official consolidation current 22 September 2025, ss. 13.1, 168–181; Elections Nunavut current candidate/finance/municipal guidance; qualified Nunavut electoral-finance/privacy counsel |
+
+
+## Cross-Canada architecture decision — 20 December 2026
+
+- The federal/provincial/territorial comparison demonstrates that the proposed seven-tier architecture is a conceptual organizing model, not a uniform Canadian legal structure. Implement jurisdiction-specific adapters and distinguish statutory party bodies from internal party branches and local governments.
+- Internal membership, elector qualification, contribution eligibility, and candidate eligibility are separate legal concepts. The constitution and digital membership system must model them independently and collect only the minimum data required for each lawful purpose.
+- Contribution and membership-fee rules are non-portable. No national dues default, shared finance pool, cross-border transfer, or fiscal-host assumption is approved. Every legal entity, recipient, activity, and jurisdiction needs a separate finance/privacy analysis.
+- The NWT has no territorial party-registration mechanism. Nunavut's reviewed candidate-centric framework has no identified party-registration/party-finance route pending written CEO confirmation. Their electoral districts must not be represented as statutory party branches.
+- Indigenous governments and rights-holders remain distinct from party hierarchy and party administration.
+
+| D-030 | Adopt a jurisdiction-aware Canadian architecture; keep seven levels conceptual, separate membership/elector/contributor/candidate eligibility, and prohibit unreviewed cross-jurisdiction finance/data pooling | Comparative research snapshot 20 December 2026; no entity, registration, data, finance, or campaign decision made | All jurisdiction-specific notes linked in the matrix; current statutes/regulations/forms; written election-regulator guidance; qualified federal/provincial/territorial counsel; privacy and accounting review |
