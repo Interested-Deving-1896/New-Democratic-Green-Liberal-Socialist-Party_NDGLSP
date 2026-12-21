@@ -150,3 +150,14 @@ This repository is organizational research and drafting material, not legal, fin
 
 - `docs/policy/policy-development-framework.md` — formalizes the founding four-layer stack, four standing committee reviews, inverted subsidiarity, jurisdiction/evidence/costing/rights/metrics requirements, member adoption gates, and AI limits.
 - `docs/policy/policy-plank-template.md` — reusable policy proposal template with all four layers, evidence, alternatives, costing, implementation, evaluation, rights/privacy, committee findings, and member decision fields.
+
+
+## Constitution and governance package — 20 December 2026
+
+The expanded governance working package is available for deliberation:
+
+- `docs/governance/constitution-draft.md` — expanded constitution and bylaws draft (not adopted).
+- `docs/governance/decision-rights-and-eligibility-matrix.md` — separates internal members, statutory electors/declarants, petition signers, contributors, candidates, officers, volunteers, community participants and Indigenous rights-holders.
+- `docs/governance/internal-voting-and-meeting-procedures-options.md` — meeting, internal election, petition, referendum, endorsement and appeal procedure options.
+
+The source discussion's 10%, 25%, 60% thresholds and proposed age-14 internal membership remain unratified options. No public-elector eligibility, statutory declaration, contribution eligibility, candidacy or regulated office is inferred from internal membership. The package is draft-only and does not authorize data collection, fundraising, registration, candidate endorsement or public launch.
