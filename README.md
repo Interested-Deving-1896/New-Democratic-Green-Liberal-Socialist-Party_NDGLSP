@@ -118,3 +118,8 @@ This repository is organizational research and drafting material, not legal, fin
 ## Additional provincial research — Québec
 
 - `docs/compliance/quebec-provincial-and-municipal-party-authorization-finance-2026-12-20.md` — 100 qualified-elector member authorization threshold, $500 refundable deposit, name reservation and confusion screening, 100-member ongoing/annual-list obligations, two-candidate rule, statutory party authorities, elector-only $100 contribution limit plus election-year amount, $25 dues exception, municipal party thresholds (100/50/25 by population), and member-data/public-record safeguards.
+
+
+## Additional territorial research — Yukon
+
+- `docs/compliance/yukon-territorial-party-registration-and-finance-2026-12-20.md` — 100-member registration signatures, no registration fee, CEO meeting/application process, name-confusion test/no advance name reservation, two-candidate requirement, unrestricted contributor classes and amount limits, $50 anonymous/unincorporated-group controls, $250 public-disclosure threshold, annual March 31 revenue return, election reporting deadline discrepancy, and separate municipal/LAC/school elections.
