@@ -144,3 +144,9 @@ This repository is organizational research and drafting material, not legal, fin
 
 - `docs/privacy/data-governance-architecture.md` — entity/activity-specific legal scope, data classification, purpose/collection gates, member/elector/donor separation, youth safeguards, access controls, cross-jurisdiction transfers, public disclosure, retention, incident response, and no-personal-data-in-Git boundary.
 - `docs/privacy/privacy-impact-assessment-template.md` — reusable PIA, data-flow, threat/risk, disclosure, retention, and approval template. Both are proposals; no live data collection or processing is authorized.
+
+
+## Policy development framework
+
+- `docs/policy/policy-development-framework.md` — formalizes the founding four-layer stack, four standing committee reviews, inverted subsidiarity, jurisdiction/evidence/costing/rights/metrics requirements, member adoption gates, and AI limits.
+- `docs/policy/policy-plank-template.md` — reusable policy proposal template with all four layers, evidence, alternatives, costing, implementation, evaluation, rights/privacy, committee findings, and member decision fields.
