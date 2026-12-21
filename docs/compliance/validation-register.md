@@ -108,3 +108,12 @@ No document should be marked "approved for operational use" until all relevant v
 - **V-043 — NWT candidate finance:** Confirm resident contributor eligibility, $1,500 per-donor cap, $100 anonymous per-donor and $1,500 aggregate campaign cap, Official Agent control, campaign-account requirements, $30,000 total spending cap, and 60-business-day public financial report. Status: no candidate or funds.
 - **V-044 — NWT local/school/privacy:** Verify municipal/local-authority and school-election regimes separately; confirm ATIPP applicability by entity/activity and public financial-report data handling. Status: no local activity or personal data.
 - **V-045 — NWT community-finance separation:** Assess whether an NWT association/organization contributes to a candidate, including source eligibility, timing, per-candidate cap, and disclosure. No Open Collective/fiscal-host campaign flow. Status: no funds accepted.
+
+
+## Additional jurisdiction validation — Nunavut (20 December 2026)
+
+- **V-046 — Nunavut party framework:** Confirm with Elections Nunavut whether any formal territorial party-registration or party-finance mechanism exists; reviewed 22 September 2025 Act and current candidate materials regulate candidates/financial agents. Status: research only.
+- **V-047 — Nunavut campaign restrictions/contributions:** Verify ss. 13.1, 168–175: non-resident campaign restriction and exceptions, candidate acceptance/election-period timing, $2,500 donor cap, association source lists, $100 anonymous cap/$2,500 aggregate, fundraising-event exception, and advertising contributions. Status: no candidate or funds.
+- **V-048 — Nunavut agent/account/report/expense:** Confirm financial-agent eligibility, bank account before contributions, 21-day deadline, $30,000 spending limit, 60-day post-election period, public financial return, and exceptions for travel/childcare/disability. Status: no candidate or account.
+- **V-049 — Nunavut municipal/DEA/privacy:** Confirm Part VII rules for municipal and DEA candidates, current forms, voter-list permissions, public-return disclosures, and privacy obligations. Status: no local activity or personal data.
+- **V-050 — Nunavut community finance:** Ensure no Open Collective/fiscal-host structure bypasses source disclosure, campaign-period, candidate financial-agent, or contribution/spending rules. Status: no funds accepted.
