@@ -138,3 +138,9 @@ This repository is organizational research and drafting material, not legal, fin
 ## Canadian jurisdiction comparison matrix
 
 - `docs/compliance/canadian-jurisdiction-comparison-matrix-2026-12-20.md` — side-by-side synthesis of federal, all provinces, and all territories, including registration routes, contribution/dues differences, municipal/local structures, privacy, name-screening, and currentness caveats. It preserves the seven-level organizing proposal as a conceptual model rather than a universal legal hierarchy.
+
+
+## Privacy and data governance architecture
+
+- `docs/privacy/data-governance-architecture.md` — entity/activity-specific legal scope, data classification, purpose/collection gates, member/elector/donor separation, youth safeguards, access controls, cross-jurisdiction transfers, public disclosure, retention, incident response, and no-personal-data-in-Git boundary.
+- `docs/privacy/privacy-impact-assessment-template.md` — reusable PIA, data-flow, threat/risk, disclosure, retention, and approval template. Both are proposals; no live data collection or processing is authorized.
