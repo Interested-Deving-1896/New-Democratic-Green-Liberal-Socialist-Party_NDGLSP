@@ -171,3 +171,13 @@ No automated process may change a row to approved.
 - Québec's public support-slip rules and the federal CEA's scoped privacy regime are explicit high-priority design constraints. Other provincial/territorial privacy obligations require separate legal analysis.
 
 | D-031 | Establish entity/activity-specific privacy governance, prohibit real personal data in Git/public project systems, and require approved PIAs before collection or processing | Proposed architecture dated 20 December 2026; not adopted as a public policy and not authorization to collect data | Applicable federal/provincial/territorial privacy and electoral laws; OIPC BC guidance; CEA ss. 446.2–446.7; Élections Québec DGE-202.2-VA; jurisdiction-specific counsel and independent privacy review |
+
+
+## Policy process decision — 20 December 2026
+
+- Preserve the founding discussion's four-layer policy test and exact standing committee names: Democratic Integrity, Eco-Health Impact, Public Asset & Labour, and Community Wealth.
+- Every plank must be jurisdiction-mapped, evidence-backed, costed, compared with alternatives, assessed for ecological/health, public-asset/labour, community-wealth, rights, accessibility, and privacy effects, and tied to measurable outcomes and evaluation.
+- The seven-level architecture remains conceptual; do not claim a government has authority until verified. Indigenous rights-holders remain distinct and require appropriate protocols.
+- Only the member body authorized by the adopted constitution/bylaws may adopt platform policy. AI and automation may assist research/drafting but cannot choose priorities, resolve political trade-offs, approve policy, or make commitments.
+
+| D-032 | Establish a four-layer, evidence-led policy development process with jurisdiction, costing, rights, outcome, and member-adoption gates | Proposed framework dated 20 December 2026; no platform plank newly adopted | Uploaded Gemini founding discussion; `docs/policy/platform.md`; policy development framework and template; constitutional authority map; jurisdiction-specific legal/evidence reviews; adopted constitution/bylaws |
