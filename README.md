@@ -108,3 +108,8 @@ This repository is organizational research and drafting material, not legal, fin
 ## Additional provincial research — New Brunswick
 
 - `docs/compliance/new-brunswick-provincial-party-and-municipal-finance-research-2026-12-20.md` — 10-district-association/10-candidate/convention qualification route, party-name confusion rule, statutory officer roles, Bill 18 (Royal Assent 11 December 2026) residency and $50 annual limit adjustments, $25 membership-dues exception, financial reporting, third-party advertising, and separate municipal candidate-finance rules.
+
+
+## Additional provincial research — Newfoundland and Labrador
+
+- `docs/compliance/newfoundland-and-labrador-provincial-party-and-municipal-finance-research-2026-12-20.md` — three party-registration routes (12 candidates or 1,000-elector petition), no registration fee, CFO/auditor and 90-day assets/liabilities statement, individual/corporate/union contributions without a contribution cap, $25 annual dues exception, public disclosure over $100, annual/campaign reporting, CPI-indexed expense limits, and separate municipal contribution disclosure.
