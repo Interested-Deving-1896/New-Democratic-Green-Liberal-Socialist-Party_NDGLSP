@@ -43,6 +43,7 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `docs/privacy/pipa-policy-draft.md` — privacy-policy working draft; not ready for use until reviewed.
 - `docs/finance/open-collective.md` — Open Collective and financial-separation design.
 - `docs/compliance/validation-register.md` — legal and factual claims requiring verification.
+- `docs/compliance/bc-local-elector-organization-verification-2026-12-22.md` — current official-source verification of the BC local elector-organization threshold, officials, campaign account, registration forms, and 2026 timing; no jurisdiction selected or activity authorized.
 - `CONTRIBUTING.md` — contribution and review expectations.
 
 ## Status and safeguards
