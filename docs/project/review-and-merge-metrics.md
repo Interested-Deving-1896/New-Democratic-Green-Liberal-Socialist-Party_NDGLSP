@@ -125,3 +125,40 @@ This workflow does not authorize collecting personal data, accepting or moving f
 - GitHub Docs — [Available rules for rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets): required approvals, review freshness, and other merge controls.
 
 **Status:** Working process proposal committed on the founding-blueprint PR branch for review. It does not change GitHub repository settings or merge any PR.
+
+
+## 9. Live refresh — 22 December 2026, 15:08 Pacific
+
+A fresh open-PR listing returned **24 open PRs**, all marked draft and all reported mergeable at the time of the query. This is a mergeability snapshot only; it does not establish passing checks, approval, or readiness to merge.
+
+Targeted live rechecks:
+| PR | Current head SHA (short) | Formal reviews | `pull_request` workflow runs | Current interpretation |
+|---:|---|---:|---:|---|
+| #1 | `2eef1d0` | 0 | 0 | Lane B; independent governance review and validation evidence remain outstanding. |
+| #19 | `dfbb2d3` | 0 | 0 | Lane A candidate; exact two-file corrective scope confirmed, but checks are unverified and the PR remains draft. |
+| #25 | `d6561c1` | 0 | 0 | Lane B; source/legal verification and independent review remain outstanding. |
+
+For PR #19, the changed-file listing confirms only:
+- `docs/privacy/data-governance-architecture.md`
+- `docs/privacy/privacy-impact-assessment-template.md`
+
+Both files are still present on `main`, confirming that the corrective PR has not yet been merged. Its current PR diff is deletion-only for those two documents. No merge was performed because the required automated validation is unavailable/unverified and the PR remains draft. A documented author self-review may be added, but it cannot be recorded as an independent approval.
+
+The other 21 PRs were not individually re-queried for reviews or workflow runs in this refresh. Their prior matrix entries remain the last full review snapshot and must not be interpreted as a new per-PR validation result.
+
+## 10. Dependency and backlog triage
+
+The active stack is sequential, not 24 independent merge candidates:
+
+`#1 → #2 → #4 → #5 → #6 → #7 → #8 → #9 → #10 → #11 → #12 → #13 → #14 → #15 → #16 → #17 → #18 → #20 → #21 → #22 → #23 → #24 → #25`
+
+PR #19 is a separate corrective branch targeting `main`; it is not part of that feature stack.
+
+Operational consequence:
+- Do not merge a child PR while its base is still an unmerged feature branch.
+- Avoid rebasing the whole stack or retargeting child PRs en masse; that would change review scope and create avoidable conflict risk.
+- The fastest safe route is to secure the appropriate independent/domain reviewers for the Lane B stack, validate the earliest base PR first, then advance in dependency order.
+- PR #19 can be handled separately once its Lane A self-review and applicable checks are recorded. Missing CI remains **unverified**, not a pass.
+- No duplicate PRs were identified from the current list; no PRs were closed or merged during this refresh.
+
+**Current blocker requiring human input:** at least one independent GitHub username or team for governance review, plus qualified domain reviewers for legal/electoral, privacy, finance, and security matters as relevant. Do not invent reviewer identities or count the author as independent.
