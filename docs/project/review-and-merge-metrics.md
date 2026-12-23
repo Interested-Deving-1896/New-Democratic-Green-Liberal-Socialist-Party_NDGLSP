@@ -162,3 +162,17 @@ Operational consequence:
 - No duplicate PRs were identified from the current list; no PRs were closed or merged during this refresh.
 
 **Current blocker requiring human input:** at least one independent GitHub username or team for governance review, plus qualified domain reviewers for legal/electoral, privacy, finance, and security matters as relevant. Do not invent reviewer identities or count the author as independent.
+
+
+## 11. Project-owner direction — review deferral, 23 December 2026
+
+The project owner has explicitly reiterated that **all reviews are deferred**. Reviewer nomination and reviewer availability are therefore not current execution dependencies. Do not repeatedly request a governance reviewer for PR #1 or treat the absence of a named reviewer as a reason to stop authorized documentation, research, repository hygiene, or safe technical validation work.
+
+This is a scheduling/status direction, not a claim that reviews have occurred:
+- Formal review counts remain whatever GitHub records; this direction creates no review submission or approval.
+- Independent and domain review may be scheduled for a later project phase; until then, affected materials remain proposals/research, not adopted policy, legal advice, or operational authorization.
+- The project may continue with source traceability, official-source research, synthetic-only tests, documentation consistency, accessibility, and read-only automation.
+- Do not merge PRs, bypass repository controls, publish/activate workflows, or undertake legal, financial, privacy-sensitive, electoral, or other real-world actions merely because reviews are deferred. Those actions retain their separate authorization and safety gates.
+- Record review state as **deferred by project direction**, separately from **not reviewed**, **review requested**, **approved**, and **rejected**.
+
+The earlier statement in §10 that a named independent reviewer is a current blocker is superseded by this direction. No reviewer identity is required to continue the currently authorized work.
