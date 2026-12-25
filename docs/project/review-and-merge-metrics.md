@@ -1,0 +1,178 @@
+# Review, Reviewer and Merge Metrics
+
+**Snapshot date:** 2026-12-22  
+**Repository:** `Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP`  
+**Purpose:** Make review status measurable, keep routine work moving, and prevent an unmanaged PR/MR backlog.
+
+This register is an operational snapshot, not evidence that any proposal has been independently reviewed, legally validated, adopted by members, or approved for launch. Refresh it from live GitHub data whenever it is used for a release or merge decision.
+
+## 1. Review model
+
+Use two review lanes:
+
+### Lane A — routine, low-risk changes
+
+Examples: spelling/formatting, non-substantive documentation corrections, metadata, isolated tests, and reversible maintenance that does not alter policy, legal interpretation, privacy obligations, financial controls, security boundaries, credentials, or production behaviour.
+
+Required before merge:
+1. Author completes and records a self-review checklist against the exact head SHA.
+2. Applicable automated checks pass; missing or unavailable checks are recorded as **unverified**, never as passing.
+3. Diff is scoped, understandable, and free of secrets or personal data.
+4. No unresolved blocking comments or known regressions.
+5. An authorized maintainer may merge under the repository's actual permissions and branch rules.
+
+A self-review is an author attestation only. It is not an independent approval and must not be entered as one.
+
+### Lane B — material or high-impact changes
+
+Examples: constitution and governance, policy positions, election or party-registration research, legal/privacy/financial controls, personal-data handling, security-sensitive automation, credentials, external integrations with write privileges, public launch, production activation, and any regulated activity.
+
+Required before merge or adoption:
+1. Author self-review and relevant automated validation.
+2. Independent human review by someone other than the author.
+3. Domain review where appropriate (legal, privacy, finance, security, accessibility, or technical).
+4. Explicit human decision/adoption where the content is a policy or governance proposal.
+
+Automation, the author, and a passing CI run do not replace independent or domain review. Legal research remains informational until checked against current primary sources by a qualified reviewer.
+
+## 2. GitHub platform constraint
+
+GitHub does not allow a pull-request author to approve their own pull request. An author can document a self-review in the PR description or a comment, but that is not an approval review. Repository owners/administrators may have platform-level ability to merge without a qualifying approval depending on repository rules; that capability must not be represented as an approval or used to bypass Lane B requirements.
+
+This policy does not change repository branch protection, rulesets, required checks, or bypass permissions. Those settings must be inspected and changed separately by an authorized repository administrator after their consequences are understood.
+
+## 3. Author self-review checklist
+
+Record the following in the PR description or a comment:
+
+- [ ] I reviewed the complete diff at head SHA: `<sha>`.
+- [ ] The change matches the stated scope and does not include unrelated files.
+- [ ] Tests/checks were run; each result is linked or marked **unverified**.
+- [ ] No secrets, credentials, personal data, or live member/elector/donor records are included.
+- [ ] Documentation distinguishes proposals from adopted decisions and verified law.
+- [ ] Risks, limitations, and follow-up work are recorded.
+- [ ] Required independent/domain review has been obtained, or the PR is explicitly classified Lane A.
+- [ ] Merge authority and merge decision are recorded separately from review status.
+
+## 4. Live pull-request review matrix
+
+Snapshot based on the open-PR listing and review-submission queries on 2026-12-22. Every listed PR was reported open and draft. The review API returned an empty review list for each PR queried. Therefore, **0 recorded submitted reviews** and **0 recorded independent approvals** were observed in this snapshot. This does not mean that no one has read or discussed the changes outside GitHub's formal review mechanism.
+
+| PR | Scope | Author | Formal reviews | Independent approval | Lane / next gate |
+|---:|---|---|---:|---:|---|
+| #1 | Founding blueprint and governance documentation | Interested-Deving-1896 | 0 | 0 | B — independent governance review |
+| #2 | FSA project integration and development roadmap | Interested-Deving-1896 | 0 | 0 | A/B — self-review + CI; independent technical review if workflow/security behaviour changes |
+| #4 | British Columbia party registration and finance research | Interested-Deving-1896 | 0 | 0 | B — current primary-source/legal review |
+| #5 | Ontario party finance and municipal-election separation | Interested-Deving-1896 | 0 | 0 | B — current primary-source/legal review |
+| #6 | Alberta party registration and finance safeguards | Interested-Deving-1896 | 0 | 0 | B — current primary-source/legal review |
+| #7 | Saskatchewan party registration and finance safeguards | Interested-Deving-1896 | 0 | 0 | B — current primary-source/legal review |
+| #8 | Manitoba party registration and finance | Interested-Deving-1896 | 0 | 0 | B — current primary-source/legal review |
+| #9 | Nova Scotia party registration and finance safeguards | Interested-Deving-1896 | 0 | 0 | B — current primary-source/legal review |
+| #10 | Federal party registration and privacy requirements | Interested-Deving-1896 | 0 | 0 | B — current primary-source/legal/privacy review |
+| #11 | Prince Edward Island party finance and municipal finance | Interested-Deving-1896 | 0 | 0 | B — current primary-source/legal review |
+| #12 | New Brunswick party registration and political finance | Interested-Deving-1896 | 0 | 0 | B — current primary-source/legal review |
+| #13 | Newfoundland and Labrador party registration and finance | Interested-Deving-1896 | 0 | 0 | B — current primary-source/legal review |
+| #14 | Quebec provincial and municipal party authorization | Interested-Deving-1896 | 0 | 0 | B — current primary-source/legal/privacy review |
+| #15 | Yukon party registration and finance | Interested-Deving-1896 | 0 | 0 | B — current primary-source/legal review |
+| #16 | Northwest Territories consensus model and candidate finance | Interested-Deving-1896 | 0 | 0 | B — current primary-source/legal review |
+| #17 | Nunavut candidate-centred election finance | Interested-Deving-1896 | 0 | 0 | B — current primary-source/legal review |
+| #18 | Canada-wide party registration and finance comparison | Interested-Deving-1896 | 0 | 0 | B — cross-jurisdiction legal review |
+| #19 | Corrective revert of unintended privacy-document additions on main | Interested-Deving-1896 | 0 | 0 | A with extra diff verification; confirm exact two-file corrective scope and dependency on #20 |
+| #20 | Privacy and data-governance architecture / PIA template | Interested-Deving-1896 | 0 | 0 | B — independent privacy/legal review |
+| #21 | Policy development framework and plank template | Interested-Deving-1896 | 0 | 0 | B — independent governance/policy review |
+| #22 | Constitution and internal governance procedures | Interested-Deving-1896 | 0 | 0 | B — independent governance/legal review |
+| #23 | Disabled-by-default digital privacy controls | Interested-Deving-1896 | 0 | 0 | B — independent privacy/security review and test evidence |
+| #24 | Project review, decision and release gates | Interested-Deving-1896 | 0 | 0 | B — independent governance/security review |
+| #25 | Founding-source traceability register | Interested-Deving-1896 | 0 | 0 | B — source/primary-law verification and independent review |
+
+**Issue #3** is the end-to-end readiness tracker, not a pull request, and is not included in the PR count.
+
+## 5. Metrics and service targets
+
+| Metric | Snapshot / target |
+|---|---|
+| Open draft PRs in this snapshot | 24 |
+| PRs with a submitted formal review | 0 |
+| PRs with recorded independent approval | 0 |
+| PRs with author self-review attestation recorded in this matrix | 0 (not yet audited per PR) |
+| PRs with verified passing CI in this matrix | Not established; query evidence is incomplete |
+| Routine Lane A triage target | Within 2 working days |
+| First reviewer response target for Lane B | Within 5 working days |
+| Stale PR triage | Every 7 days; rebase, split, close as superseded, or record a blocker |
+| Maximum routine PR size | Prefer one cohesive concern; split unrelated work |
+| Review freshness | Re-check the exact head SHA before merge |
+
+Targets are workflow goals, not promises or claims about current performance.
+
+## 6. Backlog flow rules
+
+1. Keep one active PR per cohesive deliverable; avoid opening a new PR when an existing appropriate PR can be updated.
+2. Prefer short, reviewable PRs over large stacked chains. Where a stack is unavoidable, show the dependency order and do not merge a child before its base is merged.
+3. Triage every open PR weekly: **Ready for Lane A**, **Awaiting independent review**, **Awaiting domain review**, **Blocked by CI**, **Blocked by dependency**, **Needs author revision**, or **Close/supersede**.
+4. Do not mark a PR reviewed because it is mergeable, draft, has comments, or has passing checks.
+5. Do not mark CI as passing when no workflow run or required check is available; use **unverified**.
+6. Merge Lane A changes promptly once their checklist and checks are complete. Lane B remains draft or otherwise visibly blocked until its required review is obtained.
+7. Close duplicate or superseded PRs with a reason and preserve the replacement link; do not leave abandoned branches in the active queue.
+8. Update this matrix from live GitHub review, check, and merge data. Record reviewer identity, review state, date, reviewed head SHA, and whether the reviewer is independent of the author.
+
+## 7. NDGLSP safeguards retained
+
+This workflow does not authorize collecting personal data, accepting or moving funds, fundraising, fiscal hosting, entity or party registration, statutory filings, candidate endorsements, election/campaign activity, public launch, or production activation. Constitutional, policy, legal, privacy, and finance documents remain drafts until competent human review and adoption. No PR is merged solely to improve a backlog metric.
+
+## 8. Official platform reference
+
+- GitHub Docs — [Approving a pull request with required reviews](https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/approving-a-pull-request-with-required-reviews): PR authors cannot approve their own pull requests; repository owners/administrators may have the ability to merge without an approving review.
+- GitHub Docs — [Available rules for rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets): required approvals, review freshness, and other merge controls.
+
+**Status:** Working process proposal committed on the founding-blueprint PR branch for review. It does not change GitHub repository settings or merge any PR.
+
+
+## 9. Live refresh — 22 December 2026, 15:08 Pacific
+
+A fresh open-PR listing returned **24 open PRs**, all marked draft and all reported mergeable at the time of the query. This is a mergeability snapshot only; it does not establish passing checks, approval, or readiness to merge.
+
+Targeted live rechecks:
+| PR | Current head SHA (short) | Formal reviews | `pull_request` workflow runs | Current interpretation |
+|---:|---|---:|---:|---|
+| #1 | `2eef1d0` | 0 | 0 | Lane B; independent governance review and validation evidence remain outstanding. |
+| #19 | `dfbb2d3` | 0 | 0 | Lane A candidate; exact two-file corrective scope confirmed, but checks are unverified and the PR remains draft. |
+| #25 | `d6561c1` | 0 | 0 | Lane B; source/legal verification and independent review remain outstanding. |
+
+For PR #19, the changed-file listing confirms only:
+- `docs/privacy/data-governance-architecture.md`
+- `docs/privacy/privacy-impact-assessment-template.md`
+
+Both files are still present on `main`, confirming that the corrective PR has not yet been merged. Its current PR diff is deletion-only for those two documents. No merge was performed because the required automated validation is unavailable/unverified and the PR remains draft. A documented author self-review may be added, but it cannot be recorded as an independent approval.
+
+The other 21 PRs were not individually re-queried for reviews or workflow runs in this refresh. Their prior matrix entries remain the last full review snapshot and must not be interpreted as a new per-PR validation result.
+
+## 10. Dependency and backlog triage
+
+The active stack is sequential, not 24 independent merge candidates:
+
+`#1 → #2 → #4 → #5 → #6 → #7 → #8 → #9 → #10 → #11 → #12 → #13 → #14 → #15 → #16 → #17 → #18 → #20 → #21 → #22 → #23 → #24 → #25`
+
+PR #19 is a separate corrective branch targeting `main`; it is not part of that feature stack.
+
+Operational consequence:
+- Do not merge a child PR while its base is still an unmerged feature branch.
+- Avoid rebasing the whole stack or retargeting child PRs en masse; that would change review scope and create avoidable conflict risk.
+- The fastest safe route is to secure the appropriate independent/domain reviewers for the Lane B stack, validate the earliest base PR first, then advance in dependency order.
+- PR #19 can be handled separately once its Lane A self-review and applicable checks are recorded. Missing CI remains **unverified**, not a pass.
+- No duplicate PRs were identified from the current list; no PRs were closed or merged during this refresh.
+
+**Current blocker requiring human input:** at least one independent GitHub username or team for governance review, plus qualified domain reviewers for legal/electoral, privacy, finance, and security matters as relevant. Do not invent reviewer identities or count the author as independent.
+
+
+## 11. Project-owner direction — review deferral, 23 December 2026
+
+The project owner has explicitly reiterated that **all reviews are deferred**. Reviewer nomination and reviewer availability are therefore not current execution dependencies. Do not repeatedly request a governance reviewer for PR #1 or treat the absence of a named reviewer as a reason to stop authorized documentation, research, repository hygiene, or safe technical validation work.
+
+This is a scheduling/status direction, not a claim that reviews have occurred:
+- Formal review counts remain whatever GitHub records; this direction creates no review submission or approval.
+- Independent and domain review may be scheduled for a later project phase; until then, affected materials remain proposals/research, not adopted policy, legal advice, or operational authorization.
+- The project may continue with source traceability, official-source research, synthetic-only tests, documentation consistency, accessibility, and read-only automation.
+- Do not merge PRs, bypass repository controls, publish/activate workflows, or undertake legal, financial, privacy-sensitive, electoral, or other real-world actions merely because reviews are deferred. Those actions retain their separate authorization and safety gates.
+- Record review state as **deferred by project direction**, separately from **not reviewed**, **review requested**, **approved**, and **rejected**.
+
+The earlier statement in §10 that a named independent reviewer is a current blocker is superseded by this direction. No reviewer identity is required to continue the currently authorized work.
