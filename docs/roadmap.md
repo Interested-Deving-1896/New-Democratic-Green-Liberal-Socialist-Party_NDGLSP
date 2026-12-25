@@ -109,3 +109,12 @@
 - The accessible *Election Expenses Act* consolidation is current only to 28 November 2019. Reconcile all amendments, current forms, and CEO guidance before reliance. The 2026 municipal election is past; the Elections PEI voter page lists 4 November 2030 as the next scheduled general municipal election.
 - PEI expressly treats political-party membership fees as contributions. Do not transplant the source's proposed membership fee or BC dues assumptions. Do not use Open Collective for party/candidate campaign funds; verify any genuinely separate community project and ensure it does not confer a contribution or in-kind benefit on the party.
 - No PEI petition, registration, appointment, account, dues, contribution, member-data collection, municipal slate, or campaign activity is authorized or performed by this research.
+
+
+## Jurisdiction research continuation — New Brunswick
+
+- Use `docs/compliance/new-brunswick-provincial-party-and-municipal-finance-research-2026-12-20.md` for *Elections Act* ss. 131–133: new party leader elected by convention, district associations in at least 10 electoral districts, and undertaking to present at least 10 official candidates; application/affidavit requirements; and name-confusion screening.
+- Reconcile Bill 18, *An Act to Amend the Political Process Financing Act*, which received Royal Assent on 11 December 2026 and commenced on assent under *Interpretation Act* s. 3(2): only ordinarily resident individuals may contribute/finance; $3,000 2026 combined party/district-association limit increases by $50 on 1 January 2027 and each year thereafter. Confirm transition handling for pre-assent 2026 activity.
+- Do not treat district associations as a universal municipal branch tier. The 2026 Elections NB local-government guide describes a separate candidate-centred local regime with no contribution/expense statements or spending limits; verify exact local law and advertising restrictions before activity.
+- The PPFA's $25 annual membership-dues exception differs from BC and Ontario. Do not create a national dues policy from provincial-specific exemptions.
+- No party name, district association, leadership convention, candidate undertaking, dues, contribution, local slate, or campaign activity is authorized or performed by this research.
