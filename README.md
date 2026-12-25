@@ -61,6 +61,7 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `docs/compliance/manitoba-provincial-party-and-finance-research-2026-12-19.md` — Manitoba party qualification and petition routes, name rules, financial officer/auditor requirements, contributions and membership fees, reporting, and advertising ethics.
 - `docs/compliance/manitoba-municipal-election-finance-research-2026-12-19.md` — Manitoba municipal candidate-finance rules, municipality-specific expense bylaws, contribution ceilings, reporting, Winnipeg's separate materials, and third-party/party distinctions.
 - `docs/compliance/nova-scotia-provincial-party-and-finance-research-2026-12-20.md` — Nova Scotia party registration, distributed petition threshold, Form 3, official agents/auditor, contribution rules, reporting, and unresolved 2026 statutory-currentness questions.
+- `docs/compliance/prince-edward-island-provincial-party-and-municipal-finance-research-2026-12-20.md` — *Election Act* s. 24 party-registration routes, 0.35% petition formula, $1,000 fee, name-confusion review, official-agent/auditor sequence, PEI-resident individual contributions, 2026 $3,400 limit, membership-fee treatment, annual/election reporting, municipal candidate-centred bylaws, and the dated 2019 *Election Expenses Act* consolidation caveat.
 - `CONTRIBUTING.md` — contribution and review expectations.
 
 ## Status and safeguards
