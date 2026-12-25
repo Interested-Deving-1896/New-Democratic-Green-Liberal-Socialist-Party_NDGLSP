@@ -127,3 +127,13 @@
 - The Elections NL public registration page says appoint both CFO and auditor before application, while *Elections Act* s. 302 sets the auditor appointment within 30 days after registration; reconcile in writing before any filing.
 - Municipal elections have a distinct *Municipal Elections Act* disclosure regime; elected candidates file within 90 days and disclose contributions above $100 (subject to municipal regulations). The Act was under review in late 2026; check the outcome and local regulations before any activity.
 - No party name, petition, registration, CFO/auditor appointment, dues, contributions, local organization, or campaign activity is authorized or performed by this research.
+
+
+## Jurisdiction research continuation — Québec
+
+- Use `docs/compliance/quebec-provincial-and-municipal-party-authorization-finance-2026-12-20.md` for the 1 July 2026 *Election Act* codification: provincial party authorization requires 100 qualified-elector member support slips, a $500 refundable deposit, a two-candidate undertaking, name screening/reservation (up to six months), and continuous maintenance of 100 qualified-elector members with valid cards.
+- Québec's provincial party authorities are statutorily organized at electoral-division, regional, or Québec level; they are not a uniform seven-tier government hierarchy. A party must submit a 100-member name/address list by April 30 and its annual audited financial report by April 30; election-expense return is due by day 90 after polling.
+- Member support slips become public information after authorization except phone/email; the annual member list is also submitted to the CEO, whose access/public status must be confirmed. This is a high-priority privacy/data-minimization gate. No real member/elector data may enter Git or public trackers.
+- Provincial contributions are elector-only, generally $100 per calendar year plus a separate additional $100 in a general-election or qualifying by-election context. Annual dues up to $25 are permitted regardless of age; excess is a contribution requiring a qualified elector. Corporate/union contributions are prohibited.
+- Municipal party authorization is separate: 100/50/25 member signatures based on municipality population for municipalities of 5,000 or more; under 5,000, candidates may form tickets recognized by the returning officer. Municipal party contributions and tax-credit rules are distinct; school elections require separate analysis.
+- No name reservation, membership recruitment, authorization, deposit, account, dues, contribution, or campaign activity is authorized or performed by this research.
