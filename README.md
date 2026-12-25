@@ -36,13 +36,15 @@ Not every province uses every tier or permits a party-branded organization at ev
 ## Repository map
 
 - `docs/blueprint.md` — source-derived overview and design principles.
-- `docs/governance/constitution-draft.md` — constitutional and bylaw working draft.
+- `docs/governance/constitution-draft.md` — expanded constitution and bylaws draft (not adopted).
 - `docs/policy/platform.md` — seven-level policy framework.
 - `docs/policy/policy-development-framework.md` — formalizes the founding four-layer stack, four standing committee reviews, inverted subsidiarity, jurisdiction/evidence/costing/rights/metrics requirements, member adoption gates, and AI limits.
 - `docs/policy/policy-plank-template.md` — reusable policy proposal template with all four layers, evidence, alternatives, costing, implementation, evaluation, rights/privacy, committee findings, and member decision fields.
 - `docs/organization/architecture.md` — branch model and subsidiarity.
 - `docs/organization/jurisdiction-matrix-template.md` — jurisdiction-by-jurisdiction research worksheet.
 - `docs/governance/operating-model.md` — proposed member governance and due-process model.
+- `docs/governance/decision-rights-and-eligibility-matrix.md` — separates internal members, statutory electors/declarants, petition signers, contributors, candidates, officers, volunteers, community participants and Indigenous rights-holders.
+- `docs/governance/internal-voting-and-meeting-procedures-options.md` — meeting, internal election, petition, referendum, endorsement and appeal procedure options.
 - `docs/policy/proposal-template.md` — reusable four-layer policy proposal and impact template.
 - `docs/policy/constitutional-authority-map.md` — preliminary federal/provincial/local authority screen and proposal register.
 - `docs/compliance/readiness-gates.md` — staged founding, legal, privacy, finance, and launch gates.
