@@ -156,3 +156,13 @@
 - Contributions cannot be accepted until a person becomes an official candidate; the Candidate's Financial Report is due within 60 business days after polling day and becomes public. Local municipal and school elections are separate, with no party-registration route established by this research.
 - Next Territorial General Election is listed by Elections NWT as 5 October 2027. This is calendar awareness only, not authorization for candidate recruitment, endorsement, fundraising, spending, or campaign activity.
 - No party registration, local party, candidate, Official Agent, campaign account, contribution, or campaign activity is authorized or performed by this research.
+
+
+## Jurisdiction research continuation — Nunavut
+
+- Use `docs/compliance/nunavut-electoral-model-and-candidate-finance-2026-12-20.md` to record that the reviewed *Nunavut Elections Act* provides a candidate/financial-agent electoral-finance framework, not a formal territorial party-registration or party-finance process. Confirm this with Elections Nunavut before treating it as a final legal conclusion.
+- The Act prohibits election campaigning by non-resident individuals and by corporations/other entities that are neither established under Nunavut law nor carrying on compliant business in Nunavut, subject to a narrow good-faith support/public-policy statement exception. Contributions are only accepted during the election period after candidate acceptance and by the financial agent.
+- Individual/corporate/unincorporated-association contributors are capped at $2,500 per candidate per election period, with transportation/accommodation exception; anonymous contributions are capped at $100 each and $2,500 total, with a distinct fundraising-event reporting rule. Unincorporated associations must provide source lists or make them publicly inspectable when they have more than 25 sources.
+- Candidate expenses are capped at $30,000 including pre-election and election spending, with narrow travel/childcare/disability exceptions. Financial agent opens the account before contributions and no later than 21 days before election day; return due by end of post-election period (generally 60 days) and becomes public.
+- Elections Nunavut administers territorial, municipal, and DEA elections; next municipal general election listed as 25 October 2027. Verify exact Part VII application and forms by event.
+- No party registration, candidate, financial agent, contribution, local slate, or campaign activity is authorized or performed by this research.
