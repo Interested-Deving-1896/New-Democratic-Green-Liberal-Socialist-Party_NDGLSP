@@ -47,17 +47,30 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `docs/digital/architecture.md` — public, membership, finance, and security boundaries.
 - `docs/bc-pilot/launch-plan.md` — proposed BC local elector-organization pilot.
 - `docs/privacy/pipa-policy-draft.md` — privacy-policy working draft; not ready for use until reviewed.
+- `docs/privacy/data-governance-architecture.md` — entity/activity-specific legal scope, data classification, purpose/collection gates, member/elector/donor separation, youth safeguards, access controls, cross-jurisdiction transfers, public disclosure, retention, incident response, and no-personal-data-in-Git boundary.
+- `docs/privacy/privacy-impact-assessment-template.md` — reusable PIA, data-flow, threat/risk, disclosure, retention, and approval template. Both are proposals; no live data collection or processing is authorized.
 - `docs/finance/open-collective.md` — Open Collective and financial-separation design.
 - `docs/compliance/validation-register.md` — legal and factual claims requiring verification.
-- `docs/compliance/decision-register.md` — evidence classes, unresolved questions, and human decision status.
+- `docs/compliance/bc-local-elector-organization-verification-2026-12-22.md` — dated Elections BC source check of local elector-organization requirements and timing; planning only, with no jurisdiction selected or activity authorized.
+- `docs/project/review-and-merge-metrics.md` — project review-state definitions, sequencing, and the owner's explicit review-deferral direction.
+- `docs/compliance/decision-register.md` — evidence classes, unresolved questions, and human decision log.
 - `docs/compliance/legal-research-2026-12-17.md` and `docs/compliance/legal-research-addendum-2026-12-18.md` — dated federal/BC official-source research, including the 2026 federal political-party privacy provisions.
 - `docs/compliance/bc-jurisdiction-and-entity-research-2026-12-18.md` — BC local-authority mapping, elector-organization statutory pathway, separate society route, privacy implications, and 2026 election timing.
-- `docs/compliance/bc-provincial-party-and-finance-research-2026-12-18.md` — BC provincial political-party registration, contribution eligibility/limits, membership-dues implications, annual reporting, and finance separation.
+- `docs/compliance/bc-provincial-party-and-finance-research-2026-12-18.md` — dated BC provincial party-registration and political-finance research, including contribution eligibility/limits, membership-dues implications, annual reporting, and finance separation.
 - `docs/compliance/ontario-provincial-party-and-municipal-finance-research-2026-12-18.md` — Ontario provincial-party registration, membership-fee rules, transfer restrictions, and municipal-election separation.
 - `docs/compliance/alberta-provincial-party-and-finance-research-2026-12-19.md` — Alberta party qualification, mandatory incorporation, currentness caveats after 2025–2026 amendments, name-screening risk, and municipal separation.
 - `docs/compliance/saskatchewan-provincial-party-and-finance-research-2026-12-19.md` — Saskatchewan party-petition threshold, E-509/E-510 application forms, chief official agent/auditor roles, contributions, tax credits, and unresolved municipal/privacy work.
 - `docs/compliance/manitoba-provincial-party-and-finance-research-2026-12-19.md` — Manitoba party qualification and petition routes, name rules, financial officer/auditor requirements, contributions and membership fees, reporting, and advertising ethics.
 - `docs/compliance/manitoba-municipal-election-finance-research-2026-12-19.md` — Manitoba municipal candidate-finance rules, municipality-specific expense bylaws, contribution ceilings, reporting, Winnipeg's separate materials, and third-party/party distinctions.
+- `docs/compliance/nova-scotia-provincial-party-and-finance-research-2026-12-20.md` — Nova Scotia party registration, distributed petition threshold, Form 3, official agents/auditor, contribution rules, reporting, and unresolved 2026 statutory-currentness questions.
+- `docs/compliance/prince-edward-island-provincial-party-and-municipal-finance-research-2026-12-20.md` — *Election Act* s. 24 party-registration routes, 0.35% petition formula, $1,000 fee, name-confusion review, official-agent/auditor sequence, PEI-resident individual contributions, 2026 $3,400 limit, membership-fee treatment, annual/election reporting, municipal candidate-centred bylaws, and the dated 2019 *Election Expenses Act* consolidation caveat.
+- `docs/compliance/new-brunswick-provincial-party-and-municipal-finance-research-2026-12-20.md` — 10-district-association/10-candidate/convention qualification route, party-name confusion rule, statutory officer roles, Bill 18 (Royal Assent 11 December 2026) residency and $50 annual limit adjustments, $25 membership-dues exception, financial reporting, third-party advertising, and separate municipal candidate-finance rules.
+- `docs/compliance/newfoundland-and-labrador-provincial-party-and-municipal-finance-research-2026-12-20.md` — three party-registration routes (12 candidates or 1,000-elector petition), no registration fee, CFO/auditor and 90-day assets/liabilities statement, individual/corporate/union contributions without a contribution cap, $25 annual dues exception, public disclosure over $100, annual/campaign reporting, CPI-indexed expense limits, and separate municipal contribution disclosure.
+- `docs/compliance/quebec-provincial-and-municipal-party-authorization-finance-2026-12-20.md` — 100 qualified-elector member authorization threshold, $500 refundable deposit, name reservation and confusion screening, 100-member ongoing/annual-list obligations, two-candidate rule, statutory party authorities, elector-only $100 contribution limit plus election-year amount, $25 dues exception, municipal party thresholds (100/50/25 by population), and member-data/public-record safeguards.
+- `docs/compliance/yukon-territorial-party-registration-and-finance-2026-12-20.md` — 100-member registration signatures, no registration fee, CEO meeting/application process, name-confusion test/no advance name reservation, two-candidate requirement, unrestricted contributor classes and amount limits, $50 anonymous/unincorporated-group controls, $250 public-disclosure threshold, annual March 31 revenue return, election reporting deadline discrepancy, and separate municipal/LAC/school elections.
+- `docs/compliance/northwest-territories-electoral-model-and-candidate-finance-2026-12-20.md` — consensus-government model with no territorial party-registration or party-financing mechanism; candidate-only $1,500 contribution cap per donor, NWT-resident donor eligibility, $100 anonymous cap per donor/$1,500 campaign total, $30,000 candidate spending limit, 60-business-day report, and distinct municipal/school systems.
+- `docs/compliance/nunavut-electoral-model-and-candidate-finance-2026-12-20.md` — no formal party-registration/party-finance route identified; candidate-only finance under the 2025 *Elections Act* consolidation; $2,500 donor cap, $100 anonymous cap per gift/$2,500 aggregate, $30,000 campaign spending limit, NWT-residency/territorial-entity campaigning restrictions, financial-agent controls, public returns, and distinct municipal/DEA election rules.
+- `docs/compliance/canadian-jurisdiction-comparison-matrix-2026-12-20.md` — side-by-side synthesis of federal, all provinces, and all territories, including registration routes, contribution/dues differences, municipal/local structures, privacy, name-screening, and currentness caveats. It preserves the seven-level organizing proposal as a conceptual model rather than a universal legal hierarchy.
 - `CONTRIBUTING.md` — contribution and review expectations.
 
 ## Status and safeguards
@@ -93,54 +106,3 @@ FSA can validate and plan repository work; it cannot adopt policy, register an o
 ## Disclaimer
 
 This repository is organizational research and drafting material, not legal, financial, tax, privacy, or electoral advice. Obtain qualified advice and written confirmation from the relevant electoral authority before relying on any proposed structure or procedure.
-
-
-## Additional provincial research — Nova Scotia
-
-- `docs/compliance/nova-scotia-provincial-party-and-finance-research-2026-12-20.md` — Nova Scotia party registration, distributed petition threshold, Form 3, official agents/auditor, contribution rules, reporting, and unresolved 2026 statutory-currentness questions.
-
-
-## Additional provincial research — Prince Edward Island
-
-- `docs/compliance/prince-edward-island-provincial-party-and-municipal-finance-research-2026-12-20.md` — *Election Act* s. 24 party-registration routes, 0.35% petition formula, $1,000 fee, name-confusion review, official-agent/auditor sequence, PEI-resident individual contributions, 2026 $3,400 limit, membership-fee treatment, annual/election reporting, municipal candidate-centred bylaws, and the dated 2019 *Election Expenses Act* consolidation caveat.
-
-
-## Additional provincial research — New Brunswick
-
-- `docs/compliance/new-brunswick-provincial-party-and-municipal-finance-research-2026-12-20.md` — 10-district-association/10-candidate/convention qualification route, party-name confusion rule, statutory officer roles, Bill 18 (Royal Assent 11 December 2026) residency and $50 annual limit adjustments, $25 membership-dues exception, financial reporting, third-party advertising, and separate municipal candidate-finance rules.
-
-
-## Additional provincial research — Newfoundland and Labrador
-
-- `docs/compliance/newfoundland-and-labrador-provincial-party-and-municipal-finance-research-2026-12-20.md` — three party-registration routes (12 candidates or 1,000-elector petition), no registration fee, CFO/auditor and 90-day assets/liabilities statement, individual/corporate/union contributions without a contribution cap, $25 annual dues exception, public disclosure over $100, annual/campaign reporting, CPI-indexed expense limits, and separate municipal contribution disclosure.
-
-
-## Additional provincial research — Québec
-
-- `docs/compliance/quebec-provincial-and-municipal-party-authorization-finance-2026-12-20.md` — 100 qualified-elector member authorization threshold, $500 refundable deposit, name reservation and confusion screening, 100-member ongoing/annual-list obligations, two-candidate rule, statutory party authorities, elector-only $100 contribution limit plus election-year amount, $25 dues exception, municipal party thresholds (100/50/25 by population), and member-data/public-record safeguards.
-
-
-## Additional territorial research — Yukon
-
-- `docs/compliance/yukon-territorial-party-registration-and-finance-2026-12-20.md` — 100-member registration signatures, no registration fee, CEO meeting/application process, name-confusion test/no advance name reservation, two-candidate requirement, unrestricted contributor classes and amount limits, $50 anonymous/unincorporated-group controls, $250 public-disclosure threshold, annual March 31 revenue return, election reporting deadline discrepancy, and separate municipal/LAC/school elections.
-
-
-## Additional territorial research — Northwest Territories
-
-- `docs/compliance/northwest-territories-electoral-model-and-candidate-finance-2026-12-20.md` — consensus-government model with no territorial party-registration or party-financing mechanism; candidate-only $1,500 contribution cap per donor, NWT-resident donor eligibility, $100 anonymous cap per donor/$1,500 campaign total, $30,000 candidate spending limit, 60-business-day report, and distinct municipal/school systems.
-
-
-## Additional territorial research — Nunavut
-
-- `docs/compliance/nunavut-electoral-model-and-candidate-finance-2026-12-20.md` — no formal party-registration/party-finance route identified; candidate-only finance under the 2025 *Elections Act* consolidation; $2,500 donor cap, $100 anonymous cap per gift/$2,500 aggregate, $30,000 campaign spending limit, NWT-residency/territorial-entity campaigning restrictions, financial-agent controls, public returns, and distinct municipal/DEA election rules.
-
-
-## Canadian jurisdiction comparison matrix
-
-- `docs/compliance/canadian-jurisdiction-comparison-matrix-2026-12-20.md` — side-by-side synthesis of federal, all provinces, and all territories, including registration routes, contribution/dues differences, municipal/local structures, privacy, name-screening, and currentness caveats. It preserves the seven-level organizing proposal as a conceptual model rather than a universal legal hierarchy.
-
-
-## Privacy and data governance architecture
-
-- `docs/privacy/data-governance-architecture.md` — entity/activity-specific legal scope, data classification, purpose/collection gates, member/elector/donor separation, youth safeguards, access controls, cross-jurisdiction transfers, public disclosure, retention, incident response, and no-personal-data-in-Git boundary.
-- `docs/privacy/privacy-impact-assessment-template.md` — reusable PIA, data-flow, threat/risk, disclosure, retention, and approval template. Both are proposals; no live data collection or processing is authorized.
