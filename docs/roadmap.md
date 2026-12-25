@@ -22,6 +22,7 @@
 - Record source versions, effective dates, checked dates, and independent review for every legal claim.
 - Incorporate the 18 December 2026 federal/BC legal research addendum, especially the Canada Elections Act sections 446.2–446.7 privacy regime and its scoped interaction with BC privacy law; obtain counsel review before relying on it.
 - Use `docs/compliance/bc-jurisdiction-and-entity-research-2026-12-18.md` as the first jurisdiction-specific implementation sheet; it corrects the LECFA citation for the 50-member threshold to s. 30.07 and maps BC local authorities separately.
+- Use `docs/compliance/bc-provincial-party-and-finance-research-2026-12-18.md` for the distinct provincial Election Act party pathway, registration prerequisites, annual reporting, contribution eligibility/limits, and membership-dues implications. Resolve entity choice and obtain electoral-finance advice before any dues, contributions, or registration activity.
 
 ## Workstream 3A — governance operating model
 - Use `docs/governance/operating-model.md` to define decision classes, member rights, meeting procedures, delegated authority, conflicts, due process, and appeals.
