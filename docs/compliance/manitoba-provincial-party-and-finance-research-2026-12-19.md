@@ -1,0 +1,126 @@
+# Manitoba provincial political-party registration and finance research
+
+**Research date:** 19 December 2026  
+**Jurisdiction:** Manitoba provincial elections  
+**Primary sources:** Manitoba legislation and Elections Manitoba  
+**Status:** Research snapshot only; not legal advice and not authority to register, fundraise, endorse candidates, or campaign.
+
+## Scope and source currency
+
+This note concerns registration and financing of a Manitoba provincial political party under *The Election Financing Act* (EFA), C.C.S.M. c. E27. The Manitoba Laws consolidation reviewed for this note states that it is current as of 17 December 2026 and has been in effect since 1 January 2026. It includes amendments from S.M. 2025, c. 46. Elections Manitoba's live political-party, contributions, and forms pages were also reviewed on 19 December 2026.
+
+Official sources:
+- [The Election Financing Act, C.C.S.M. c. E27](https://web2.gov.mb.ca/laws/statutes/ccsm/e027.php) — current consolidation, version date 17 December 2026.
+- [Elections Manitoba — Political Parties](https://www.electionsmanitoba.ca/en/Political_Participation/Registered_Political_Parties)
+- [Elections Manitoba — Contributions](https://electionsmanitoba.ca/En/Political_Participation/Making_Political_Contribution)
+- [Elections Manitoba — Forms and Guides](https://www.electionsmanitoba.ca/en/resources/Guides)
+- [S.M. 2025, c. 46 — The Election Financing Amendment and Elections Amendment Act](https://web2.gov.mb.ca/laws/statutes/2025/c04625.php?lang=en)
+
+## 1. What provincial registration does
+
+Under EFA s. 4, registration is required for a political party to:
+- have its name or abbreviation identified on a ballot;
+- issue tax receipts for contributions; and
+- receive reimbursement for election expenses.
+
+Elections Manitoba describes a political party as an association, organization, or affiliation of voters forming a political organization, one purpose of which is to endorse and support candidates in elections. This provincial statutory concept should not be confused with an internal non-electoral chapter or a separate community organization.
+
+## 2. Registration routes and timing
+
+EFA s. 6 provides different eligibility routes depending on when the application is made:
+
+- **Outside a general-election period:** the party must hold at least four seats in the Legislative Assembly, or submit a petition signed by at least 2,500 people whose names are on the register of voters under *The Elections Act* and who support registration.
+- **During a general-election period:** the party must have held at least four seats when the election was called, or endorse at least five candidates in that general election.
+
+A party relying on the petition route must submit it sufficiently early for the Chief Electoral Officer (CEO) to verify and approve it before an election is called if it wants the party name or abbreviation to appear on ballots. The CEO may verify petition accuracy and request additional information or evidence (EFA s. 9).
+
+The 2025 amendment changed the petition test to people on the voter register, rather than the prior test based on people who voted in the previous election. The current consolidated Act reflects this change.
+
+**Operational boundary:** no petition is being prepared or circulated, no voter information is being collected, and no registration application is being filed.
+
+## 3. Application contents and name controls
+
+EFA s. 5 requires an application to include:
+- proposed registered party name and any abbreviation;
+- name or abbreviation for ballot use;
+- leader, president, and financial officer names/contact details, with the financial officer's signed consent;
+- a contact person and address for party communications;
+- auditor name/contact details and signed consent; and
+- an audited party financial statement, including assets and liabilities, dated no more than 60 days before filing.
+
+Under s. 7, a party pursuing the petition route may request written reservation of a proposed name while the petition circulates. A name may be reserved for six months, with extensions at the CEO's discretion. Section 8 prohibits the word “Independent” and names likely to be confused with a registered party or a name already reserved.
+
+The current NDGLSP working name does **not** appear to be automatically disqualified by the specific word restrictions in EFA s. 8. However, name similarity, abbreviation, and other applicable naming requirements remain subject to the CEO's determination. No name reservation or regulator contact has been made.
+
+## 4. Financial officer, auditor, accounts, and records
+
+- EFA s. 20 requires every registered party to appoint a financial officer and file the person's contact details and signed consent with the CEO. A candidate or leadership contestant cannot serve as the party's financial officer.
+- EFA s. 21 assigns the financial officer responsibility for administering the party's finances and maintaining proper accounts and records.
+- EFA s. 27 requires a separate financial-institution account in the party's name and controls deposits and disbursements.
+- EFA ss. 28–30 govern audit requirements, auditor reports, and auditor fees.
+
+Elections Manitoba's forms page currently lists Form 901 (financial officer appointment/consent) and Form 927 (auditor appointment/consent), among other party forms. Use current regulator forms and directions at the time of any future application.
+
+## 5. Contributions and membership fees
+
+EFA ss. 31–39 govern contributions to registered parties, candidates, constituency associations, and leadership contestants.
+
+The current Act and Elections Manitoba guidance establish:
+- only individuals normally resident in Manitoba may contribute;
+- the annual contribution limit is **$5,000 per individual**, aggregated across one or more provincial political entities (with a separate $3,000 leadership-contest-period limit);
+- corporations and unions may not contribute;
+- contributions include money, property, and services, with non-monetary contributions valued at market value;
+- cash contributions are limited to **$25**;
+- contributions must be made from the contributor's own resources and cannot be reimbursed or compensated; and
+- fees paid for membership in a political party are expressly treated as contributions under EFA s. 32(3).
+
+This means the source blueprint's proposed internal membership age of 14 cannot be converted into a Manitoba dues policy without legal analysis. The contribution eligibility rule is tied to the contributor's Manitoba residence, not merely internal membership status. No dues, contributions, membership payments, or fundraising are being solicited or accepted.
+
+Elections Manitoba states that only monetary contributions to a registered party or registered candidate qualify for a tax receipt.
+
+## 6. Reporting, disclosure, and separation
+
+Under EFA s. 62:
+- the party financial officer must file an audited annual financial statement by **March 31** for the previous year;
+- the annual statement includes income, expenses, transfers, assets, and liabilities;
+- contributor information is separately reported, including a name-and-total statement for contributors at or above the statutory $250 annual threshold, and a separate contributor statement listing name, address, and total amount; and
+- an audited election financial statement is due within **four months after election day**.
+
+Section 62(3) requires election income, election expenses, and transfers reported in an election statement to be kept out of the party's annual statement for the election year. This is a statutory reporting separation and reinforces the need for separate books and clear classification.
+
+The CEO makes specified filed financial information available to the public under EFA s. 71. Record-retention duties are addressed in s. 72.
+
+## 7. Advertising ethics and pre-election rules
+
+EFA s. 61.1, added by S.M. 2025, c. 46, requires every registered party to establish and implement an advertising code of ethics. The code must govern advertising by or on behalf of the party, its constituency associations, endorsed candidates, and leadership contestants; it must include a complaints procedure and be made publicly available. The party itself is responsible for administering the code and addressing complaints.
+
+The Act also contains pre-election advertising rules and limits. These must be assessed before any public communications that could qualify as regulated advertising. The code should not be drafted as a substitute for the statutory financial officer's responsibilities or regulator guidance.
+
+## 8. Constituency associations and municipal elections
+
+EFA separately regulates constituency associations as party-support entities. They are not proof that every internal branch level in the Gemini seven-tier model can be established as a statutory political entity. Any Manitoba constituency association must be assessed under the Act's own definitions, registration, financial-officer, contribution, transfer, and reporting provisions.
+
+This research note does not establish a municipal party or local elector-organization pathway equivalent to British Columbia's LECFA model. Manitoba municipal elections, including Winnipeg and other municipalities, require separate review of the applicable municipal statute, election bylaw, local financing provisions, and regulator/municipal guidance. Provincial party registration must not be treated as automatic municipal electoral authorization.
+
+## 9. Implications for NDGLSP
+
+1. Manitoba uses a 2,500-person voter-register petition route outside a general-election period when the party does not hold four Assembly seats. Petition timing is material because the CEO must verify it before an election call for ballot identification.
+2. The proposed party name is not facially barred by the specific words listed in EFA s. 8, but name-confusion review and formal regulator determination remain necessary.
+3. Manitoba membership fees are political contributions. The source's youth-membership proposal must be separated from dues eligibility and contribution compliance.
+4. A Manitoba party requires its own financial officer, auditor, party account, audited statements, contributor records, and advertising code of ethics.
+5. Election reporting and annual reporting have express separation rules. Do not combine campaign finance with general community-project finance.
+6. The 2025 amendments are already reflected in the consolidation effective 1 January 2026; older guides should be checked against the current Act.
+7. Do not infer municipal party rights from provincial registration or constituency-association status.
+
+## 10. Open questions and next verification
+
+- Confirm the exact petition form instructions, signature certification, collection/verification mechanics, and lead time with Elections Manitoba before any future petition activity.
+- Confirm the current application and name-reservation forms and any current CEO directions.
+- Review the full current EFA provisions on contribution returns, fundraising events, transfers, loans, pre-election advertising, third-party advertising, audit thresholds, and records retention before any operational finance design.
+- Determine whether any proposed non-electoral Manitoba chapter is a political party, constituency association, third party, society, or unincorporated association for the activity it actually undertakes.
+- Research municipal election rules separately for each intended municipality.
+- Obtain Manitoba electoral-finance and privacy counsel review before registration, dues, contributions, data collection, advertising, or campaign activity.
+
+## 11. No-action statement
+
+This is a research artifact only. No party registration, name reservation, petition, candidate endorsement, fundraising, contribution acceptance, member/elector data collection, advertising, municipal registration, or campaign activity has been undertaken or authorized.
