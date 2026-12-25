@@ -1,0 +1,51 @@
+name: Validate NDGLSP Project Profile
+
+on:
+  pull_request:
+    paths:
+      - "config/fsa-project-profile.yml"
+      - "schemas/ndglsp-project-profile.schema.json"
+      - "scripts/validate_project_profile.py"
+      - "tests/test_project_profile.py"
+      - ".github/workflows/validate-ndglsp-profile.yml"
+  push:
+    branches: [main]
+    paths:
+      - "config/fsa-project-profile.yml"
+      - "schemas/ndglsp-project-profile.schema.json"
+      - "scripts/validate_project_profile.py"
+      - "tests/test_project_profile.py"
+      - ".github/workflows/validate-ndglsp-profile.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-profile:
+    name: Validate FSA project profile
+    runs-on: ubuntu-latest
+    steps:
+      # Validate the exact pull-request head commit, not GitHub's synthetic
+      # pull-request merge ref, so the tested source matches the proposed changes.
+      - name: Download exact source archive
+        env:
+          SOURCE_REPOSITORY: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
+          SOURCE_REF: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          set -euo pipefail
+          archive_url="https://codeload.github.com/${SOURCE_REPOSITORY}/tar.gz/${SOURCE_REF}"
+          curl --fail --location --retry 3 --silent --show-error \
+            --output "$RUNNER_TEMP/ndglsp-source.tar.gz" "$archive_url"
+          mkdir -p "$GITHUB_WORKSPACE"
+          tar -xzf "$RUNNER_TEMP/ndglsp-source.tar.gz" \
+            --strip-components=1 --no-same-owner --no-same-permissions \
+            -C "$GITHUB_WORKSPACE"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install --disable-pip-version-check PyYAML jsonschema
+      - name: Validate profile
+        run: python scripts/validate_project_profile.py
+      - name: Run regression tests
+        run: PYTHONPATH=scripts python -m unittest discover -s tests -p 'test_project_profile.py' -v

@@ -59,3 +59,25 @@ Before deployment, assess:
 - No donor/member list publication.
 - No public mirroring of raw bank statements.
 - No claim that the platform itself establishes statutory compliance.
+
+
+## Current product-structure findings (checked 2026-12-17)
+
+The official Open Collective materials clarify several architectural points that should shape any future evaluation:
+
+- **Open Collective is the software platform and public financial ledger; it is not itself the bank account or legal/financial home for a Collective.** A fiscal host is the separate legal organization that holds funds, administers payments, and assumes financial, accounting, tax, and compliance responsibilities. See the [Open Collective fiscal-host documentation](https://documentation.opencollective.com/fiscal-hosts/fiscal-hosts) and [Open Collective's fiscal-hosting overview](https://opencollective.com/fiscal-hosting).
+- A Collective that receives or pays out money needs an eligible fiscal host, unless it is operating through an appropriately constituted independent organization with the required financial accounts and payment arrangements. Host eligibility, geography, mission restrictions, fees, and terms vary; do not assume a host will accept a political party or an affiliated activity.
+- **Open Source Collective is a distinct US nonprofit fiscal host**, not simply another name for the Open Collective platform. Its published mission is focused on open-source projects and adjacent communities. Do not assume it is an eligible host for NDGLSP party, electoral, or general civic activities.
+- The GitHub repository at https://github.com/opencollective/opencollective describes itself as the issue/RFC tracker and says the product's code is split across separate repositories (including API, frontend, PDF, REST, and image services). It is not a single self-hostable application repository. A self-hosting proposal therefore requires a separate architecture, licensing, dependency, deployment, security, and maintenance assessment for the relevant codebases.
+
+### NDGLSP decision
+
+The current recommended scope is **evaluate Open Collective as a possible non-election community-project ledger only**. Do not create an NDGLSP Collective, apply to a fiscal host, connect payment processors, or accept funds as part of this repository work. First obtain a written view from a qualified Canadian accountant and lawyer on whether the proposed activity, entity, fiscal-host relationship, and platform arrangement are permissible and how they must be accounted for and disclosed.
+
+### Product references
+
+- Platform: https://opencollective.com/
+- Official documentation: https://documentation.opencollective.com/
+- Fiscal-host model: https://documentation.opencollective.com/fiscal-hosts/fiscal-hosts
+- Platform overview / issue tracker: https://github.com/opencollective/opencollective
+- Open Source Collective's separate fiscal-host information: https://oscollective.org/

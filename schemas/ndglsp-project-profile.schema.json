@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NDGLSP FSA Project Profile",
+  "type": "object",
+  "required": ["schema_version", "project", "governance_model", "workstreams", "safeguards"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "project": {
+      "type": "object",
+      "required": ["id", "name", "repository", "source_basis", "status", "visibility"],
+      "properties": {
+        "id": {"const": "ndglsp"},
+        "name": {"const": "New Democratic Green Liberal Socialist Party"},
+        "repository": {"const": "Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP"},
+        "source_basis": {"type": "string", "minLength": 1},
+        "status": {"enum": ["proposal", "draft", "review"]},
+        "visibility": {"const": "public"}
+      },
+      "additionalProperties": false
+    },
+    "governance_model": {
+      "type": "object",
+      "required": ["organizing_levels", "ideological_stack", "subsidiarity"],
+      "properties": {
+        "organizing_levels": {"type": "array", "minItems": 7, "uniqueItems": true, "items": {"enum": ["federal", "provincial_territorial", "regional", "county", "municipal", "district", "township"]}},
+        "ideological_stack": {"type": "array", "minItems": 4, "maxItems": 4, "uniqueItems": true, "items": {"enum": ["democratic_bedrock", "eco_green_skeleton", "liberal_public_frame", "socialist_community_ecosystem"]}},
+        "subsidiarity": {"const": "inverted"}
+      },
+      "additionalProperties": false
+    },
+    "workstreams": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "status", "human_review_required"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+          "status": {"enum": ["proposed", "drafting", "research", "review"]},
+          "human_review_required": {"const": true}
+        },
+        "additionalProperties": false
+      }
+    },
+    "safeguards": {
+      "type": "object",
+      "required": ["no_membership_data", "no_donor_data", "no_campaign_finance", "no_candidate_endorsement", "no_legal_registration", "no_automatic_merge", "read_only_planning"],
+      "properties": {
+        "no_membership_data": {"const": true},
+        "no_donor_data": {"const": true},
+        "no_campaign_finance": {"const": true},
+        "no_candidate_endorsement": {"const": true},
+        "no_legal_registration": {"const": true},
+        "no_automatic_merge": {"const": true},
+        "read_only_planning": {"const": true}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

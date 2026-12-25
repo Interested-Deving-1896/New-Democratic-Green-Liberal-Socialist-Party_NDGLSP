@@ -1,0 +1,77 @@
+# NDGLSP development roadmap
+
+> All items below are project work proposals. No constitutional text, platform plank, legal structure, or launch plan is adopted by this roadmap.
+
+## Workstream 1 — source of truth and decisions
+- Preserve the uploaded Gemini discussion as the founding source.
+- Maintain a terminology map and source-to-document traceability.
+- Record every material amendment with rationale, reviewer, date, and status.
+- Separate source-derived proposals, independently verified facts, options, and approved decisions.
+
+## Workstream 2 — governance and constitution
+- Refine the four-layer stack and seven-level organizing model.
+- Define branch creation, recognition, delegation, representation, and dispute resolution.
+- Resolve membership categories and voting eligibility without conflating internal membership with statutory elector declarations.
+- Design fair petition, referendum, confidence, appeal, and conflict-of-interest processes.
+- Keep numerical thresholds from the source as unratified options until deliberated.
+
+## Workstream 3 — jurisdiction and legal validation
+- Use `docs/organization/jurisdiction-matrix-template.md` to map each province/territory and exact local authority.
+- Distinguish internal chapters, incorporated associations, registered parties, electoral district associations, elector organizations, and candidate committees.
+- Keep Indigenous governments and rights-holders outside the party's proposed branch hierarchy and respect their distinct status.
+- Record source versions, effective dates, checked dates, and independent review for every legal claim.
+- Incorporate the 18 December 2026 federal/BC legal research addendum, especially the Canada Elections Act sections 446.2–446.7 privacy regime and its scoped interaction with BC privacy law; obtain counsel review before relying on it.
+- Use `docs/compliance/bc-jurisdiction-and-entity-research-2026-12-18.md` as the first jurisdiction-specific implementation sheet; it corrects the LECFA citation for the 50-member threshold to s. 30.07 and maps BC local authorities separately.
+
+## Workstream 3A — governance operating model
+- Use `docs/governance/operating-model.md` to define decision classes, member rights, meeting procedures, delegated authority, conflicts, due process, and appeals.
+- Treat source-proposed petition and referendum thresholds as options pending member deliberation.
+
+## Workstream 3B — policy development controls
+- Use `docs/policy/proposal-template.md` for jurisdiction, evidence, cost, alternatives, trade-offs, implementation, and measurable outcomes.
+- Use `docs/policy/constitutional-authority-map.md` as a preliminary federal/provincial/local authority screen; its entries are research leads, not final legal determinations.
+- Require all four-layer review notes and record dissent and uncertainty.
+- Build separate federal, provincial/territorial, and local legal matrices.
+- Verify current Elections Canada and provincial/territorial electoral authority requirements.
+- For any BC pilot, identify the exact local authority and legal form before relying on local elector-organization rules.
+- Validate party name, corporate structure, financial-agent roles, contribution/expense rules, reporting, and privacy obligations.
+- Record primary-source URL, version/effective date, checked date, exact claim, jurisdiction, and reviewer.
+
+## Workstream 4 — policy platform
+- Expand each of the four layers into policy proposals.
+- Assign each proposal to the government level that actually has authority.
+- Add costing, implementation options, distributional and environmental impact, labour implications, measurable outcomes, and trade-offs.
+- Do not present proposals as adopted platform commitments.
+
+## Workstream 5 — BC pilot feasibility
+- Compare candidate local jurisdictions and applicable legal pathways.
+- Verify all membership/elector thresholds, forms, deadlines, official roles, contribution rules, and disclosure duties against current Elections BC materials and legislation.
+- The reviewed Elections BC overview supports a minimum of 50 members in each jurisdiction for elector-organization registration; recheck the current guide and exact local route before relying on it. Treat the source's 75-person figure as an optional planning buffer, not a statutory requirement identified in the reviewed sources. See `docs/compliance/legal-research-2026-12-17.md`.
+- Do not collect signups or personal information while the legal and privacy gates remain unresolved.
+
+## Workstream 6 — privacy and data governance
+- Complete a privacy impact assessment before selecting any membership, CRM, survey, mailing, or payment system.
+- Define data controller roles, purpose limitation, consent, retention, access, security, breach response, and service-provider review.
+- Use synthetic fixtures only in development and tests.
+- Keep all personal membership and donor records out of this public repository.
+
+## Workstream 7 — non-election finance
+- Evaluate Open Collective and alternatives for non-election community projects only.
+- Verify terms, fiscal-host arrangements, fees, tax/accounting implications, and Canadian availability.
+- Keep statutory campaign funds, contributions, expenses, accounts, and filings segregated under the legally responsible financial officer.
+- Do not process funds through repository automation.
+
+## Workstream 8 — digital infrastructure and accessibility
+- Define a public website, accessible documentation, bilingual/localization approach, issue and proposal intake, and transparent decision records.
+- Design any future member platform only after privacy, legal, threat-model, and governance review.
+- Require accessibility testing, security review, backups, and incident response.
+
+## Workstream 9 — founding and launch readiness
+- Use `docs/compliance/readiness-gates.md` as the required staged approval model.
+- Keep repository CI and FSA planning read-only; legal filings, financial operations, data collection, and public launch require separate human authorization.
+- Use `docs/digital/architecture.md` to define security, privacy, accessibility, and public/private data boundaries before selecting services.
+
+## Workstream 9A — founding and launch readiness
+- Prepare founding-group review materials, draft communications, decision records, and a public FAQ.
+- Require documented approval of governance, privacy, legal, finance, and communications gates.
+- Do not claim registration, official status, electoral eligibility, or government affiliation unless verified and authorized.
