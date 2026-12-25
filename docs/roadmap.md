@@ -184,3 +184,11 @@
 - Do not put real member, elector, petition, donor, contributor, volunteer, candidate, or beneficiary data in GitHub, issues, PRs, CI logs, artifacts, public ledgers, or synthetic fixtures. No live collection until the PIA, privacy notice, legal authority, controls, training, and human approval gates are complete.
 - Resolve Québec support-slip/public-record implications and annual member-list status; federal CEA privacy provisions remain scoped to covered federal contexts; assess BC PIPA and other laws by entity/activity.
 - Keep Open Collective limited to genuinely separate community-project evaluation; no campaign-fund or personal-data integration without specific legal and processor review.
+
+
+## Policy development and platform workstream
+
+- Apply `docs/policy/policy-development-framework.md` to every plank. Preserve the founding discussion's Democratic Integrity, Eco-Health Impact, Public Asset & Labour, and Community Wealth committee names and criteria, alongside inverted subsidiarity and the four-layer stack.
+- Use `docs/policy/policy-plank-template.md` to require jurisdiction/authority mapping, evidence, cost ranges, alternatives, distributional impacts, rights-holder input, privacy/accessibility, measurable outcomes, and explicit member adoption records.
+- Do not treat the seven-level concept as a universal government hierarchy; each policy must be assigned to the actual competent authority. Indigenous rights-holders remain distinct.
+- No AI or committee may auto-adopt policies or make public commitments. Only the member body authorized by adopted constitution/bylaws can confer adopted-platform status.

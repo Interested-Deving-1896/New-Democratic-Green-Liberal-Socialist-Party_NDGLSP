@@ -38,6 +38,8 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `docs/blueprint.md` — source-derived overview and design principles.
 - `docs/governance/constitution-draft.md` — constitutional and bylaw working draft.
 - `docs/policy/platform.md` — seven-level policy framework.
+- `docs/policy/policy-development-framework.md` — formalizes the founding four-layer stack, four standing committee reviews, inverted subsidiarity, jurisdiction/evidence/costing/rights/metrics requirements, member adoption gates, and AI limits.
+- `docs/policy/policy-plank-template.md` — reusable policy proposal template with all four layers, evidence, alternatives, costing, implementation, evaluation, rights/privacy, committee findings, and member decision fields.
 - `docs/organization/architecture.md` — branch model and subsidiarity.
 - `docs/organization/jurisdiction-matrix-template.md` — jurisdiction-by-jurisdiction research worksheet.
 - `docs/governance/operating-model.md` — proposed member governance and due-process model.
