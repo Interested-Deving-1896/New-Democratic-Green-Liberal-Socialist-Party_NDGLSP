@@ -124,3 +124,47 @@ This research note does not establish a municipal party or local elector-organiz
 ## 11. No-action statement
 
 This is a research artifact only. No party registration, name reservation, petition, candidate endorsement, fundraising, contribution acceptance, member/elector data collection, advertising, municipal registration, or campaign activity has been undertaken or authorized.
+
+
+## 8. Live statutory reconciliation — 27 December 2026
+
+The Manitoba Laws page for *The Election Financing Act*, C.C.S.M. c. E27, states that the current version is effective from 1 January 2026 and current as of **25 December 2026**. Its legislative history includes **S.M. 2025, c. 46, Part 1**. This replaces the older 2024 consolidation basis used in the original research snapshot. The Manitoba Laws webpage is expressly labelled an unofficial version; use the bilingual official PDF and regulator instructions for formal reliance.
+
+### Party qualification and application
+
+Under current ss. 5–6 and Elections Manitoba's current party-registration page:
+
+- The application identifies the proposed registered and ballot names, leader, president, financial officer (with signed consent), auditor (with signed consent), communications contact/address, and an audited financial statement including assets/liabilities dated no more than 60 days before application.
+- Outside a general-election period, the party must hold at least four Assembly seats or file a petition signed by at least 2,500 persons on the provincial register of voters who support registration.
+- The petition must be filed early enough for the CEO to verify and approve it before the election is called if the party wishes its candidate endorsements to appear on the ballot.
+- During a general-election period, the party must have held at least four seats when the election was called or endorse at least five candidates in that general election.
+- The 2025 amendment citation appears directly in the current s. 6 text (S.M. 2025, c. 46, s. 2).
+
+### Contribution and membership treatment
+
+The current Act confirms:
+
+- Only an individual normally resident in Manitoba may contribute; corporations and unions are ineligible.
+- The general annual contribution cap is **$5,000** per individual across covered recipients, excluding contributions to leadership contestants during a leadership-contest period.
+- Contributions to one or more leadership contestants during a particular contest period are capped at **$3,000** per individual.
+- Cash contributions are capped at **$25**.
+- Fees paid for membership in a political party are expressly defined as contributions; do not apply an Ontario-style $25 membership exception in Manitoba.
+- The first two small non-monetary contributions in a year to the same recipient are excluded only where each has a market value not exceeding $25; this is not a general cash or membership-fee exemption.
+- Contribution records include the contributor's name, residential address, amount/value and date. Only Manitoba-resident individuals may accept contributions on a recipient's behalf.
+
+### Reporting, transfers and local separation
+
+Elections Manitoba's current party page states annual audited statements and contribution returns are due within three months after year-end; election-period audited statements are due within four months after election day. Party records must be retained for at least five years, and the party must maintain a dedicated bank account. The Act's transfer provisions permit specified transfers among a registered party, its constituency associations and endorsed candidates, while prohibiting other transfers. This is not authority for cross-jurisdiction pooling or community-project funds.
+
+Municipal candidate finance remains governed separately by local bylaws and municipal rules; the provincial party-registration and finance regime must not be projected onto municipal elections.
+
+### 2025 amendment and currentness notes
+
+The current statute's legislative history identifies S.M. 2025, c. 46, Part 1. The amended s. 6 qualification rule and s. 34 contribution-limit provisions are visible in the current text. The current s. 34 retains the $5,000 annual general cap and $3,000 leadership-contest cap; s. 32 expressly includes party membership fees as contributions. Verify the official bilingual PDF, current prescribed forms, and any current CEO guidelines before formal reliance.
+
+**Sources checked 27 December 2026:**
+- Manitoba Laws, *The Election Financing Act*, C.C.S.M. c. E27, current version as of 25 December 2026: https://web2.gov.mb.ca/laws/statutes/ccsm/e027.php
+- Elections Manitoba, Political Parties / registration / obligations: https://www.electionsmanitoba.ca/en/Political_Participation/Registered_Political_Parties/
+- Elections Manitoba, Contributions: https://www.electionsmanitoba.ca/En/Political_Participation/Making_Political_Contribution
+
+**Currentness status:** current online statutory text and Elections Manitoba guidance checked. The Manitoba Laws HTML version is expressly unofficial; confirm the bilingual PDF and current prescribed forms before operational reliance.
