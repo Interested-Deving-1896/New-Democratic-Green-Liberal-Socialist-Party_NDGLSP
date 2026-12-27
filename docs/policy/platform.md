@@ -18,6 +18,10 @@ Every proposal should identify: responsible level of government; legal authority
 | **District / special-purpose** | Transparent board governance and meaningful student/community participation. | Efficient public-school and public-facility retrofits; healthy food programs. | Protect service quality and fair conditions for education, health, parks, and support workers. | Community gardens, arts spaces, recreation access, and childcare partnerships. |
 | **Township / local community** | Regular town halls and participatory decisions on local priorities. | Aquifer, septic, and watershed stewardship; community renewable-energy options. | Reliable publicly accountable roads, water, snow removal, fire, and emergency services. | Farmers' markets, rural mobility, volunteer support, and local mutual-aid infrastructure. |
 
+## Policy authority and development register
+
+Use [`constitutional-authority-map.md`](constitutional-authority-map.md) to assign each proposal to the actual constitutional and statutory authority before drafting implementation commitments. The map is preliminary and does not replace jurisdiction-specific legal research.
+
 ## Cross-cutting commitments
 
 - Reconcile proposals with the constitutional division of powers and the actual powers of each local authority.
