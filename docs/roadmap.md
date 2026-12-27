@@ -23,6 +23,8 @@
 - Incorporate the 18 December 2026 federal/BC legal research addendum, especially the Canada Elections Act sections 446.2–446.7 privacy regime and its scoped interaction with BC privacy law; obtain counsel review before relying on it.
 - Use `docs/compliance/bc-jurisdiction-and-entity-research-2026-12-18.md` as the first jurisdiction-specific implementation sheet; it corrects the LECFA citation for the 50-member threshold to s. 30.07 and maps BC local authorities separately.
 - Use `docs/compliance/bc-provincial-party-and-finance-research-2026-12-18.md` for the distinct provincial Election Act party pathway, registration prerequisites, annual reporting, contribution eligibility/limits, and membership-dues implications. Resolve entity choice and obtain electoral-finance advice before any dues, contributions, or registration activity.
+- Use `docs/compliance/ontario-provincial-party-and-municipal-finance-research-2026-12-18.md` for Ontario's distinct EFA registration routes, contribution and membership-fee rules, transfer restrictions, and municipal-election firewall. Do not model Ontario municipal chapters as party-controlled electoral organizations.
+- Continue one jurisdiction at a time; do not assume that a shared affiliation agreement creates one legal entity or permits cross-border transfers.
 
 ## Workstream 3A — governance operating model
 - Use `docs/governance/operating-model.md` to define decision classes, member rights, meeting procedures, delegated authority, conflicts, due process, and appeals.
@@ -35,6 +37,7 @@
 - Build separate federal, provincial/territorial, and local legal matrices.
 - Verify current Elections Canada and provincial/territorial electoral authority requirements.
 - For any BC pilot, identify the exact local authority and legal form before relying on local elector-organization rules.
+- For Ontario, assess provincial party, constituency-association, and municipal third-party-advertiser rules separately; no municipal-party financial involvement is assumed.
 - Validate party name, corporate structure, financial-agent roles, contribution/expense rules, reporting, and privacy obligations.
 - Record primary-source URL, version/effective date, checked date, exact claim, jurisdiction, and reviewer.
 
@@ -47,7 +50,7 @@
 ## Workstream 5 — BC pilot feasibility
 - Compare candidate local jurisdictions and applicable legal pathways.
 - Verify all membership/elector thresholds, forms, deadlines, official roles, contribution rules, and disclosure duties against current Elections BC materials and legislation.
-- The reviewed Elections BC overview supports a minimum of 50 members in each jurisdiction for elector-organization registration; recheck the current guide and exact local route before relying on it. Treat the source's 75-person figure as an optional planning buffer, not a statutory requirement identified in the reviewed sources. See `docs/compliance/legal-research-2026-12-17.md`.
+- The reviewed Elections BC overview supports a minimum of 50 members in each jurisdiction for elector-organization registration; recheck the current guide and exact local route before relying on it. Treat the source's 75-person figure as an optional planning buffer, not a statutory requirement identified in the reviewed sources.
 - Do not collect signups or personal information while the legal and privacy gates remain unresolved.
 
 ## Workstream 6 — privacy and data governance
