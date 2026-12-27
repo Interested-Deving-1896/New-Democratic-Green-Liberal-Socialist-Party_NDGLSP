@@ -118,3 +118,12 @@
 - Do not treat district associations as a universal municipal branch tier. The 2026 Elections NB local-government guide describes a separate candidate-centred local regime with no contribution/expense statements or spending limits; verify exact local law and advertising restrictions before activity.
 - The PPFA's $25 annual membership-dues exception differs from BC and Ontario. Do not create a national dues policy from provincial-specific exemptions.
 - No party name, district association, leadership convention, candidate undertaking, dues, contribution, local slate, or campaign activity is authorized or performed by this research.
+
+
+## Jurisdiction research continuation — Newfoundland and Labrador
+
+- Use `docs/compliance/newfoundland-and-labrador-provincial-party-and-municipal-finance-research-2026-12-20.md` for *Elections Act, 1991* s. 278's three registration routes (12 candidates at the last general election, 12 after writ, or 1,000 eligible elector signatures outside a campaign), no registration fee, CFO/auditor, audited assets/liabilities statement, and party-name confusion test.
+- NL's current Elections NL guidance permits natural persons, corporations, and trade unions to contribute; it states no contribution amount limit, while retaining own-funds, public disclosure above $100, traceable-payment, depository, and expense-limit rules. Party membership dues up to $25 annually are exempt; do not transplant this to other provinces.
+- The Elections NL public registration page says appoint both CFO and auditor before application, while *Elections Act* s. 302 sets the auditor appointment within 30 days after registration; reconcile in writing before any filing.
+- Municipal elections have a distinct *Municipal Elections Act* disclosure regime; elected candidates file within 90 days and disclose contributions above $100 (subject to municipal regulations). The Act was under review in late 2026; check the outcome and local regulations before any activity.
+- No party name, petition, registration, CFO/auditor appointment, dues, contributions, local organization, or campaign activity is authorized or performed by this research.
