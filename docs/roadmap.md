@@ -92,3 +92,11 @@
 
 - Use `docs/compliance/nova-scotia-provincial-party-and-finance-research-2026-12-20.md` for the *Elections Act* s. 180 party definition, petition of at least 25 electors in each of 10 electoral districts, Form 3, two principal officers, official agent(s), auditor, party accounts, $5,000 resident-individual annual contribution cap, $100 annual cash cap, and April 30 reporting.
 - Before relying on this snapshot, reconcile the 26 March 2025 statutory consolidation with all 2026 amendments, regulations, current Elections Nova Scotia forms, and current Chief Electoral Officer instructions. Research Nova Scotia municipal-election finance separately.
+
+
+## Federal registration and privacy research — 20 December 2026
+
+- Use `docs/compliance/federal-party-registration-and-privacy-research-2026-12-20.md` as the current federal registration snapshot: three-stage application/eligible/registered pathway; 250 member-elector declarations; leader plus three officers; privacy officer, chief agent, auditor; name rules; annual Registry confirmation; and the assets/liabilities filing after registration.
+- The current `Canada Elections Act` consolidation reviewed is current to 12 November 2026 and last amended 16 September 2026. Sections 446.2–446.7 establish a scoped federal privacy regime for eligible and registered parties and persons/entities acting on their behalf in the specified candidate-support context. Do not generalize this into a blanket exemption for every provincial, local, incorporated, or non-election activity.
+- Before any federal application or personal-data processing, verify current EC 20400/EC 20401 forms, the current statutory and handbook filing calendar, privacy policy requirements, and the entity/activity-specific privacy analysis with qualified counsel.
+- No elector declarations, appointments, filings, contributions, candidate endorsements, or campaign operations are authorized by this research.
