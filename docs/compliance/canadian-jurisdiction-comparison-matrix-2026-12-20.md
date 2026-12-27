@@ -137,3 +137,16 @@ This dated supplement records live checks after the 20 December comparative snap
 
 **Status:** comparative research only. All thresholds, forms, filing periods, contribution limits, and statutory effects must be rechecked with the responsible regulator and qualified jurisdiction-specific counsel before any real-world use.
 
+
+
+## 9. Live statutory reconciliation — Nova Scotia, Ontario and Manitoba — 27 December 2026
+
+This addendum updates the jurisdiction snapshots above without changing the conceptual seven-level organizing model or authorizing any real-world activity.
+
+| Jurisdiction | Updated registration / statutory status | Updated finance and privacy implications |
+|---|---|---|
+| **Nova Scotia** | Bill 205 (2026, c. 9) received Royal Assent 9 April 2026. It updates parts of the *Elections Act*, including party/EDA/candidate transfers, official-agent limits and contribution-disclosure thresholds. The public consolidation checked remains dated 26 March 2025. | The bill expands registered-party uses of elector-register information to communications, contribution solicitation, campaigning and membership recruitment. This is not a repository permission: no elector-register data may be collected or used. Obtain the enacted text and commencement status before operational reliance. |
+| **Ontario** | *Election Finances Act* consolidation is current from 1 January 2026 and last amended by 2025, c. 15, Sched. 8. | 2026 limits: $5,000 per party; $3,425 aggregate for a party's constituency associations/nomination contestants; $3,425 for endorsed candidates during the campaign period; $3,425 aggregate for independent candidates; $3,425 for leadership contestants in the applicable period. $25 or less memberships may be accepted before registration under the current guideline/statutory membership framework, with required membership records. |
+| **Manitoba** | *Election Financing Act* online text is current as of 25 December 2026 and includes S.M. 2025, c. 46, Part 1. Outside a general-election period, four seats or a 2,500-elector petition; during a general-election period, four seats at the call or at least five candidates. | Only Manitoba-resident individuals may contribute; $5,000 general annual limit, separate $3,000 leadership-contest limit, $25 cash cap. Party membership fees are contributions. Online consolidation is expressly unofficial; confirm bilingual PDF and forms. |
+
+**Cross-jurisdiction control:** the same member/volunteer/donor database, account, or payment flow must not be assumed lawful across these regimes. Keep statutory party finance, local candidate/third-party regimes and non-election community projects separate, and do not activate any collection or transfer system.
