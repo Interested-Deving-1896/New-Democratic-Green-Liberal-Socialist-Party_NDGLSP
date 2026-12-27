@@ -129,3 +129,28 @@ Open Collective may be evaluated only as a platform for genuinely separate non-e
 ## Status
 
 Research only. No NDGLSP legal name, jurisdiction, entity, district association, leader, officer, official representative, chief agent, auditor, bank account, dues, contribution policy, municipal structure, or Open Collective host has been selected or approved.
+
+
+## 9. Live legislative reconciliation — 27 December 2026
+
+The Legislative Assembly of New Brunswick's live 61st Legislature, 3rd Session bill-status page now confirms **Bill 18 received Royal Assent on 11 December 2026**. This supersedes any earlier source state showing only first reading or proposed amendments. The Government's 3 December release accurately described the proposal at introduction; it is not the final status source.
+
+The enacted Bill 18 text confirms, among other changes:
+
+- *Political Process Financing Act* s. 37 is amended so only individuals ordinarily resident in New Brunswick may make contributions (and the corresponding financing wording is amended).
+- The applicable annual contribution/financing limits increase by $50 on 1 January 2027 and each subsequent 1 January.
+- The Act's treatment of non-election advertising is amended, including calendar-year framing and authorization disclosures.
+- The definition of election expenses is amended to cover qualifying expenditures and use of assets during the calendar year in which an election period falls, with specified exclusions.
+- A new s. 85.1 creates offences concerning benefits or threats intended to influence voting in leadership or nomination contests, subject to the statutory exceptions.
+
+**Commencement caution:** The Bill 18 status page records Royal Assent on 11 December 2026. The enacted text and any commencement/transitional provisions must be read directly before determining the effective date of each provision; do not rely solely on the earlier general commencement inference. The online consolidated Act may lag the enacted amendments. The Supervisor's current instructions and the enacted Bill control over older manuals and financial-return templates.
+
+**Operational consequence:** The prior $3,000 limit is the current 2026 baseline shown by the official Government release and Elections NB financial-return form. The Bill provides the $50 increase beginning 1 January 2027; do not describe the 2027 amount as already applicable on 27 December 2026. New Brunswick residency is the post-amendment contributor eligibility standard to apply subject to commencement confirmation. No contribution, party registration, officer appointment, or campaign activity is authorized by this research.
+
+### Additional official sources checked 27 December 2026
+
+- Legislative Assembly of New Brunswick, [Bill 18 status — Royal Assent 11 December 2026](https://legnb.ca/en/legislation/bills/61/3/18/an-act-to-amend-the-political-process-financi).
+- Legislative Assembly of New Brunswick, [Bill 18 enacted text](https://legnb.ca/content/house_business/61/3/bills/Bill-18-e.htm).
+- Government of New Brunswick, [3 December 2026 announcement of proposed amendments](https://www.gnb.ca/en/news/n-b.2026.12.proposed-amendments-political-process-financing-act.html) (historical introduction announcement; not final enactment status).
+- New Brunswick, [Political Process Financing Act, chapter P-9.3](https://laws.gnb.ca/en/document/cs/p-9.3) (consolidated Act page; check for incorporation of Bill 18 amendments).
+
