@@ -91,3 +91,12 @@ No document should be marked "approved for operational use" until all relevant v
 - **V-034 — Québec contributions/dues:** Verify elector-only contribution rules, $100 annual limit plus election-year additional amount, $50 cash/traceable payment routing, public contributor list, and $25 annual membership-fee exemption; corporate/union contributions prohibited. Status: no finance activity.
 - **V-035 — Québec municipal/school structures:** Verify municipal party thresholds (100/50/25 member supports by population), separate municipal authorization for municipalities >=5,000, sub-5,000 ticket rules, local finance, and separate school-election regime. Status: no local party/ticket.
 - **V-036 — Québec community finance:** Confirm direct-to-authorized-entity requirement and contribution treatment of goods/services before any fiscal-host or Open Collective design. Status: no funds or services accepted.
+
+
+## Additional jurisdiction validation — Yukon (20 December 2026)
+
+- **V-037 — Yukon party registration/name:** Verify *Elections Act* ss. 44–47, 100 member signatures, eligible-elector test, CEO meeting/application process, no fee, no registration during election period, name-confusion test, no advance reservation, and two-candidate retention rule. Current public party list differs from May 2026 report; obtain current CEO register. Status: research only.
+- **V-038 — Yukon contribution/records:** Confirm contributor classes, no amount cap, non-resident eligibility, $50 anonymous and unincorporated-group disclosure rules, receipt/record requirements, $250 disclosure threshold, and membership-fee treatment. Status: no finance activity.
+- **V-039 — Yukon reporting deadlines:** Reconcile current Elections Yukon 90-day combined election-financing return guidance with accessible Act s. 391's 60-day election-expense return deadline; confirm annual March 31 revenue return, forms, public disclosure, and current statutory text. Status: written confirmation required.
+- **V-040 — Yukon local and privacy separation:** Confirm municipal/LAC and school election rules separately; verify application signature privacy and permitted use of elector lists. Status: no local activity or personal data.
+- **V-041 — Yukon community finance:** Assess group-source disclosures, anonymous contribution rules, and political-purpose benefit before any Open Collective/fiscal-host structure. Status: no funds or services accepted.

@@ -137,3 +137,13 @@
 - Provincial contributions are elector-only, generally $100 per calendar year plus a separate additional $100 in a general-election or qualifying by-election context. Annual dues up to $25 are permitted regardless of age; excess is a contribution requiring a qualified elector. Corporate/union contributions are prohibited.
 - Municipal party authorization is separate: 100/50/25 member signatures based on municipality population for municipalities of 5,000 or more; under 5,000, candidates may form tickets recognized by the returning officer. Municipal party contributions and tax-credit rules are distinct; school elections require separate analysis.
 - No name reservation, membership recruitment, authorization, deposit, account, dues, contribution, or campaign activity is authorized or performed by this research.
+
+
+## Jurisdiction research continuation — Yukon
+
+- Use `docs/compliance/yukon-territorial-party-registration-and-finance-2026-12-20.md` for *Elections Act* ss. 44–47: 100 member signatures from persons who would be eligible Yukon electors, no registration fee, meeting with the CEO before application, name confusion screening, no advance name reservation, and at least two candidates in every general election.
+- Elections Yukon currently reports no contribution amount limit and allows contributions from individuals, corporations, partnerships, trade unions, political parties, and other entities; residency is not a barrier. Anonymous contributions above $50 are prohibited; unincorporated-group contributions above $50 require source statements; names/communities above $250 are publicly disclosed.
+- Annual party revenue return is due March 31. Current Elections Yukon guidance says election-financing returns are due 90 days after return of writ, while the accessible Act copy s. 391 says election-expense return within 60 days. Obtain written CEO instructions and use the current forms; do not infer one deadline.
+- The current party information page lists three parties while the May 2026 report includes a fourth (Yukon Freedom Party); request the current register before name screening. NDGLSP's “New Democratic” and “Liberal” wording requires CEO review.
+- Municipal/LAC and school board/council elections are separate from territorial party registration; no municipal party authorization route was established by this research. Verify each local regime independently.
+- No application, signature collection, elector-list access, name reservation, registration, dues, contributions, or campaign activity is authorized or performed by this research.
