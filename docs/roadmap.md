@@ -100,3 +100,12 @@
 - The current `Canada Elections Act` consolidation reviewed is current to 12 November 2026 and last amended 16 September 2026. Sections 446.2–446.7 establish a scoped federal privacy regime for eligible and registered parties and persons/entities acting on their behalf in the specified candidate-support context. Do not generalize this into a blanket exemption for every provincial, local, incorporated, or non-election activity.
 - Before any federal application or personal-data processing, verify current EC 20400/EC 20401 forms, the current statutory and handbook filing calendar, privacy policy requirements, and the entity/activity-specific privacy analysis with qualified counsel.
 - No elector declarations, appointments, filings, contributions, candidate endorsements, or campaign operations are authorized by this research.
+
+
+## Jurisdiction research continuation — Prince Edward Island
+
+- Use `docs/compliance/prince-edward-island-provincial-party-and-municipal-finance-research-2026-12-20.md` for the *Election Act* s. 24 qualification routes (including the 0.35% petition formula), $1,000 fee, name-confusion test, official-agent/auditor sequence, PEI-resident individual contributions, $3,400 2026 contribution limit, party membership fees as contributions, annual/election reporting, and the separate municipal candidate-centred bylaw regime.
+- Treat the proposed NDGLSP name as an unresolved regulator-screening issue because the current registered-party list includes the PEI Green Party, Liberal Association, and NDP; obtain written Elections PEI guidance before signatures or public identity expenditure.
+- The accessible *Election Expenses Act* consolidation is current only to 28 November 2019. Reconcile all amendments, current forms, and CEO guidance before reliance. The 2026 municipal election is past; the Elections PEI voter page lists 4 November 2030 as the next scheduled general municipal election.
+- PEI expressly treats political-party membership fees as contributions. Do not transplant the source's proposed membership fee or BC dues assumptions. Do not use Open Collective for party/candidate campaign funds; verify any genuinely separate community project and ensure it does not confer a contribution or in-kind benefit on the party.
+- No PEI petition, registration, appointment, account, dues, contribution, member-data collection, municipal slate, or campaign activity is authorized or performed by this research.

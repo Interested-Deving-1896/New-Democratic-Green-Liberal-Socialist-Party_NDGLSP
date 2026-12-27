@@ -59,3 +59,10 @@ For each verified item, add:
 ## Release gate
 
 No document should be marked "approved for operational use" until all relevant validation items are resolved, the responsible human officers have reviewed them, and the required professional advice or regulator confirmation has been obtained.
+
+
+## Additional jurisdiction validation — Prince Edward Island (20 December 2026)
+
+- **V-021 — PEI party registration, name and finance:** Verify *Election Act* s. 24 registration routes, current 0.35% petition denominator, $1,000 registration fee, officer information, name-confusion decision, official-agent/auditor sequence, contribution eligibility/limits, membership-fee treatment, reporting, and campaign-advertising rules. The accessible *Election Expenses Act* consolidation is current only to 28 November 2019; reconcile all later amendments and current Elections PEI forms/instructions. Source note: `prince-edward-island-provincial-party-and-municipal-finance-research-2026-12-20.md`. Status: research only; no petition or filing.
+- **V-022 — PEI municipal and community-finance separation:** Obtain the exact municipality's current campaign-finance bylaw before any local slate or coordination; municipal rules are candidate-centred and bylaw-specific in the reviewed provincial guidance. Assess whether any proposed Open Collective project or in-kind service benefits the party or an affiliated entity under the PEI contribution definition. Status: unresolved; no local organization or funds.
+- **V-023 — PEI privacy scope:** Determine privacy-law applicability by entity and activity before collection; do not assume BC PIPA or federal party-specific CEA provisions automatically govern a PEI provincial/local entity. Status: unresolved; no personal data collected.
