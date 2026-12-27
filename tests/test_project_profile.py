@@ -37,5 +37,13 @@ class ProjectProfileTests(unittest.TestCase):
         self.assertTrue(any("unique ids" in error for error in validate(profile, self.schema)))
 
 
+    def test_malformed_workstreams_return_validation_errors(self):
+        for malformed in (None, 7, "not-a-list"):
+            profile = copy.deepcopy(self.profile)
+            profile["workstreams"] = malformed
+            with self.subTest(workstreams=malformed):
+                self.assertTrue(validate(profile, self.schema))
+
+
 if __name__ == "__main__":
     unittest.main()
