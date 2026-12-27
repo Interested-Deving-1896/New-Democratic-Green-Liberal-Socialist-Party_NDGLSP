@@ -164,6 +164,9 @@ The current statute's legislative history identifies S.M. 2025, c. 46, Part 1. T
 
 **Sources checked 27 December 2026:**
 - Manitoba Laws, *The Election Financing Act*, C.C.S.M. c. E27, current version as of 25 December 2026: https://web2.gov.mb.ca/laws/statutes/ccsm/e027.php
+- Manitoba official bilingual PDF of *The Election Financing Act* (current from 1 January 2026 to 18 November 2026; accessed 21 November 2026): https://web2.gov.mb.ca/laws/statutes/ccsm/_pdf.php?cap=e27
+
+The bilingual PDF and online HTML have different currency cut-offs: the PDF footer says 18 November 2026, while the HTML page states 25 December 2026. Use the PDF as the official bilingual version for its stated period and retain the later HTML as an unofficial subsequent snapshot pending an updated official PDF.
 - Elections Manitoba, Political Parties / registration / obligations: https://www.electionsmanitoba.ca/en/Political_Participation/Registered_Political_Parties/
 - Elections Manitoba, Contributions: https://www.electionsmanitoba.ca/En/Political_Participation/Making_Political_Contribution
 
