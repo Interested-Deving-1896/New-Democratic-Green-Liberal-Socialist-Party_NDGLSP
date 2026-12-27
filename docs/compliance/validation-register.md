@@ -126,3 +126,12 @@ No document should be marked "approved for operational use" until all relevant v
 - **V-053 — Membership/elector/contributor/candidate separation:** Validate each eligibility predicate independently and prohibit data reuse across purposes without legal basis and privacy review. Status: no personal data collected.
 - **V-054 — Cross-border finance and local entities:** Require separate accounts/ledgers and legal authority for any transfer among federal/provincial parties, district associations, municipal parties, local elector organizations, candidates, third parties, and community projects. Status: no funds or transfers.
 - **V-055 — Currency refresh:** Refresh all jurisdiction-specific currentness caveats and indexed amounts before any future-year planning. Status: open.
+
+
+## Privacy engineering validation — 20 December 2026
+
+- **V-056 — Controller/jurisdiction map:** Identify each legal entity, controller, activity, applicable privacy/electoral law, and responsible Privacy Officer/lead. No national blanket policy assumption. Status: architecture proposed; legal review outstanding.
+- **V-057 — Data inventory/PIA:** Complete purpose register, classification, data-flow diagram, threat model, risk assessment, minimization, public-disclosure analysis, and approved PIA before each collection/use/transfer. Status: no live data.
+- **V-058 — Member/elector/donor separation:** Ensure internal membership, statutory elector lists, petition signatures, contributor records, volunteers, candidates, and community participants are separate purposes/systems. No reuse without legal authority and notice. Status: no personal data.
+- **V-059 — Security/retention/incident controls:** Validate MFA, least privilege, encryption, logs, backups, retention/deletion, breach response, processor terms, and cross-border transfers. Status: not production-enabled.
+- **V-060 — Public development boundary:** Verify no real personal information in Git, issues, PRs, CI logs, artifacts, public ledgers, or fixtures. Use synthetic-only test data. Status: mandatory ongoing control.

@@ -175,3 +175,12 @@
 - Separate internal membership, statutory elector status, contributor eligibility, and candidate eligibility. No cross-jurisdiction financial pooling, shared dues, fiscal hosting, or data reuse without a specific legal basis and jurisdiction-specific privacy/finance review.
 - Preserve the Indigenous government/rights-holder distinction; Indigenous governance is not a subordinate party tier.
 - All matrix amounts and deadlines are research snapshots; refresh before future-year planning and obtain regulator/counsel confirmation before operational reliance.
+
+
+## Privacy engineering and data-governance workstream
+
+- Adopt `docs/privacy/data-governance-architecture.md` as the proposed control baseline only after independent legal/privacy review. It separates legal entities and activities, classifies data, prohibits default central data lakes, and establishes collection, access, transfer, retention, disclosure, and incident gates.
+- Use `docs/privacy/privacy-impact-assessment-template.md` before any new or materially changed personal-information processing. Complete separate PIAs by legal entity, jurisdiction, and purpose.
+- Do not put real member, elector, petition, donor, contributor, volunteer, candidate, or beneficiary data in GitHub, issues, PRs, CI logs, artifacts, public ledgers, or synthetic fixtures. No live collection until the PIA, privacy notice, legal authority, controls, training, and human approval gates are complete.
+- Resolve Québec support-slip/public-record implications and annual member-list status; federal CEA privacy provisions remain scoped to covered federal contexts; assess BC PIPA and other laws by entity/activity.
+- Keep Open Collective limited to genuinely separate community-project evaluation; no campaign-fund or personal-data integration without specific legal and processor review.

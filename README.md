@@ -47,6 +47,8 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `docs/digital/architecture.md` — public, membership, finance, and security boundaries.
 - `docs/bc-pilot/launch-plan.md` — proposed BC local elector-organization pilot.
 - `docs/privacy/pipa-policy-draft.md` — privacy-policy working draft; not ready for use until reviewed.
+- `docs/privacy/data-governance-architecture.md` — entity/activity-specific legal scope, data classification, purpose/collection gates, member/elector/donor separation, youth safeguards, access controls, cross-jurisdiction transfers, public disclosure, retention, incident response, and no-personal-data-in-Git boundary.
+- `docs/privacy/privacy-impact-assessment-template.md` — reusable PIA, data-flow, threat/risk, disclosure, retention, and approval template. Both are proposals; no live data collection or processing is authorized.
 - `docs/finance/open-collective.md` — Open Collective and financial-separation design.
 - `docs/compliance/validation-register.md` — legal and factual claims requiring verification.
 - `docs/compliance/bc-local-elector-organization-verification-2026-12-22.md` — dated Elections BC source check of local elector-organization requirements and timing; planning only, with no jurisdiction selected or activity authorized.
