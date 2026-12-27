@@ -115,3 +115,5 @@ The bill's enacted amendments do not, on the materials checked, replace the s. 1
 - Nova Scotia *Elections Act* consolidation (dated 26 March 2025; not updated for Bill 205): https://nslegislature.ca/sites/default/files/legc/statutes/elections.pdf
 
 **Currentness status:** Bill 205 is enacted; the accessible consolidated *Elections Act* remains dated 26 March 2025 and is therefore incomplete for 2026. Obtain the final enacted Bill 205 text, proclamation/commencement information and current Elections Nova Scotia forms/instructions before operational reliance.
+
+**Form currency note:** the publicly linked Form 3 PDF inspected on 27 December 2026 displays a `16/05` footer. Its publication date and current validity could not be established from the PDF itself. Treat it as the form currently linked by Elections Nova Scotia, not as proof of a current approved form version; confirm the prescribed form and instructions with the CEO before any future use.
