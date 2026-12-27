@@ -141,3 +141,37 @@ The Municipal Elections Act, 1996, s. 88.6 governs registration of third-party a
 ## 8. Limitations
 
 This note is a scoped research snapshot, not a complete commentary on Ontario election law or legal advice. It does not determine NDGLSP name availability, the legality of a proposed party constitution, whether a specific non-electoral chapter is independent of a party, whether an affiliation arrangement creates an affiliated political organization, the availability of a not-for-profit or charitable form, tax treatment, privacy obligations, or the permissibility of any specific transfer, event, advertisement, or community project. Obtain qualified advice and regulator confirmation before operational reliance.
+
+
+## 8. Live statutory and guideline reconciliation — 27 December 2026
+
+The Ontario *Election Finances Act* e-Laws consolidation is now explicitly dated **1 January 2026 to the e-Laws currency date** and identifies **2025, c. 15, Schedule 8** as its last amendment. The 2025 amendments to s. 18 took effect on 1 January 2026. This is a stronger statutory-currentness basis than the older handbook snapshot; the statute prevails over any inconsistent guide.
+
+### 2026 contribution limits
+
+Elections Ontario's *Election Finances Act Guidelines*, effective January 2026 and published in the Ontario Gazette on 19 September 2026, confirms the 2026 limits:
+
+- **Registered political party:** $5,000 per individual, per party, for calendar year 2026.
+- **Registered constituency associations and nomination contestants of one party:** $3,425 aggregate per individual in calendar year 2026.
+- **Registered candidates endorsed by one party:** $3,425 per individual during the 2026 campaign period.
+- **Independent candidates:** $3,425 per individual across all registered independent candidates during the 2026 campaign period.
+- **Leadership contestant:** $3,425 per individual in the relevant 2026 calendar year/leadership-contest period.
+
+The amounts are indexed under s. 40.1 for later years; do not carry 2026 amounts forward as permanent limits.
+
+### 2026 pre-registration and membership clarification
+
+The January 2026 Elections Ontario guidelines state that a party or constituency association may not conduct financial activities for political purposes before registration, **except that memberships of $25 or less may be accepted**. The statutory s. 30 membership-fee exception requires the applicable membership-list and allocation records. This narrow exception does not authorize broader pre-registration fundraising, expenses, contribution intake, or campaign activity.
+
+The 2026 guidelines also state that parties/constituency associations must appoint an auditor within 30 days after receiving at least $10,000 in contributions or incurring at least $10,000 in expenses for the relevant calendar year or election. Confirm the exact current P-1/P-3 form versions and operational instructions directly with Elections Ontario before any filing.
+
+### Municipal firewall and source hierarchy
+
+The existing municipal-separation conclusion remains: provincial/federal political parties cannot register as Ontario municipal third-party advertisers and cannot be financially involved in municipal elections under the reviewed Elections Ontario guidance. The 2026 third-party-advertiser guide is not a municipal-party registration route. Keep municipal activity legally and financially separate; do not infer that an internal NDGLSP municipal chapter can receive or spend provincial-party funds.
+
+**Sources checked 27 December 2026:**
+- Ontario *Election Finances Act*, consolidation from 1 January 2026; last amendment 2025, c. 15, Sched. 8: https://www.ontario.ca/laws/statute/90e07
+- Ontario Gazette, Volume 159, Issue 38 (19 September 2026), *Election Finances Act Guidelines* effective January 2026: https://www.ontario.ca/document/ontario-gazette-volume-159-issue-38-september-19-2026
+- Elections Ontario, CFO Handbook for Political Parties (public version displayed as v2025-01): https://www.elections.on.ca/content/dam/NGW/sitecontent/Compliance%20Documentation/English/Political%20Parties/CFO%20Handbook%20for%20Political%20Parties.pdf
+
+**Currentness status:** statutory contribution framework and 2026 indexed amounts checked; handbook still displays v2025-01. Confirm current forms, name reservation and filing process with Elections Ontario before reliance.
