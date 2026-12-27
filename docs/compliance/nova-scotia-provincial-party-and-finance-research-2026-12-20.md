@@ -111,7 +111,7 @@ The bill's enacted amendments do not, on the materials checked, replace the s. 1
 
 - Government of Nova Scotia, “Amendments Modernize Electoral Process” (26 February 2026): https://news.novascotia.ca/en/2026/02/26/amendments-modernize-electoral-process
 - Nova Scotia Legislature, Bill 205 / 2026, c. 9 (Royal Assent 9 April 2026): https://nslegislature.ca/legislative-business/bills-statutes/bills/assembly-65-session-1
-- Elections Nova Scotia, Form 3 (current public form page checked 27 December 2026): https://electionsnovascotia.ca/sites/default/files/Form%203%20Registration%20of%20Political%20party.pdf
+- Elections Nova Scotia, publicly linked Form 3 (PDF footer 16/05; version currency unverified, checked 27 December 2026): https://electionsnovascotia.ca/sites/default/files/Form%203%20Registration%20of%20Political%20party.pdf
 - Nova Scotia *Elections Act* consolidation (dated 26 March 2025; not updated for Bill 205): https://nslegislature.ca/sites/default/files/legc/statutes/elections.pdf
 
 **Currentness status:** Bill 205 is enacted; the accessible consolidated *Elections Act* remains dated 26 March 2025 and is therefore incomplete for 2026. Obtain the final enacted Bill 205 text, proclamation/commencement information and current Elections Nova Scotia forms/instructions before operational reliance.
