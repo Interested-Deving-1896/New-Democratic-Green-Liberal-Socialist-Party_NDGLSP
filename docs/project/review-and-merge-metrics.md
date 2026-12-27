@@ -218,3 +218,15 @@ PR #19's corrective deletion is on `main`; its two target files are absent from 
 - No personal-data intake, fundraising, fund flows, fiscal hosting, registration, statutory filing, candidate endorsement, election/campaign activity, public launch, production activation, or workflow dispatch is authorized by this snapshot.
 
 **Status:** PR #26 is the single mainline integration proposal. Do not merge it solely because GitHub reports it cleanly mergeable or because the project-owner has deferred reviews.
+
+
+## 13. Live reconciliation — 27 December 2026
+
+- Current PR #26 head: `b6363012653c13a09d38efd10d951b29ce9140506586f1b88cbd14b439cb8f81`; base `main` at `a20435de14b1def954eb6f3f77ece87ba59aed0a4fd00b53f246ef6a4e0b7a12`.
+- PR #26 remains open, draft, and unmerged. GitHub's latest API response reports `mergeable=true`; this is not review, approval, or authorization to merge.
+- PR currently contains 52 changed files, 5,129 additions, and 86 deletions. Compared with the previously recorded head `e8379459166a137412cd6c2367ebb669605248706a6b53a8ca672ac41e453f65`, exactly three commits were added and exactly three existing research documents changed: the New Brunswick Bill 18 note, the Canadian jurisdiction matrix, and the validation register. The delta is documentation-only (69 additions, no deletions); no profile/schema/validator/workflow/test files changed.
+- A fresh GitHub Actions run, [#52040832761](https://github.com/Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP/actions/runs/52040832761), completed successfully against the prior documentation head `e8379459166a137412cd6c2367ebb669605248706a6b53a8ca672ac41e453f65`. All job steps passed: source archive download, Python setup, dependency installation, profile validation, and regression tests. The current documentation-only commits do not match the workflow's path filters, so no new run was triggered for `b636301...`. This is recorded rather than claiming CI ran on the current head.
+- The 27 December source refresh adds live official-source reconciliation for Alberta, New Brunswick, PEI, Newfoundland and Labrador, Yukon, NWT, Nunavut, and Nova Scotia. Bill 18's 11 December Royal Assent is confirmed by the Legislative Assembly status page; the $50 annual increase begins 1 January 2027, not before. Remaining statutory-currentness and commencement questions are explicitly retained.
+- Review deferral remains in force. No formal review or approval is claimed. No merge, registration, statutory filing, personal-data collection, fundraising, fund transfer, endorsement, campaign activity, public launch, production activation, or workflow dispatch was performed.
+
+**Status:** the latest changes are three documentation-only commits on the existing integration branch. PR #26 remains a draft proposal to integrate the accumulated stack into `main`; do not merge it solely because GitHub reports it mergeable or CI passed on the prior code/documentation head.
