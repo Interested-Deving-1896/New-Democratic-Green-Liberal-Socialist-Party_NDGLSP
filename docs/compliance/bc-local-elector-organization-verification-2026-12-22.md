@@ -85,3 +85,26 @@ Do not collect names, addresses, signatures, elector declarations, membership re
 ## Limitations
 
 This is a focused source verification, not a complete analysis of contribution limits, expense limits, third-party advertising, local-government election administration, privacy law, tax, society incorporation, Indigenous jurisdiction, or the interaction among multiple electoral entities. No jurisdiction has been selected and no application, membership drive, finance account, campaign, or registration activity is authorized.
+
+
+## Live legislative-source refresh — 26 December 2026
+
+The official BC Laws consolidation of the *Local Elections Campaign Financing Act* was rechecked on 26 December 2026. The page states that the Act is current to **15 December 2026**. The focused conclusions above remain supported:
+
+- **Section 30.06:** registration is required before an elector organization endorses a candidate, accepts a campaign contribution, enters a campaign-financing arrangement, or incurs an election expense. The prohibition also applies to a person acting on behalf of an unregistered organization.
+- **Section 30.07(1):** the organization must have at least 50 electors of a jurisdiction for which an election is to be held at the time the signed declaration is made, a financial agent appointed under s. 19, a campaign account established under s. 20, and at least two principal officials who have consented under s. 21.
+- **Sections 19–20:** the financial-agent appointment and campaign-account requirements are distinct statutory prerequisites; they are not general-purpose operating accounts.
+- **Section 30.10:** Elections BC must maintain a public register. The Act specifies public information including the financial agent's name/contact information and selected application information. This is a material privacy and public-disclosure consideration.
+- **Section 47:** the general disclosure-statement filing window is 90 days after general voting day; a late filing may be made within 120 days with the statutory $500 late-filing penalty, subject to the Act's other provisions and court relief.
+
+The Elections BC registration guide located through the official site continues to list forms 4461–4465 (Authorization, Administration, Account Information, Financial Agent Appointment, Statement of Assets and Liabilities) and the 50-elector/two-principal-official/financial-agent/campaign-account checklist. Because a guide PDF is not a substitute for live form-version confirmation, any future applicant would need to obtain the current guide and forms directly from Elections BC.
+
+The 2026 General Local Elections dates recorded above are historical and have passed. No local authority has been selected, and this refresh does not create a current filing window.
+
+### Official sources checked on 26 December 2026
+
+- British Columbia, [*Local Elections Campaign Financing Act*, current consolidation](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/14018) (page states current to 15 December 2026).
+- Elections BC, [Guide to Elector Organization Registration (document 4460)](https://elections.bc.ca/docs/lecfa/4460-elector-organization-registration-guide.pdf).
+- Elections BC, [Elector Organizations](https://www3.elections.bc.ca/local-elections/elector-organizations/).
+
+No jurisdiction was selected. No application, elector declaration, member record, financial-agent appointment, campaign account, contribution, election expense, endorsement, or campaign activity was initiated.
