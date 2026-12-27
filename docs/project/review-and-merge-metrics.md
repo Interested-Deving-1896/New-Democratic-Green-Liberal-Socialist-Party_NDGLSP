@@ -230,3 +230,18 @@ PR #19's corrective deletion is on `main`; its two target files are absent from 
 - Review deferral remains in force. No formal review or approval is claimed. No merge, registration, statutory filing, personal-data collection, fundraising, fund transfer, endorsement, campaign activity, public launch, production activation, or workflow dispatch was performed.
 
 **Status:** the latest changes are three documentation-only commits on the existing integration branch. PR #26 remains a draft proposal to integrate the accumulated stack into `main`; do not merge it solely because GitHub reports it mergeable or CI passed on the prior code/documentation head.
+
+
+## 14. Latest head correction — 27 December 2026
+
+This section supersedes the point-in-time head/count in section 13 after the metrics document itself was committed.
+
+- Latest PR #26 head at this snapshot: `302018a7b75493bc161faf642b8e65bc41c31934f07b1fadc8a507bbacf60d72`; base remains `main` at `a20435de14b1def954eb6f3f77ece87ba59aed0a4fd00b53f246ef6a4e0b7a12`.
+- PR #26 remains open, draft, and unmerged. GitHub reports `mergeable=true`; no formal reviews are recorded.
+- PR totals: 52 changed files, 5,141 additions, 86 deletions.
+- Compared with head `e8379459166a137412cd6c2367ebb669605248706a6b53a8ca672ac41e453f65`, there are four commits and four documentation files changed: the New Brunswick Bill 18 research note, Canadian jurisdiction comparison matrix, validation register, and this metrics document. The net diff for those four files is 81 additions and no deletions. No profile/schema/validator/workflow/test files changed in this four-commit delta.
+- GitHub Actions run [#52160850849](https://github.com/Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP/actions/runs/52160850849) was observed queued against head `302018a...` at the time of this snapshot. Its eventual conclusion must be checked separately; no success is claimed here.
+- Earlier successful run [#52040832761](https://github.com/Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP/actions/runs/52040832761) remains the latest completed success known at the prior snapshot and tested head `e837945...`.
+- All reviews remain deferred by project-owner direction. No review/approval, merge, legal or policy adoption, registration, filing, personal-data collection, fundraising, finance operation, endorsement, campaign activity, public launch, production activation, or workflow dispatch was performed.
+
+**Status:** section 13 is retained as a historical snapshot; this section records the subsequent four-commit documentation-only state. PR #26 remains a draft integration proposal and is not to be merged without separate authorization and applicable human/legal gates.
