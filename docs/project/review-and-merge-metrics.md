@@ -196,15 +196,15 @@ The final downstream stack was retained on `docs/review-release-gates-2026-12-21
 
 - **PR #26:** [Integrate NDGLSP founding documentation stack into main](https://github.com/Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP/pull/26)
 - Base: `main`; head: `docs/review-release-gates-2026-12-21`.
-- Current head: `f2da944d21bb5710b07de7fec5cf94460de29093744ec9b858cc88b1431c592e`.
+- Current head: `d25c1b3d69c40b152c43c4a23fd062bc56c7288196cdb1bdac9f6deb232d62a0`.
 - The integration branch was synchronized with the current main commit by a non-forced two-parent merge commit, preserving the feature-stack tree and adding main to its ancestry.
-- GitHub reports PR #26 as `clean` / mergeable, with 50 changed files, 4,961 additions, and 86 deletions. It remains open, draft, and unmerged.
+- GitHub reports PR #26 as `clean` / mergeable, with 52 changed files, 5,060 additions, and 86 deletions. It remains open, draft, and unmerged.
 
 ### Reviews and validation
 
 The project-owner direction to defer all reviews remains in force. No formal approval is claimed. Targeted current review-history checks for PRs #1, #19, and #25 each returned zero formal reviews; the historical stack-wide zero-review snapshot remains a previous observation, not a substitute for re-querying every merged PR.
 
-The current PR #26 head has no `pull_request` workflow run. The validation workflow file exists on the proposed integration branch but is not present on `main`, so GitHub-hosted CI has not been established for PR #26. Four profile regression tests were run locally in an isolated environment against the fetched profile/schema/validator/test contents and passed. This local result is not a GitHub Actions result and does not validate the legal or policy documents.
+GitHub Actions workflow run [#52040737215](https://github.com/Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP/actions/runs/52040737215) completed successfully against the exact current PR #26 head. All job steps passed, including source archive download, Python setup, dependency installation, profile validation, and regression tests. Five profile regression tests also passed locally, including a negative test confirming malformed workstream collections return validation errors rather than crashing. These checks validate only the machine-readable project profile and its tests; they do not validate legal conclusions or policy/privacy adequacy.
 
 PR #19's corrective deletion is on `main`; its two target files are absent from the current main tree. The downstream PR #20 privacy architecture and PIA documents are present on the integration branch and are proposed through PR #26.
 
