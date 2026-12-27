@@ -100,3 +100,11 @@ No document should be marked "approved for operational use" until all relevant v
 - **V-039 — Yukon reporting deadlines:** Reconcile current Elections Yukon 90-day combined election-financing return guidance with accessible Act s. 391's 60-day election-expense return deadline; confirm annual March 31 revenue return, forms, public disclosure, and current statutory text. Status: written confirmation required.
 - **V-040 — Yukon local and privacy separation:** Confirm municipal/LAC and school election rules separately; verify application signature privacy and permitted use of elector lists. Status: no local activity or personal data.
 - **V-041 — Yukon community finance:** Assess group-source disclosures, anonymous contribution rules, and political-purpose benefit before any Open Collective/fiscal-host structure. Status: no funds or services accepted.
+
+
+## Additional jurisdiction validation — Northwest Territories (20 December 2026)
+
+- **V-042 — NWT no-party-registration model:** Obtain written Elections NWT confirmation of current law: no territorial party-registration mechanism, no party leadership/finance provisions, consensus-government election process. Do not create territorial party branch/party ballot status. Reconcile 20 November 2018 Act PDF against amendments/current regulations. Status: research only.
+- **V-043 — NWT candidate finance:** Confirm resident contributor eligibility, $1,500 per-donor cap, $100 anonymous per-donor and $1,500 aggregate campaign cap, Official Agent control, campaign-account requirements, $30,000 total spending cap, and 60-business-day public financial report. Status: no candidate or funds.
+- **V-044 — NWT local/school/privacy:** Verify municipal/local-authority and school-election regimes separately; confirm ATIPP applicability by entity/activity and public financial-report data handling. Status: no local activity or personal data.
+- **V-045 — NWT community-finance separation:** Assess whether an NWT association/organization contributes to a candidate, including source eligibility, timing, per-candidate cap, and disclosure. No Open Collective/fiscal-host campaign flow. Status: no funds accepted.

@@ -147,3 +147,12 @@
 - The current party information page lists three parties while the May 2026 report includes a fourth (Yukon Freedom Party); request the current register before name screening. NDGLSP's “New Democratic” and “Liberal” wording requires CEO review.
 - Municipal/LAC and school board/council elections are separate from territorial party registration; no municipal party authorization route was established by this research. Verify each local regime independently.
 - No application, signature collection, elector-list access, name reservation, registration, dues, contributions, or campaign activity is authorized or performed by this research.
+
+
+## Jurisdiction research continuation — Northwest Territories
+
+- Use `docs/compliance/northwest-territories-electoral-model-and-candidate-finance-2026-12-20.md` to mark the NWT as a **no territorial party-registration mechanism** jurisdiction. Consensus government has no party-based electoral process; the *Elections and Plebiscites Act* does not provide party leadership or party-financing rules. Do not build an NWT party branch or party-authority structure as if it were legally registered.
+- Candidate campaigns are the regulated electoral-finance unit: only NWT residents/entities may contribute; each donor is capped at $1,500 per candidate; anonymous gifts are capped at $100 per donor and $1,500 per campaign; all contributions and expenses flow through the Official Agent and campaign account; candidate total spending is capped at $30,000.
+- Contributions cannot be accepted until a person becomes an official candidate; the Candidate's Financial Report is due within 60 business days after polling day and becomes public. Local municipal and school elections are separate, with no party-registration route established by this research.
+- Next Territorial General Election is listed by Elections NWT as 5 October 2027. This is calendar awareness only, not authorization for candidate recruitment, endorsement, fundraising, spending, or campaign activity.
+- No party registration, local party, candidate, Official Agent, campaign account, contribution, or campaign activity is authorized or performed by this research.
