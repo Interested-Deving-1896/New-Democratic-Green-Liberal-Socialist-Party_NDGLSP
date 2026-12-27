@@ -29,3 +29,10 @@ Use [`constitutional-authority-map.md`](constitutional-authority-map.md) to assi
 - Build accessibility, disability inclusion, anti-racism, gender equity, and rural/remote access into policy design.
 - Publish evidence, cost estimates, funding sources, implementation milestones, and outcome indicators.
 - Avoid claiming that any proposal is legally available to a given government until verified.
+
+
+## Four-layer adoption review and plank template
+
+The founding discussion's Four-Layer Litmus Test is a required proposed review before a policy plank, budget resolution, or candidate platform is adopted at any level. The four standing committees are **Democratic Integrity**, **Eco-Health Impact**, **Public Asset & Labour**, and **Community Wealth**. Their source-derived criteria and proposed review outputs are documented in `policy-development-framework.md`.
+
+Use `policy-plank-template.md` for each proposal. Every plank must identify the actual competent jurisdiction, evidence, alternatives, cost ranges and assumptions, rights and privacy impacts, implementation owner, measurable outcomes, and the member decision record. The seven levels remain conceptual and do not create statutory authority. No proposal is adopted policy until the authorized member body approves it under the adopted constitution/bylaws.

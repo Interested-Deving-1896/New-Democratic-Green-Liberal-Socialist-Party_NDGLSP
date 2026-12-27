@@ -135,3 +135,11 @@ No document should be marked "approved for operational use" until all relevant v
 - **V-058 — Member/elector/donor separation:** Ensure internal membership, statutory elector lists, petition signatures, contributor records, volunteers, candidates, and community participants are separate purposes/systems. No reuse without legal authority and notice. Status: no personal data.
 - **V-059 — Security/retention/incident controls:** Validate MFA, least privilege, encryption, logs, backups, retention/deletion, breach response, processor terms, and cross-border transfers. Status: not production-enabled.
 - **V-060 — Public development boundary:** Verify no real personal information in Git, issues, PRs, CI logs, artifacts, public ledgers, or fixtures. Use synthetic-only test data. Status: mandatory ongoing control.
+
+
+## Policy-development validation — 20 December 2026
+
+- **V-061 — Four-layer review:** Confirm all policy planks receive documented Democratic Integrity, Eco-Health Impact, Public Asset & Labour, and Community Wealth review before member adoption. Status: framework proposed; committees not yet established.
+- **V-062 — Authority/evidence/costing:** Verify competent jurisdiction, enabling authority, primary evidence, alternatives, cost range, funding, assumptions, trade-offs, and distributional impacts for each plank. Status: template ready for member review.
+- **V-063 — Rights/privacy/outcomes:** Validate Indigenous rights/title/treaty/self-government impacts, accessibility, privacy, ecological/health outcomes, baselines, targets, and independent evaluation. Status: per-plank review required.
+- **V-064 — Adoption control:** Ensure only an authorized member vote under adopted constitution/bylaws changes a plank to adopted policy. No AI/automation may confer adoption or make external commitments. Status: governance rules not yet adopted.
