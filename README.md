@@ -54,6 +54,7 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `docs/compliance/decision-register.md` — evidence classes, unresolved questions, and human decision log.
 - `docs/compliance/legal-research-2026-12-17.md` and `docs/compliance/legal-research-addendum-2026-12-18.md` — dated federal/BC official-source research, including the 2026 federal political-party privacy provisions.
 - `docs/compliance/bc-jurisdiction-and-entity-research-2026-12-18.md` — BC local-authority mapping, elector-organization statutory pathway, separate society route, privacy implications, and 2026 election timing.
+- `docs/compliance/bc-provincial-party-and-finance-research-2026-12-18.md` — dated BC provincial party-registration and political-finance research, including contribution eligibility/limits, membership-dues implications, annual reporting, and finance separation.
 - `CONTRIBUTING.md` — contribution and review expectations.
 
 ## Status and safeguards

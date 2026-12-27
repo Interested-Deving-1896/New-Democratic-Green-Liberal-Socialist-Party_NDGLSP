@@ -17,6 +17,8 @@
 - No legal threshold, form, deadline, contribution rule, or privacy-law conclusion is validated by the Gemini discussion alone.
 - The source's membership-age and petition/vote thresholds are design options requiring member deliberation and legal review.
 - The BC elector-organization threshold is verified in LECFA s. 30.07(1)(b) and s. 30.07(4)(a): at least 50 electors who are members in each jurisdiction sought. The source's 75-person buffer remains an optional planning proposal; the source's E2–E6 form reference remains unconfirmed. Current forms, contribution limits, and filing deadlines must be rechecked before any future activity.
+- BC provincial political-party registration is a separate Election Act pathway. Elections BC confirms that a party may be incorporated or unincorporated, but must have as a primary purpose fielding candidates for the Legislative Assembly and must register before ballot identification, issuing tax receipts, or incurring election expenses. See the 18 December 2026 provincial-party research note.
+- Elections BC treats provincial political-party membership fees as political contributions. Provincial contribution eligibility and limits must therefore be reviewed before setting dues, youth membership, fee waivers, or any membership class that pays money. No dues or contributions are being solicited or accepted.
 - The source's Open Collective proposal is limited to a possible non-election community-finance use case pending terms, accounting, tax, privacy, and legal review.
 
 ## Decision log
@@ -32,17 +34,13 @@
 | D-007 | Approve privacy policy and member data system | Not approved | Privacy impact assessment and qualified review |
 | D-008 | Approve non-election fiscal host/platform | Not approved | Platform terms and accounting/tax/legal review |
 | D-009 | Approve party name and visual identity | Proposed | Name/mark search and human decision |
-
-
 | D-010 | Treat Open Collective as a possible non-election ledger only; distinguish platform from fiscal host and review host eligibility separately | Evaluation only; no account or host selected | Official Open Collective documentation, host terms, Canadian accounting/tax/privacy/legal review |
 | D-011 | Use FSA for schema validation and deterministic read-only assembly planning | Implemented in draft PRs; no executor or operational mutation enabled | Human review of FSA PR #1582 and NDGLSP PR #2 |
 | D-012 | Treat the seven levels as an organizing taxonomy adapted to local law, not a universal Canadian government hierarchy | Adopted as a drafting constraint; final structure open | Jurisdiction-by-jurisdiction official-source matrix |
 | D-013 | Keep personal member/elector/donor information out of Git and development fixtures | Current project safeguard | Privacy impact assessment and approved secure system before any future collection |
-
 | D-014 | Apply the current Canada Elections Act political-party privacy provisions and assess their interaction with BC PIPA entity-by-entity and activity-by-activity | Research updated 18 December 2026; counsel review outstanding | Current Canada Elections Act ss. 446.2–446.7, OIPC BC April 2026 guidance, Elections Canada, and qualified counsel |
-
 | D-015 | Use a preliminary constitutional authority map to screen policy proposals and preserve source-proposed membership/democracy thresholds as unratified options | Drafted 18 December 2026; policy research and member deliberation outstanding | Constitution Act, 1867 ss. 91, 92 and 92A; proposal-specific legislation; founding-group decisions |
-
 | D-016 | Map British Columbia's public local-election jurisdictions separately from internal party tiers, and correct the LECFA 50-member citation to s. 30.07 rather than s. 18 | Research updated 18 December 2026; exact pilot jurisdiction and entity form not selected | Current LECFA ss. 1, 5, 19–21 and 30.06–30.12; Community Charter; Local Government Act; Societies Act; Elections BC and qualified counsel |
+| D-017 | Treat BC provincial political-party registration and financing as a distinct Election Act pathway; assess party membership dues as political contributions and keep electoral finances separate from non-election community finance | Research updated 18 December 2026; entity choice, dues policy, and registration decision remain open | Election Act ss. 154–159, 176–179, 186–190, 206–207; Elections BC registration and contribution guidance; qualified electoral-finance counsel and financial agent |
 
 No automated process may change a row to approved.
