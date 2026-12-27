@@ -18,9 +18,11 @@ def validate(profile: object, schema: object) -> list[str]:
         location = ".".join(str(part) for part in error.absolute_path) or "<root>"
         errors.append(f"{location}: {error.message}")
     if isinstance(profile, dict):
-        ids = [item.get("id") for item in profile.get("workstreams", []) if isinstance(item, dict)]
-        if len(ids) != len(set(ids)):
-            errors.append("workstreams must have unique ids")
+        workstreams = profile.get("workstreams", [])
+        if isinstance(workstreams, list):
+            ids = [item.get("id") for item in workstreams if isinstance(item, dict)]
+            if len(ids) != len(set(ids)):
+                errors.append("workstreams must have unique ids")
     return errors
 
 
