@@ -101,3 +101,27 @@ The source blueprint's shared affiliation concept cannot by itself create a sing
 ## 8. No-action statement
 
 No elector declarations or personal information were collected. No party name was reserved or submitted. No leader, officer, privacy officer, chief agent, auditor, or registered agent was appointed. No legal entity was incorporated or registered. No bank account was opened, contribution or dues accepted, candidate endorsed, election expense incurred, or campaign activity conducted. This document is research only.
+
+
+## 9. Live official-source refresh — 26 December 2026
+
+The live Elections Canada registration checklist was rechecked on 26 December 2026. It provides more specific form and recurring-deadline information than the earlier snapshot:
+
+- **EC 20401 — Political Party's Changes to Registry Information:** report registry changes, changes to the privacy policy, and new appointments within 30 days.
+- **EC 20402 — Political Party's Annual Confirmation of Registry Information:** confirm or update registry information no later than 30 June each year.
+- **EC 20404 — Political Party's Report of Information at a General Election:** confirm/update registry information no more than 10 days after a general election is called, including the authorized candidate endorsers.
+- **EC 20407 — Political Party's Triennial Confirmation of Membership — Member's Declaration:** provide names, addresses and declarations for at least 250 party-member electors no later than 30 June every three years. The current checklist identifies **June 2028** as the next deadline.
+- **EC 20400** remains the application form. **EC 20232** remains the post-registration statement of assets and liabilities, due within six months after registration with an auditor's report.
+
+The checklist continues to describe the three stages—application, eligible party, registered party—and the requirement to endorse at least one confirmed candidate after an election is called, with the complete application received at least 60 days before the election call. These are legal/regulatory milestones, not an invitation or authorization to act.
+
+The Justice Laws consolidation page for the *Canada Elections Act* was rechecked. It reports the Act current to **12 November 2026**, last amended **16 September 2026**. Sections 446.2–446.7 remain the relevant federal political-party privacy subdivision. The statute and Elections Canada checklist should be rechecked again before any future decision or filing.
+
+### Official sources checked on 26 December 2026
+
+- Elections Canada, [Checklist for Political Party Registration](https://www.elections.ca/content.aspx?dir=pol%2Freg%2Fcckl&document=index&lang=e&section=pol).
+- Elections Canada, [Political Party's Changes to Registry Information (EC 20401) and forms index](https://www.elections.ca/content.aspx?dir=pol%2Freg%2Fforms&document=index&lang=e&section=pol).
+- Elections Canada, [Political Financing Handbook for Registered Parties and Chief Agents (EC 20231)](https://www.elections.ca/content.aspx?dir=gui%2Fapp%2F2026-01&document=p2&lang=e&section=res).
+- Justice Laws, [*Canada Elections Act*, current consolidation](https://laws-lois.justice.gc.ca/eng/acts/E-2.01/FullText.html).
+
+No forms were completed or submitted. No names, addresses, declarations, appointments, personal information, contributions, or assets/liabilities were collected or processed.
