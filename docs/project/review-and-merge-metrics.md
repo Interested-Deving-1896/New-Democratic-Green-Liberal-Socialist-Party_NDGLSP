@@ -176,3 +176,45 @@ This is a scheduling/status direction, not a claim that reviews have occurred:
 - Record review state as **deferred by project direction**, separately from **not reviewed**, **review requested**, **approved**, and **rejected**.
 
 The earlier statement in §10 that a named independent reviewer is a current blocker is superseded by this direction. No reviewer identity is required to continue the currently authorized work.
+
+
+## 12. Live reconciliation — 26 December 2026, 18:50 Pacific
+
+This section supersedes the open-stack counts, dependency status, and PR #19/mainline statements in §§4–10 above. Earlier sections are retained as historical snapshots.
+
+### Actual merge destinations
+
+A fresh GitHub API review of all PRs #1, #2, and #4–#25 shows 24 PRs closed as merged. **Those 24 merges did not all land on `main`:**
+
+- PR #1 merged the founding blueprint into `main`.
+- PR #19 separately merged the corrective removal of the two accidentally added privacy architecture/PIA files into `main`.
+- PR #2 and downstream PRs #4–#18 and #20–#25 were merged into their immediate feature-branch bases in the sequential stack. They did not automatically propagate to `main`.
+
+The current `main` head is `a20435de14b1def954eb6f3f77ece87ba59aed0a4fd00b53f246ef6a4e0b7a12`. Its tree contains the founding blueprint and the PR #19 corrective state, but not the downstream jurisdiction research, FSA profile/schema/validator/tests, expanded governance and policy package, privacy architecture/PIA, release gates, or source-traceability register.
+
+The final downstream stack was retained on `docs/review-release-gates-2026-12-21`. A draft integration PR was opened to expose that stack against `main`:
+
+- **PR #26:** [Integrate NDGLSP founding documentation stack into main](https://github.com/Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP/pull/26)
+- Base: `main`; head: `docs/review-release-gates-2026-12-21`.
+- Current head: `f2da944d21bb5710b07de7fec5cf94460de29093744ec9b858cc88b1431c592e`.
+- The integration branch was synchronized with the current main commit by a non-forced two-parent merge commit, preserving the feature-stack tree and adding main to its ancestry.
+- GitHub reports PR #26 as `clean` / mergeable, with 50 changed files, 4,961 additions, and 86 deletions. It remains open, draft, and unmerged.
+
+### Reviews and validation
+
+The project-owner direction to defer all reviews remains in force. No formal approval is claimed. Targeted current review-history checks for PRs #1, #19, and #25 each returned zero formal reviews; the historical stack-wide zero-review snapshot remains a previous observation, not a substitute for re-querying every merged PR.
+
+The current PR #26 head has no `pull_request` workflow run. The validation workflow file exists on the proposed integration branch but is not present on `main`, so GitHub-hosted CI has not been established for PR #26. Four profile regression tests were run locally in an isolated environment against the fetched profile/schema/validator/test contents and passed. This local result is not a GitHub Actions result and does not validate the legal or policy documents.
+
+PR #19's corrective deletion is on `main`; its two target files are absent from the current main tree. The downstream PR #20 privacy architecture and PIA documents are present on the integration branch and are proposed through PR #26.
+
+### Current operational interpretation
+
+- Open PRs: one draft integration PR (#26).
+- Closed/merged historical PRs: 24 (#1, #2, #4–#25).
+- The downstream stack is proposed for integration, not yet part of `main`.
+- Mergeability is not review, approval, legal validation, or adoption.
+- All legal, governance, policy, privacy, finance, registration, and launch materials remain drafts/research pending qualified human review and the required member decisions.
+- No personal-data intake, fundraising, fund flows, fiscal hosting, registration, statutory filing, candidate endorsement, election/campaign activity, public launch, production activation, or workflow dispatch is authorized by this snapshot.
+
+**Status:** PR #26 is the single mainline integration proposal. Do not merge it solely because GitHub reports it cleanly mergeable or because the project-owner has deferred reviews.
