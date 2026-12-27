@@ -166,3 +166,12 @@
 - Candidate expenses are capped at $30,000 including pre-election and election spending, with narrow travel/childcare/disability exceptions. Financial agent opens the account before contributions and no later than 21 days before election day; return due by end of post-election period (generally 60 days) and becomes public.
 - Elections Nunavut administers territorial, municipal, and DEA elections; next municipal general election listed as 25 October 2027. Verify exact Part VII application and forms by event.
 - No party registration, candidate, financial agent, contribution, local slate, or campaign activity is authorized or performed by this research.
+
+
+## Cross-Canada architecture and compliance synthesis
+
+- Use `docs/compliance/canadian-jurisdiction-comparison-matrix-2026-12-20.md` as the current comparative index for all 13 jurisdictions plus federal. It records the non-portability of party-registration routes, contribution eligibility/limits, membership-fee treatment, municipal party/third-party regimes, and the candidate-centred/no-party-registration models in NWT and (subject to CEO confirmation) Nunavut.
+- Keep the seven proposed levels as conceptual internal governance labels only. Each jurisdiction requires an explicit mapping to actual statutory party authorities, electoral districts, municipal parties, local elector organizations, candidate committees, or non-partisan local bodies.
+- Separate internal membership, statutory elector status, contributor eligibility, and candidate eligibility. No cross-jurisdiction financial pooling, shared dues, fiscal hosting, or data reuse without a specific legal basis and jurisdiction-specific privacy/finance review.
+- Preserve the Indigenous government/rights-holder distinction; Indigenous governance is not a subordinate party tier.
+- All matrix amounts and deadlines are research snapshots; refresh before future-year planning and obtain regulator/counsel confirmation before operational reliance.

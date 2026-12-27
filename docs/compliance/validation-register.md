@@ -117,3 +117,12 @@ No document should be marked "approved for operational use" until all relevant v
 - **V-048 — Nunavut agent/account/report/expense:** Confirm financial-agent eligibility, bank account before contributions, 21-day deadline, $30,000 spending limit, 60-day post-election period, public financial return, and exceptions for travel/childcare/disability. Status: no candidate or account.
 - **V-049 — Nunavut municipal/DEA/privacy:** Confirm Part VII rules for municipal and DEA candidates, current forms, voter-list permissions, public-return disclosures, and privacy obligations. Status: no local activity or personal data.
 - **V-050 — Nunavut community finance:** Ensure no Open Collective/fiscal-host structure bypasses source disclosure, campaign-period, candidate financial-agent, or contribution/spending rules. Status: no funds accepted.
+
+
+## Cross-Canada matrix validation — 20 December 2026
+
+- **V-051 — Jurisdiction adapter completeness:** Review every row in `canadian-jurisdiction-comparison-matrix-2026-12-20.md` against its underlying jurisdiction note and current official law/forms before operational use. Status: comparative snapshot only.
+- **V-052 — Seven-tier mapping:** Verify each proposed party level against actual jurisdictional electoral and municipal structures; do not assume a uniform statutory hierarchy. Indigenous governments and rights-holders remain distinct. Status: conceptual architecture only.
+- **V-053 — Membership/elector/contributor/candidate separation:** Validate each eligibility predicate independently and prohibit data reuse across purposes without legal basis and privacy review. Status: no personal data collected.
+- **V-054 — Cross-border finance and local entities:** Require separate accounts/ledgers and legal authority for any transfer among federal/provincial parties, district associations, municipal parties, local elector organizations, candidates, third parties, and community projects. Status: no funds or transfers.
+- **V-055 — Currency refresh:** Refresh all jurisdiction-specific currentness caveats and indexed amounts before any future-year planning. Status: open.
