@@ -169,3 +169,14 @@ No personal data, finance operations, registration, endorsements or public launc
 
 All entries remain research-only. No personal data, petition signatures, financial accounts, contributions, fundraising, endorsements, campaign activity, registration, or public launch are authorized.
 
+
+
+## 2026-12-27 live source reconciliation addendum
+
+| Jurisdiction | New evidence | Updated status / remaining gate |
+|---|---|---|
+| Nova Scotia | Bill 205 (2026, c. 9) received Royal Assent 9 April 2026; amends electoral-roll permitted uses, party/EDA/candidate transfers, disclosure threshold, candidate advertising payment, and official-agent eligibility. The accessible *Elections Act* consolidation remains dated 26 March 2025. | **Partially reconciled.** Bill 205 is enacted but the linked consolidation is stale. Obtain final enacted text and proclamation/commencement status, especially for electronic voter strike-off data, and verify current Form 3 and current s. 180/236 text. No elector-register data use or intake authorized. |
+| Ontario | *Election Finances Act* consolidation current from 1 January 2026, last amended 2025, c. 15, Sched. 8; Elections Ontario January 2026 guidelines confirm 2026 indexed contribution limits and $25 pre-registration membership exception. | **Statute/guideline reconciled for 2026.** 2026 limits are time-specific; handbook remains v2025-01. Confirm current forms and CEO instructions before any application or financial activity. |
+| Manitoba | *Election Financing Act* online consolidation current as of 25 December 2026, effective 1 January 2026, includes S.M. 2025, c. 46, Part 1; current Elections Manitoba party/contribution pages checked. | **Current online text checked.** Confirm bilingual official PDF and current forms; membership fees remain contributions; no finance or data operations authorized. |
+
+The above are research updates only. No statutory interpretation, legal advice, regulator confirmation, organizational adoption, registration, contribution intake, or personal-data processing is claimed.
