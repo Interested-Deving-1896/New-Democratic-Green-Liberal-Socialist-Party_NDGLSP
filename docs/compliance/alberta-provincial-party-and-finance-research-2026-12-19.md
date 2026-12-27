@@ -155,3 +155,41 @@ Sources:
 ## 8. Limitations
 
 This note is a scoped research snapshot, not a complete commentary on Alberta election law or legal advice. It does not determine the availability of the NDGLSP name, the appropriate incorporation form, the current petition threshold after any future electorate recalculation, the current post-Bill-23 contribution and membership rules, the status of a local party, the legality of a proposed affiliation agreement, or the privacy obligations of a specific entity/activity. Elections Alberta itself warns that some linked pages and guides may be outdated while it updates them. Obtain current written regulator confirmation and qualified Alberta electoral-finance counsel before operational reliance.
+
+
+## 9. Live statutory reconciliation — 27 December 2026
+
+### Bill 23 — deepfake prohibition
+
+Bill 23, *Justice Statutes Amendment Act, 2026* (SA 2026, c. 4), received Royal Assent on **16 April 2026**. Elections Alberta confirms that the EFCDA amendments came into force on Royal Assent. The amendments prohibit creating a deepfake that, if published or distributed by the creator, is likely to mislead electors about the conduct or statements of specified public/electoral persons, and prohibit publishing or distributing such a deepfakes created by another person where there is intent to mislead. The protected categories include party leaders, leadership/nomination contestants, candidates, ministers, MLAs and Elections Alberta officials/employees. The regulator states there is no satire exception for the defined prohibition. The CEO may require removal/discontinuance and the Election Commissioner may direct cessation and destruction; administrative penalties can reach $10,000 per day for a person and $100,000 per day for an entity.
+
+The 2026 amendment is separate from the 2025 registration/finance amendments. It does not remove the need to verify current party-registration rules, contribution limits, forms and CEO guidance. Any NDGLSP synthetic-media policy must be stricter than mere platform labelling: do not create or distribute misleading synthetic depictions of protected persons, and require human editorial/legal review for political media.
+
+### Bill 44 — elector-list access, privacy and party affiliation
+
+Bill 44, *Justice, Public Safety and Information Statutes Amendment Act, 2026* (SA 2026, c. 21), received Royal Assent on **3 December 2026**. Sections 4 and 5 amend the *Election Act* and EFCDA respectively. Neither section includes a separate delayed-commencement clause; the Alberta Legislative Assembly explains that provisions without a specified commencement date or proclamation come into force on Royal Assent. Accordingly, the elector-list and related EFCDA changes in those sections are treated as in force from 3 December 2026. Other Bill 44 provisions are subject to proclamation, with exceptions.
+
+Key changes include:
+
+- A registered party is now an “eligible registered political party” for elector-list access only if it endorsed a candidate who won and continues to hold a seat after the most recent general election, endorsed a candidate who won a subsequent by-election and continues to hold the seat, endorsed candidates in at least 50% of divisions in the most recent general election, or endorses candidates in at least 50% of divisions after a general-election writ.
+- An eligible party must pay a **$100,000 refundable deposit** to receive covered elector lists/records. Candidates and MLAs are subject to a separate **$2,000 deposit** for specified records.
+- The new framework covers the main list of electors and advance-voting, special-ballot and election-day records. Some records may contain a permanent unique identifier and other information the CEO considers appropriate.
+- Recipients must protect the list/records, notify the CEO of loss, and must not use them for commercial purposes, sell them, or use them for any purpose not expressly authorized.
+- A party or person receiving the data must not remove it from Alberta or store it outside Alberta or in a place accessible from outside Alberta, including on a server outside Alberta.
+- Collusion to obtain data contrary to the Act and using party-registration status to circumvent access restrictions are prohibited. The EFCDA also prohibits applying for party registration to circumvent an elector-list access prohibition.
+- The amendments provide for associated-party determinations, including consideration of common control, officers, employees, agreements, campaign support, public statements, political programs, incorporation/registration timing and prior data-protection findings.
+- Wilful contravention of the elector-list safeguards is a corrupt practice, with a maximum fine of **$1,000,000**, imprisonment up to two years, or both. The Act also provides civil liability and notice duties following loss or unauthorized use.
+
+**Project consequence:** Alberta elector data is not to be collected, obtained, queried, imported, copied, mirrored, or stored in NDGLSP, FSA, GitHub, cloud systems, or connected apps. The repository's default prohibition on real member/elector/donor records remains absolute. No application, deposit, request to Elections Alberta, or data access is authorized. Alberta-only data-localization requirements would also make ordinary cross-border cloud storage/access unsuitable for any such data unless independently proven compliant; no technical implementation is planned.
+
+### Sources checked 27 December 2026
+
+- Elections Alberta, “Amendments to Provincial Electoral Legislation Now in Force” (29 April 2026): https://www.elections.ab.ca/resources/media/news-releases/bill-23/
+- Alberta Assembly, Bill 23 status and Royal Assent, SA 2026, c. 4: https://www.assembly.ab.ca/assembly-business/assembly-dashboard?anchor=b20261210&btn=g&legl=31&sectiona=b&session=2
+- Alberta Assembly, Bill 44 status and Royal Assent, SA 2026, c. 21 (3 December 2026): https://www.assembly.ab.ca/assembly-business/assembly-dashboard?anchor=b20260602&btn=g&legl=31&sectiona=b&session=2
+- Alberta Assembly, enacted Bill 44 text: https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-044.pdf
+- Alberta Assembly, “How a Bill becomes a Law” (default commencement at Royal Assent if no other commencement specified): https://www.assembly.ab.ca/assembly-business/bills
+- Government of Alberta, Bill 44 overview and status: https://www.alberta.ca/protecting-personal-information-and-public-safety
+- Alberta *Interpretation Act*, RSA 2000, c. I-8, s. 4 (date of commencement): https://kings-printer.alberta.ca/1266.cfm?page=I08.cfm&leg_type=Acts&isbncln=9780779844362
+
+**Currentness status:** Bill 23 and Bill 44 enactments checked against official regulator/government/Assembly sources. Bill 44's election-data sections 4–5 are treated as in force from Royal Assent because no delayed commencement is specified; the remaining proclamation-dependent provisions are not assumed in force. Verify consolidated point-in-time statute and regulations before any operational reliance.
