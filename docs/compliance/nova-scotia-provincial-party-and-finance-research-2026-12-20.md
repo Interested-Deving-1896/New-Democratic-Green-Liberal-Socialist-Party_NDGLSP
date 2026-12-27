@@ -88,3 +88,30 @@ The Act separately regulates electoral district associations (EDAs), their regis
 ## 9. No-action statement
 
 No petition or elector data has been collected. No party name has been reserved or submitted. No entity has been incorporated or registered. No official agent or auditor has been appointed. No account has been opened, contributions or dues accepted, candidates endorsed, advertising purchased, or campaign activity conducted. This document is research only.
+
+
+## 10. Live statutory reconciliation — 27 December 2026
+
+A further check identified **Bill 205, Elections Act (amended) and House of Assembly Act (amended), 2026, c. 9**, which received Royal Assent on 9 April 2026. The official 26 March 2025 consolidation linked above does not include this 2026 enactment, so it must not be described as the complete current text.
+
+The Government of Nova Scotia's 26 February 2026 release and the enacted Bill 205 explanatory/material text identify these changes relevant to party administration:
+
+- Clarified permitted uses of the Register of Electors by a registered party and members of a registered party for communicating with electors, including soliciting contributions, campaigning and recruiting party members.
+- Permitted a registered party to request electronic records of electors added to or struck from the lists after continuous/advance polling, with the associated provisions subject to commencement by proclamation.
+- Amended transfer provisions concerning services, money and property among a registered party, its electoral district associations and candidates.
+- Made the contribution-disclosure threshold under s. 240 consistent.
+- Limited an individual from acting as official agent for more than one candidate in an electoral district.
+- Permitted a candidate, with prior official-agent approval, to pay up to $5,000 of election advertising expenses directly by credit card.
+
+The bill's enacted amendments do not, on the materials checked, replace the s. 180 party-registration route, the s. 180(4A) distributed petition requirement, or the s. 236 contributor eligibility/annual limit framework. Those underlying provisions remain subject to verification against the complete enacted/current statute and commencement orders. In particular, do not infer that the 2025 consolidation alone is current or that every provision of Bill 205 commenced on Royal Assent.
+
+**Privacy and implementation consequence:** the expanded statutory uses of the Register of Electors create a high-impact personal-data issue. This repository must not acquire, copy, query, scrape, ingest, or use elector-register data. Any future legally permitted use would require a separate legal basis, purpose limitation, privacy assessment, access controls, retention schedule, security controls and explicit human authorization. No such use is authorized here.
+
+### Updated official sources
+
+- Government of Nova Scotia, “Amendments Modernize Electoral Process” (26 February 2026): https://news.novascotia.ca/en/2026/02/26/amendments-modernize-electoral-process
+- Nova Scotia Legislature, Bill 205 / 2026, c. 9 (Royal Assent 9 April 2026): https://nslegislature.ca/legislative-business/bills-statutes/bills/assembly-65-session-1
+- Elections Nova Scotia, Form 3 (current public form page checked 27 December 2026): https://electionsnovascotia.ca/sites/default/files/Form%203%20Registration%20of%20Political%20party.pdf
+- Nova Scotia *Elections Act* consolidation (dated 26 March 2025; not updated for Bill 205): https://nslegislature.ca/sites/default/files/legc/statutes/elections.pdf
+
+**Currentness status:** Bill 205 is enacted; the accessible consolidated *Elections Act* remains dated 26 March 2025 and is therefore incomplete for 2026. Obtain the final enacted Bill 205 text, proclamation/commencement information and current Elections Nova Scotia forms/instructions before operational reliance.
