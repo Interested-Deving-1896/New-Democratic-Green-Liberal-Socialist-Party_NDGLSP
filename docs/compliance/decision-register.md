@@ -181,3 +181,15 @@ No automated process may change a row to approved.
 - Only the member body authorized by the adopted constitution/bylaws may adopt platform policy. AI and automation may assist research/drafting but cannot choose priorities, resolve political trade-offs, approve policy, or make commitments.
 
 | D-032 | Establish a four-layer, evidence-led policy development process with jurisdiction, costing, rights, outcome, and member-adoption gates | Proposed framework dated 20 December 2026; no platform plank newly adopted | Uploaded Gemini founding discussion; `docs/policy/platform.md`; policy development framework and template; constitutional authority map; jurisdiction-specific legal/evidence reviews; adopted constitution/bylaws |
+
+
+## D-033 — Expanded constitution and governance package (20 December 2026)
+
+- **Decision status:** Drafting action only; no constitutional or policy decision adopted.
+- **Source:** Uploaded Gemini founding discussion and existing repository governance drafts.
+- **Change:** Expanded the constitution/ bylaws working draft and added a decision-rights/eligibility matrix plus an internal voting/meeting procedures options paper.
+- **Preserved source proposals:** four-layer stack, seven conceptual organizing levels, inverted subsidiarity, exact four standing committee names, proposed age-14 internal membership, and 10%/25%/60% accountability thresholds. Numerical and age proposals remain unratified.
+- **Controls:** internal membership is distinct from statutory elector/declarant, petition signer, contributor, candidate and regulated officer status; Indigenous governments and rights-holders remain distinct; separate legal entities retain separate authority, finance and data; no automated policy adoption or candidate endorsement.
+- **Open questions:** legal form, membership electorate, quorum, terms, branch charters, committee independence, petition denominator, referendum rules, endorsement due process, complaints/appeals, privacy controller and financial delegation.
+- **Next review:** independent constitutional/governance review, source-fidelity review, jurisdiction-specific legal/privacy/finance review, then founding-member deliberation and recorded ratification.
+- **Operational status:** no adoption, incorporation, registration, data collection, fundraising, candidate endorsement or public launch.

@@ -143,3 +143,14 @@ No document should be marked "approved for operational use" until all relevant v
 - **V-062 — Authority/evidence/costing:** Verify competent jurisdiction, enabling authority, primary evidence, alternatives, cost range, funding, assumptions, trade-offs, and distributional impacts for each plank. Status: template ready for member review.
 - **V-063 — Rights/privacy/outcomes:** Validate Indigenous rights/title/treaty/self-government impacts, accessibility, privacy, ecological/health outcomes, baselines, targets, and independent evaluation. Status: per-plank review required.
 - **V-064 — Adoption control:** Ensure only an authorized member vote under adopted constitution/bylaws changes a plank to adopted policy. No AI/automation may confer adoption or make external commitments. Status: governance rules not yet adopted.
+
+
+## Governance constitution validation — 20 December 2026
+
+- **V-065 — Constitution source fidelity and status:** Confirm the expanded constitution preserves the founding discussion's four-layer commitments, seven conceptual organizing levels, inverted subsidiarity, four named standing committees and source-proposed accountability mechanisms. Confirm all are still proposals until member ratification. Status: draft package created; independent source-fidelity review required.
+- **V-066 — Internal versus statutory eligibility:** Verify that every membership, elector, declarant, petition-signer, contributor, candidate and statutory-officer rule is separately mapped to the exact jurisdiction/entity/activity. Status: architecture separates categories; legal validation remains outstanding.
+- **V-067 — Internal electorate and voting procedures:** Define member categories, record date, good standing, denominator, notice, quorum, ballot secrecy, accessibility, independent administration, recount and appeal. Status: options paper only; no voting rules adopted.
+- **V-068 — Delegation, branch independence and Indigenous rights:** Validate each branch charter, legal identity, delegated authority, cross-entity finance/data boundary and appeal path. Ensure Indigenous governments and rights-holders are not placed within the party hierarchy. Status: conceptual safeguards drafted; entity and rights-holder review outstanding.
+- **V-069 — Governance due process and conflicts:** Review impartial complaints, disclosure/recusal, proportional discipline, anti-retaliation, independent appeal and emergency powers. Status: proposed text; legal and independent governance review required.
+
+No personal data, finance operations, registration, endorsements or public launch are authorized by these documents.
