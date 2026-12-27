@@ -196,7 +196,7 @@ The final downstream stack was retained on `docs/review-release-gates-2026-12-21
 
 - **PR #26:** [Integrate NDGLSP founding documentation stack into main](https://github.com/Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP/pull/26)
 - Base: `main`; head: `docs/review-release-gates-2026-12-21`.
-- Current head: `d25c1b3d69c40b152c43c4a23fd062bc56c7288196cdb1bdac9f6deb232d62a0`.
+- Current head: `d73fb062d72ee9ab91eddf1356691182445a399e4d645cbb451b4701b92429c4`.
 - The integration branch was synchronized with the current main commit by a non-forced two-parent merge commit, preserving the feature-stack tree and adding main to its ancestry.
 - GitHub reports PR #26 as `clean` / mergeable, with 52 changed files, 5,060 additions, and 86 deletions. It remains open, draft, and unmerged.
 
@@ -204,7 +204,7 @@ The final downstream stack was retained on `docs/review-release-gates-2026-12-21
 
 The project-owner direction to defer all reviews remains in force. No formal approval is claimed. Targeted current review-history checks for PRs #1, #19, and #25 each returned zero formal reviews; the historical stack-wide zero-review snapshot remains a previous observation, not a substitute for re-querying every merged PR.
 
-GitHub Actions workflow run [#52040737215](https://github.com/Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP/actions/runs/52040737215) completed successfully against the exact current PR #26 head. All job steps passed, including source archive download, Python setup, dependency installation, profile validation, and regression tests. Five profile regression tests also passed locally, including a negative test confirming malformed workstream collections return validation errors rather than crashing. These checks validate only the machine-readable project profile and its tests; they do not validate legal conclusions or policy/privacy adequacy.
+GitHub Actions workflow run [#52040737215](https://github.com/Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP/actions/runs/52040737215) completed successfully against PR #26 head `d25c1b3`. The subsequent current head `d73fb06` changes only this review-metrics document; the profile, schema, validator, workflow, and test files are unchanged from the successful run. All job steps passed, including source archive download, Python setup, dependency installation, profile validation, and regression tests. Five profile regression tests also passed locally, including a negative test confirming malformed workstream collections return validation errors rather than crashing. These checks validate only the machine-readable project profile and its tests; they do not validate legal conclusions or policy/privacy adequacy.
 
 PR #19's corrective deletion is on `main`; its two target files are absent from the current main tree. The downstream PR #20 privacy architecture and PIA documents are present on the integration branch and are proposed through PR #26.
 
