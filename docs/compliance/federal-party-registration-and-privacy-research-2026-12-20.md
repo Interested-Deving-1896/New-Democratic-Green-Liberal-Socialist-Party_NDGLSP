@@ -125,3 +125,14 @@ The Justice Laws consolidation page for the *Canada Elections Act* was rechecked
 - Justice Laws, [*Canada Elections Act*, current consolidation](https://laws-lois.justice.gc.ca/eng/acts/E-2.01/FullText.html).
 
 No forms were completed or submitted. No names, addresses, declarations, appointments, personal information, contributions, or assets/liabilities were collected or processed.
+
+## Superseding form and statutory currency note — 28 December 2026
+
+The 28 December 2026 live check supersedes the form/currency caveats above where inconsistent:
+
+- The official EC 20400 PDF located is marked **EC 20400 (2026/04)**. Its Parts 1–7, hand-signature instructions, and privacy notice are described in `docs/compliance/federal-bc-live-forms-refresh-2026-12-28.md`.
+- The Justice Laws consolidation page now states that the *Canada Elections Act* is current to **29 November 2026**, last amended 16 September 2026. The earlier 12 November 2026 currency date in this document is superseded.
+- Section 407 and Elections Canada's current checklist require annual confirmation by 30 June and triennial declarations from 250 elector-members by 30 June every three years; the current checklist identifies **30 June 2028** as the next triennial deadline.
+- No form has been completed, no member/elector information has been collected, and no filing or appointment is authorized.
+
+See `docs/compliance/federal-bc-live-forms-refresh-2026-12-28.md` for the official sources and detailed no-action controls.
