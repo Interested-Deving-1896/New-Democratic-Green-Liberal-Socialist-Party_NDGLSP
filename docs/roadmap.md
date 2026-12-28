@@ -202,3 +202,10 @@
 - Founding members must decide all reserved matters, quorum, notice, voting eligibility, delegation, branch recognition, committee mandates, discipline and appeals before ratification.
 - The source's age-14 internal membership proposal and 10%/25%/60% thresholds remain explicitly unratified. Do not use them operationally.
 - Obtain independent constitutional, electoral-finance, privacy and governance review before adoption. No membership data, statutory declarations, funds, legal filings or endorsements are authorized.
+
+
+## Live form and reporting reconciliation — 28 December 2026
+- Use `docs/compliance/live-form-and-reporting-reconciliation-2026-12-28.md` for the current form/reporting source check across Nova Scotia, Ontario, Manitoba, PEI, Newfoundland and Labrador, Yukon, and Nunavut.
+- Correct the Yukon Elections Act s. 391 note: the accessible text and Elections Yukon reporting page both state 90 days after return of the writ; the prior 60-day statement is superseded.
+- Keep Nova Scotia Bill 205 and Form 3, Ontario's v2025-01 CFO handbook, Manitoba's 25 December HTML versus 18 November bilingual PDF, PEI's 2026 forms/reporting pages, NL's Form 301 and CFO/auditor timing, and Nunavut Part VII/DEA distinctions under explicit currentness gates.
+- No personal data, elector lists, petition signatures, filings, finance, campaign activity or launch operations are authorized by this research.

@@ -117,3 +117,23 @@ The bill's enacted amendments do not, on the materials checked, replace the s. 1
 **Currentness status:** Bill 205 is enacted; the accessible consolidated *Elections Act* remains dated 26 March 2025 and is therefore incomplete for 2026. Obtain the final enacted Bill 205 text, proclamation/commencement information and current Elections Nova Scotia forms/instructions before operational reliance.
 
 **Form currency note:** the publicly linked Form 3 PDF inspected on 27 December 2026 displays a `16/05` footer. Its publication date and current validity could not be established from the PDF itself. Treat it as the form currently linked by Elections Nova Scotia, not as proof of a current approved form version; confirm the prescribed form and instructions with the CEO before any future use.
+
+
+## 11. Bill 205 enacted text and commencement reconciliation — 28 December 2026
+
+The Bill 205 text and timeline were rechecked. The bill is recorded as 2026, c. 9, with Royal Assent on 9 April 2026. The official Nova Scotia Legislature Bill 205 page is linked below, but its endpoint rejected automated access in this check. The full text and timeline were available on a page attributed to the Office of the Legislative Counsel; use the official Legislature page and Royal Gazette for authoritative confirmation.
+
+Relevant enacted clauses include:
+
+- Clause 1 clarifies that using a list of electors or information in it to communicate with electors to solicit campaign support, political contributions or party members, during or between elections, is use for electoral purposes.
+- Clause 21 adds Elections Act s. 139C, under which Elections Nova Scotia provides a next-day electronic record of electors crossed off as having voted/declined to vote or added to the list during continuous/advance polls, on request by specified candidates/agents/registered parties. A person may apply to have their name obscured.
+- **Commencement gate:** clause 42(1) states that clause 21 comes into force on proclamation. No matching proclamation was located in the official-source search performed for this update. Do not assume the s. 139C daily-record mechanism is operative until the proclamation is confirmed in the Royal Gazette.
+- Clause 30–31 adjusts transfer provisions among registered parties, their electoral district associations and candidates. Clause 35 permits a candidate, with prior official-agent approval, to pay election advertising expenses directly by credit card up to $5,000.
+- Clause 40 changes House membership eligibility and takes effect on dissolution or expiry of the present House under clause 42(2).
+
+The public 26 March 2025 consolidation remains incomplete for Bill 205. Continue to verify all 2026 amendments and commencement provisions against the enacted chapter and current consolidated statute. No elector-list access, daily voter records, petition data, contribution data or other personal information may be acquired, queried, copied, stored or processed in NDGLSP, GitHub, FSA or connected services.
+
+Sources:
+- Government of Nova Scotia, [26 February 2026 release](https://news.novascotia.ca/en/2026/02/26/amendments-modernize-electoral-process).
+- Nova Scotia Legislature, [Bill 205 official bill page](https://nslegislature.ca/legislative-business/bills-statutes/bills/assembly-65-session-1/bill-205) (automated access rejected in this check).
+- [Bill 205 full text and timeline on a page attributed to the Office of the Legislative Counsel](https://www.civicsproject.org/regions/nova-scotia/bill/65/1/205); independently confirm against the official enacted chapter and Royal Gazette.

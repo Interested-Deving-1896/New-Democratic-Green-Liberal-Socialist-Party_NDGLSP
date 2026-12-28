@@ -157,3 +157,16 @@ This addendum updates the jurisdiction snapshots above without changing the conc
 Bill 58 (*Elections Act*) is pending legislation, not law. The as-introduced text was reviewed alongside the committee-status record. It would modernize candidate campaign finance and third-party election advertising, but the text contains no express political-party registration or party-finance framework. The current Elections NWT page still describes the existing no-party-registration model. Bill 58 is subject to committee amendment, passage, assent and commencement; do not replace current-law descriptions with proposed provisions. The bill also creates material future controls for third-party sponsorship and public election communications. See `northwest-territories-electoral-model-and-candidate-finance-2026-12-20.md`.
 
 Sources: [Bill 58 status and committee record](https://hansard.opennwt.ca/bills/20-1/58/debate/); [Bill 58 as-introduced text](https://hansard.opennwt.ca/bills/20-1/58/text/); [Elections NWT current party-registration statement](https://www.electionsnwt.ca/en/about-elections-nwt).
+
+
+## Live form and reporting reconciliation — 28 December 2026
+
+- **Nova Scotia:** Bill 205's 2026 amendments and the publicly linked Form 3 require a current enacted-text, commencement and form-version check; Form 3's 16/05 footer is not proof of current approval. No elector-register or petition data use.
+- **Ontario:** the official political-party CFO handbook found is v2025-01 and expires 31 December 2025. Confirm 2026 P-1/P-2/AR-10 forms and current guidance.
+- **Manitoba:** distinguish the unofficial HTML current to 25 December 2026 from the official bilingual PDF current only through 18 November 2026; check later enactments and forms.
+- **PEI:** current regulator pages give a 120-day post-election return, May 31 annual party contribution report, $25 reporting threshold/$250 identity disclosure threshold, and $3,400 2026 individual limit; the accessible Election Expenses Act consolidation remains dated 28 November 2019.
+- **Newfoundland and Labrador:** current public Forms and Guides lists Form 301 and a party petition; the statute and form version/current CFO-auditor timing still need reconciliation.
+- **Yukon:** correct the s. 391 deadline to 90 days after return of the writ; the prior 60-day statement is superseded.
+- **Nunavut:** Part VII DEA financial-agent exemptions differ from territorial candidate financial-agent guidance; map the exact election type before applying any finance model.
+
+These are source-currency findings only. They do not authorize data collection, filings, accounts, contributions, candidate activity or campaigns.
