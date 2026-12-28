@@ -92,7 +92,7 @@ The reviewed source set does not establish a formal territorial party-registrati
 - Elections NL, [Political Contributions](https://www.elections.gov.nl.ca/candidates/contributions/).
 - Elections NL, [Election Finance Regulations — CFO Guide (2025, version 2)](https://www.elections.gov.nl.ca/files/Election-Finance-Regulations-Guidelines-2025-Version-2.pdf).
 - Elections Yukon, [Financial Reports for Political Parties and Elections](https://electionsyukon.ca/en/territorial-elections/reports/financial-reports).
-- Yukon Elections Act, [section 391 PDF text as accessed through Elections Yukon](https://electionsyukon.ca/sites/default/files/2025-09/GE%20Form%20123%20Candidates%20Guide.pdf) (verify the current consolidated Act before reliance).
+- Yukon Elections Act, [section 391 PDF text as accessed through Elections Yukon](https://electionsyukon.ca/sites/default/files/elections/files/elections_act_2020.pdf) (verify the current consolidated Act before reliance).
 - Elections Nunavut, [Official Nunavut Elections Act consolidation (current to 22 September 2025)](https://www.elections.nu.ca/sites/default/files/documents/CSNucN60_en_2025.pdf).
 - Elections Nunavut, [Territorial candidate guidance](https://www.elections.nu.ca/en/territorial-elections/candidates).
 - Elections Nunavut, [District Education Authority candidate guidance](https://www.elections.nu.ca/en/municipal-elections/district-education-authority/candidates).
