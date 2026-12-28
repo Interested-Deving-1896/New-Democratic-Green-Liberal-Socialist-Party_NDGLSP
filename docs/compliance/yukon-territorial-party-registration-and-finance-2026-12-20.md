@@ -8,7 +8,7 @@
 
 This note uses Elections Yukon's current political-party and financial-reporting pages, its 2025 annual and election-finance reports released 11 May 2026, the Yukon *Elections Act* text hosted by the Yukon Legislative Counsel Office, and Government of Yukon municipal/local advisory council information.
 
-The accessible *Elections Act* PDF is a consolidated statute but does not clearly state a current-to date in the document text reviewed. Some statutory filing deadlines in that copy differ from Elections Yukon's current public reporting page. Confirm the current consolidation, regulations, and CEO directions before operational reliance.
+The accessible *Elections Act* PDF is a consolidated statute but does not clearly state a current-to date in the document text reviewed. Section 391(1) and Elections Yukon's current public reporting page both state a 90-day post-writ deadline. Confirm the current consolidation, regulations, prescribed forms, and CEO directions before operational reliance.
 
 No meeting with the CEO, party application, signature collection, name screening, registration, contribution, fundraising, candidate endorsement, advertising, or campaign activity has been undertaken.
 
@@ -74,7 +74,7 @@ Elections Yukon's current financial-reporting page states:
 - annual party reports do **not** disclose assets, liabilities, or expenses; and
 - election financing returns (revenue, expenses, and surplus/deficit) are due **90 days after the return of the writ**.
 
-The accessible Act text contains more detailed separate returns. In particular, s. 391 in the accessible copy requires an election expenses return within **60 days** after the return of the writ, while Elections Yukon's current page describes the combined election-financing return as due 90 days after the return of the writ. Do not choose one deadline by inference: obtain the current prescribed forms and written CEO direction, and meet the earliest applicable deadline unless counsel advises otherwise.
+The accessible Act text contains more detailed separate returns. Section 391(1) in the accessible copy requires the election-expenses return within **90 days** after the return of the writ. Elections Yukon's current reporting page also describes the combined election-financing return as due 90 days after the return of the writ. The earlier draft statement that s. 391 specified 60 days was incorrect and is superseded. Confirm the current prescribed forms and any extension/transition rules before reliance.
 
 The 2025 annual revenue report and 2025 territorial election financing return were released on 11 May 2026, providing a current example of the reporting practice.
 
@@ -112,7 +112,7 @@ An Open Collective or community project must not be treated as a way to hide the
 - Obtain written CEO screening of the full NDGLSP name and abbreviation; no advance name reservation is available under s. 46(3).
 - Confirm the 100-member signature form, eligible-elector test, public/privacy status of signatory information, and permitted use of elector lists after registration.
 - Confirm current contribution-source rules, unincorporated-group disclosure, anonymous-contribution handling, membership-fee treatment, receipt procedures, and tax-credit rules.
-- Reconcile the annual revenue return, election-financing return, and s. 391 election-expense deadline discrepancy against current forms and written instructions.
+- Confirm the annual revenue return, election-financing return, current prescribed forms, and any extension/transition rules; the accessible s. 391(1) text and current Elections Yukon page both state 90 days after return of the writ.
 - Obtain current municipal, local advisory council, and school-election guidance for each intended local structure.
 - Obtain Yukon privacy, tax, accounting, and electoral-finance advice before any legal, financial, data, or campaign activity.
 
@@ -131,3 +131,10 @@ An Open Collective or community project must not be treated as a way to hide the
 ## Status
 
 Research only. No CEO meeting, party name, application, 100-member petition, elector-list access, registration, officer appointment, contribution, dues policy, municipal slate, candidate endorsement, or Open Collective host has been selected or approved.
+
+
+## 7. Deadline correction — 28 December 2026
+
+A direct re-check of the accessible Yukon Elections Act PDF confirms s. 391(1) requires the election-expenses return within **90 days** after return of the writ. Elections Yukon's current financial-reporting page also states that election financing returns are due within 90 days. The earlier sentence in this note referring to 60 days was erroneous and is superseded. The annual party revenue return remains a separate March 31 obligation. This correction does not establish that the accessible Act PDF is fully current or resolve membership-fee and other outstanding issues.
+
+Sources: [Elections Yukon financial-reporting page](https://electionsyukon.ca/en/territorial-elections/reports/financial-reports); [Yukon Elections Act s. 391 PDF text](https://electionsyukon.ca/sites/default/files/2025-09/GE%20Form%20123%20Candidates%20Guide.pdf).
