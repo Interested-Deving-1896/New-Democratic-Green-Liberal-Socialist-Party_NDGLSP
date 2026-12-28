@@ -18,6 +18,10 @@ Every proposal should identify: responsible level of government; legal authority
 | **District / special-purpose** | Transparent board governance and meaningful student/community participation. | Efficient public-school and public-facility retrofits; healthy food programs. | Protect service quality and fair conditions for education, health, parks, and support workers. | Community gardens, arts spaces, recreation access, and childcare partnerships. |
 | **Township / local community** | Regular town halls and participatory decisions on local priorities. | Aquifer, septic, and watershed stewardship; community renewable-energy options. | Reliable publicly accountable roads, water, snow removal, fire, and emergency services. | Farmers' markets, rural mobility, volunteer support, and local mutual-aid infrastructure. |
 
+## Policy authority and development register
+
+Use [`constitutional-authority-map.md`](constitutional-authority-map.md) to assign each proposal to the actual constitutional and statutory authority before drafting implementation commitments. The map is preliminary and does not replace jurisdiction-specific legal research.
+
 ## Cross-cutting commitments
 
 - Reconcile proposals with the constitutional division of powers and the actual powers of each local authority.
@@ -25,3 +29,10 @@ Every proposal should identify: responsible level of government; legal authority
 - Build accessibility, disability inclusion, anti-racism, gender equity, and rural/remote access into policy design.
 - Publish evidence, cost estimates, funding sources, implementation milestones, and outcome indicators.
 - Avoid claiming that any proposal is legally available to a given government until verified.
+
+
+## Four-layer adoption review and plank template
+
+The founding discussion's Four-Layer Litmus Test is a required proposed review before a policy plank, budget resolution, or candidate platform is adopted at any level. The four standing committees are **Democratic Integrity**, **Eco-Health Impact**, **Public Asset & Labour**, and **Community Wealth**. Their source-derived criteria and proposed review outputs are documented in `policy-development-framework.md`.
+
+Use `policy-plank-template.md` for each proposal. Every plank must identify the actual competent jurisdiction, evidence, alternatives, cost ranges and assumptions, rights and privacy impacts, implementation owner, measurable outcomes, and the member decision record. The seven levels remain conceptual and do not create statutory authority. No proposal is adopted policy until the authorized member body approves it under the adopted constitution/bylaws.

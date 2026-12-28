@@ -176,3 +176,80 @@ This is a scheduling/status direction, not a claim that reviews have occurred:
 - Record review state as **deferred by project direction**, separately from **not reviewed**, **review requested**, **approved**, and **rejected**.
 
 The earlier statement in §10 that a named independent reviewer is a current blocker is superseded by this direction. No reviewer identity is required to continue the currently authorized work.
+
+
+## 12. Live reconciliation — 26 December 2026, 18:50 Pacific
+
+This section supersedes the open-stack counts, dependency status, and PR #19/mainline statements in §§4–10 above. Earlier sections are retained as historical snapshots.
+
+### Actual merge destinations
+
+A fresh GitHub API review of all PRs #1, #2, and #4–#25 shows 24 PRs closed as merged. **Those 24 merges did not all land on `main`:**
+
+- PR #1 merged the founding blueprint into `main`.
+- PR #19 separately merged the corrective removal of the two accidentally added privacy architecture/PIA files into `main`.
+- PR #2 and downstream PRs #4–#18 and #20–#25 were merged into their immediate feature-branch bases in the sequential stack. They did not automatically propagate to `main`.
+
+The current `main` head is `a20435de14b1def954eb6f3f77ece87ba59aed0a4fd00b53f246ef6a4e0b7a12`. Its tree contains the founding blueprint and the PR #19 corrective state, but not the downstream jurisdiction research, FSA profile/schema/validator/tests, expanded governance and policy package, privacy architecture/PIA, release gates, or source-traceability register.
+
+The final downstream stack was retained on `docs/review-release-gates-2026-12-21`. A draft integration PR was opened to expose that stack against `main`:
+
+- **PR #26:** [Integrate NDGLSP founding documentation stack into main](https://github.com/Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP/pull/26)
+- Base: `main`; head: `docs/review-release-gates-2026-12-21`.
+- Current head: `d73fb062d72ee9ab91eddf1356691182445a399e4d645cbb451b4701b92429c4`.
+- The integration branch was synchronized with the current main commit by a non-forced two-parent merge commit, preserving the feature-stack tree and adding main to its ancestry.
+- GitHub reports PR #26 as `clean` / mergeable, with 52 changed files, 5,060 additions, and 86 deletions. It remains open, draft, and unmerged.
+
+### Reviews and validation
+
+The project-owner direction to defer all reviews remains in force. No formal approval is claimed. Targeted current review-history checks for PRs #1, #19, and #25 each returned zero formal reviews; the historical stack-wide zero-review snapshot remains a previous observation, not a substitute for re-querying every merged PR.
+
+GitHub Actions workflow run [#52040737215](https://github.com/Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP/actions/runs/52040737215) completed successfully against PR #26 head `d25c1b3`. The subsequent current head `d73fb06` changes only this review-metrics document; the profile, schema, validator, workflow, and test files are unchanged from the successful run. All job steps passed, including source archive download, Python setup, dependency installation, profile validation, and regression tests. Five profile regression tests also passed locally, including a negative test confirming malformed workstream collections return validation errors rather than crashing. These checks validate only the machine-readable project profile and its tests; they do not validate legal conclusions or policy/privacy adequacy.
+
+PR #19's corrective deletion is on `main`; its two target files are absent from the current main tree. The downstream PR #20 privacy architecture and PIA documents are present on the integration branch and are proposed through PR #26.
+
+### Current operational interpretation
+
+- Open PRs: one draft integration PR (#26).
+- Closed/merged historical PRs: 24 (#1, #2, #4–#25).
+- The downstream stack is proposed for integration, not yet part of `main`.
+- Mergeability is not review, approval, legal validation, or adoption.
+- All legal, governance, policy, privacy, finance, registration, and launch materials remain drafts/research pending qualified human review and the required member decisions.
+- No personal-data intake, fundraising, fund flows, fiscal hosting, registration, statutory filing, candidate endorsement, election/campaign activity, public launch, production activation, or workflow dispatch is authorized by this snapshot.
+
+**Status:** PR #26 is the single mainline integration proposal. Do not merge it solely because GitHub reports it cleanly mergeable or because the project-owner has deferred reviews.
+
+
+## 13. Live reconciliation — 27 December 2026
+
+- Current PR #26 head: `b6363012653c13a09d38efd10d951b29ce9140506586f1b88cbd14b439cb8f81`; base `main` at `a20435de14b1def954eb6f3f77ece87ba59aed0a4fd00b53f246ef6a4e0b7a12`.
+- PR #26 remains open, draft, and unmerged. GitHub's latest API response reports `mergeable=true`; this is not review, approval, or authorization to merge.
+- PR currently contains 52 changed files, 5,129 additions, and 86 deletions. Compared with the previously recorded head `e8379459166a137412cd6c2367ebb669605248706a6b53a8ca672ac41e453f65`, exactly three commits were added and exactly three existing research documents changed: the New Brunswick Bill 18 note, the Canadian jurisdiction matrix, and the validation register. The delta is documentation-only (69 additions, no deletions); no profile/schema/validator/workflow/test files changed.
+- A fresh GitHub Actions run, [#52040832761](https://github.com/Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP/actions/runs/52040832761), completed successfully against the prior documentation head `e8379459166a137412cd6c2367ebb669605248706a6b53a8ca672ac41e453f65`. All job steps passed: source archive download, Python setup, dependency installation, profile validation, and regression tests. The current documentation-only commits do not match the workflow's path filters, so no new run was triggered for `b636301...`. This is recorded rather than claiming CI ran on the current head.
+- The 27 December source refresh adds live official-source reconciliation for Alberta, New Brunswick, PEI, Newfoundland and Labrador, Yukon, NWT, Nunavut, and Nova Scotia. Bill 18's 11 December Royal Assent is confirmed by the Legislative Assembly status page; the $50 annual increase begins 1 January 2027, not before. Remaining statutory-currentness and commencement questions are explicitly retained.
+- Review deferral remains in force. No formal review or approval is claimed. No merge, registration, statutory filing, personal-data collection, fundraising, fund transfer, endorsement, campaign activity, public launch, production activation, or workflow dispatch was performed.
+
+**Status:** the latest changes are three documentation-only commits on the existing integration branch. PR #26 remains a draft proposal to integrate the accumulated stack into `main`; do not merge it solely because GitHub reports it mergeable or CI passed on the prior code/documentation head.
+
+
+## 14. Latest head correction — 27 December 2026
+
+This section supersedes the point-in-time head/count in section 13 after the metrics document itself was committed.
+
+- Latest PR #26 head at this snapshot: `302018a7b75493bc161faf642b8e65bc41c31934f07b1fadc8a507bbacf60d72`; base remains `main` at `a20435de14b1def954eb6f3f77ece87ba59aed0a4fd00b53f246ef6a4e0b7a12`.
+- PR #26 remains open, draft, and unmerged. GitHub reports `mergeable=true`; no formal reviews are recorded.
+- PR totals: 52 changed files, 5,141 additions, 86 deletions.
+- Compared with head `e8379459166a137412cd6c2367ebb669605248706a6b53a8ca672ac41e453f65`, there are four commits and four documentation files changed: the New Brunswick Bill 18 research note, Canadian jurisdiction comparison matrix, validation register, and this metrics document. The net diff for those four files is 81 additions and no deletions. No profile/schema/validator/workflow/test files changed in this four-commit delta.
+- GitHub Actions run [#52160850849](https://github.com/Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP/actions/runs/52160850849) was observed queued against head `302018a...` at the time of this snapshot. Its eventual conclusion must be checked separately; no success is claimed here.
+- Earlier successful run [#52040832761](https://github.com/Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP/actions/runs/52040832761) remains the latest completed success known at the prior snapshot and tested head `e837945...`.
+- All reviews remain deferred by project-owner direction. No review/approval, merge, legal or policy adoption, registration, filing, personal-data collection, fundraising, finance operation, endorsement, campaign activity, public launch, production activation, or workflow dispatch was performed.
+
+**Status:** section 13 is retained as a historical snapshot; this section records the subsequent four-commit documentation-only state. PR #26 remains a draft integration proposal and is not to be merged without separate authorization and applicable human/legal gates.
+
+
+## 15. Workflow completion update — 27 December 2026
+
+- Workflow run [#52160850849](https://github.com/Interested-Deving-1896/New-Democratic-Green-Liberal-Socialist-Party_NDGLSP/actions/runs/52160850849) completed with conclusion `success` against commit `302018a7b75493bc161faf642b8e65bc41c31934f07b1fadc8a507bbacf60d72`.
+- All steps passed: job setup, exact source archive download, Python setup, dependency installation, project-profile validation, and regression tests.
+- The current PR head at this update is `2bf54d58fac63b647903f39f6d0a570af5b4f41a7bb009a703135e4d013cc640`; the only commit after the tested `302018a...` head changes this metrics document. Profile, schema, validator, workflow and test code are unchanged, but this is not represented as a workflow run on the current documentation head.
+- PR #26 remains open, draft, unmerged, and with review deferral in force. CI success does not establish legal validity, human approval, policy adoption, or operational readiness.
