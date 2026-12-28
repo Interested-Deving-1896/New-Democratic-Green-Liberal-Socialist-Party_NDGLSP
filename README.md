@@ -55,6 +55,7 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `docs/privacy/privacy-impact-assessment-template.md` — reusable PIA, data-flow, threat/risk, disclosure, retention, and approval template. Both are proposals; no live data collection or processing is authorized.
 - `docs/finance/open-collective.md` — Open Collective and financial-separation design.
 - `docs/compliance/validation-register.md` — legal and factual claims requiring verification.
+- `docs/compliance/live-form-and-reporting-reconciliation-2026-12-28.md` — dated official-source check of current forms, reporting pages, statutory currency and the Yukon 90-day deadline correction.
 - `docs/compliance/bc-local-elector-organization-verification-2026-12-22.md` — dated Elections BC source check of local elector-organization requirements and timing; planning only, with no jurisdiction selected or activity authorized.
 - `docs/project/review-and-merge-metrics.md` — project review-state definitions, sequencing, and the owner's explicit review-deferral direction.
 - `docs/compliance/decision-register.md` — evidence classes, unresolved questions, and human decision log.
