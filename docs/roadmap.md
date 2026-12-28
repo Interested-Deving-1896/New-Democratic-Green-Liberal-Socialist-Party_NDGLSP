@@ -209,3 +209,13 @@
 - Correct the Yukon Elections Act s. 391 note: the accessible text and Elections Yukon reporting page both state 90 days after return of the writ; the prior 60-day statement is superseded.
 - Keep Nova Scotia Bill 205 and Form 3, Ontario's v2025-01 CFO handbook, Manitoba's 25 December HTML versus 18 November bilingual PDF, PEI's 2026 forms/reporting pages, NL's Form 301 and CFO/auditor timing, and Nunavut Part VII/DEA distinctions under explicit currentness gates.
 - No personal data, elector lists, petition signatures, filings, finance, campaign activity or launch operations are authorized by this research.
+
+
+## Federal and BC live-form refresh — 28 December 2026
+
+- Use `docs/compliance/federal-bc-live-forms-refresh-2026-12-28.md` for the current Elections Canada EC 20400 (2026/04) form, federal Act currency to 29 November 2026, and Elections BC's current elector-organization registration and campaign-finance guidance.
+- Replace the earlier federal statutory currency date of 12 November 2026 with 29 November 2026; keep annual 30 June confirmation and next triennial member declaration deadline of 30 June 2028 under s. 407.
+- For a BC local elector organization, preserve the 50-elector threshold in each jurisdiction, two responsible principal officials, financial agent, campaign account, and Elections BC forms 4461–4465. Do not use the source discussion's E2–E6 labels.
+- Treat BC elector-organization membership fees as campaign contributions. The $1,429.70 local contribution limit and related indexed values are 2026-only; obtain 2027 limits before any future-year analysis.
+- The 17 October 2026 BC general local election date is historical. No future deadline or pilot jurisdiction is inferred.
+- No elector/member/contributor data, accounts, dues, contributions, appointments, filings, endorsements, expenses, campaigns or launch activity are authorized.
