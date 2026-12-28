@@ -110,3 +110,26 @@ Before any NWT activity:
 ## Status
 
 Research only. No party registration, local party, candidate, endorsement, Official Agent, campaign account, contribution, fundraising, advertising, data collection, or Open Collective host has been selected or approved.
+
+
+## 7. Pending legislative modernization — Bill 58 (27 December 2026)
+
+The *Elections Act* (Bill 58, 20th Assembly, 1st Session) is a bill, not enacted law. The bill was introduced on 28 October 2026; second reading was carried on 29 October and it was referred to the Standing Committee on Procedure and Privileges with a request to report back on the first sitting day of February 2027. The committee page records public/in-camera consideration on 25 November, 1 December and 9 December 2026. The bill text reviewed is the version **as introduced**; it may be amended and its commencement would need to be checked if enacted.
+
+The current Elections NWT public page continues to state that the existing consensus-government framework has no mechanism to register a territorial political party and that the current *Elections and Plebiscites Act* has no party-leadership or party-financing provisions. The Bill 58 text as introduced does not create an express political-party registration or party-finance framework: its finance architecture remains candidate-centred, alongside a registered-third-party-sponsor regime. This conclusion is based on the bill's contents and text as introduced, not a final legal opinion.
+
+Material proposed changes relevant to future research include:
+
+- Candidate contributions: only eligible NWT residents/entities; a $1,500 combined monetary/non-monetary cap per contributor per candidate per election period, subject to stated exceptions; anonymous contributions above $100 are not accepted and total anonymous contributions are capped at $1,500.
+- Candidate expenses: the candidate's cumulative campaign spending limit is $30,000, including permitted pre-election spending.
+- Third-party sponsorship: registration, a chief financial officer for organizational sponsors, sponsorship account rules, no collusion with candidates/financial agents/other sponsors, and proposed expense limits of $3,000 per electoral district and $60,000 across all districts.
+- Third-party contributions: proposed $1,500 maximum per contributor per election period and per candidate across sponsors; anonymous third-party sponsorship contributions are prohibited. Contributions are restricted by residence/entity eligibility and timing.
+- Advertising: the bill defines election advertising to include canvassing and events promoting/opposing candidacy; it also defines pre-election-period advertising, sets prohibitions and exceptions, and includes a non-commercial political-views exception for internet/telephone/electronic communications. The exact application to party-building, issue advocacy, websites, public events and member communications requires counsel/regulator analysis.
+
+**Control:** Do not treat Bill 58 as law or operational permission. No NWT party, candidate, third-party sponsor, fundraising, advertising, data collection, account, endorsement or campaign activity is authorized. Before any future NWT-facing public advocacy or community activity, obtain an up-to-date bill status, enacted/consolidated text if applicable, regulations and written Elections NWT guidance; assess whether communications or events could fall within the pre-election/election advertising regime.
+
+### Additional sources
+
+- OpenNWT Hansard mirror, [Bill 58 debate and committee status](https://hansard.opennwt.ca/bills/20-1/58/debate/) (bill referred to committee; report requested February 2027; committee meeting records).
+- OpenNWT Hansard mirror, [Bill 58 text as introduced 28 October 2026](https://hansard.opennwt.ca/bills/20-1/58/text/). This is not a government website; verify against official Legislative Assembly bill documents before relying on the text.
+- Elections NWT, [About Elections NWT — consensus government and no party-registration mechanism under the current Act](https://www.electionsnwt.ca/en/about-elections-nwt).
