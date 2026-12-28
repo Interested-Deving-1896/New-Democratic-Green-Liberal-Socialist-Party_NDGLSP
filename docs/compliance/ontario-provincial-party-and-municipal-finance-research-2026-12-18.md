@@ -175,3 +175,9 @@ The existing municipal-separation conclusion remains: provincial/federal politic
 - Elections Ontario, CFO Handbook for Political Parties (public version displayed as v2025-01): https://www.elections.on.ca/content/dam/NGW/sitecontent/Compliance%20Documentation/English/Political%20Parties/CFO%20Handbook%20for%20Political%20Parties.pdf
 
 **Currentness status:** statutory contribution framework and 2026 indexed amounts checked; handbook still displays v2025-01. Confirm current forms, name reservation and filing process with Elections Ontario before reliance.
+
+## 9. Current forms inventory and January 2026 guideline hierarchy — 28 December 2026
+
+See [Ontario Elections Ontario forms inventory](ontario-current-forms-inventory-2026-12-28.md). The Ontario Gazette, Volume 159, Issue 38 (19 September 2026), publishes Elections Ontario's *Election Finances Act Guidelines* effective January 2026 and says these replace previous Gazette guidelines. The publicly indexed Elections Ontario PDFs located in this check display P-3 v2023-11, P-4 v092024, and AR-10 v092024. The CFO Handbook remains displayed as v2025-01. Standalone P-1 and P-2 current form/version identifiers were not located in this check; that is not proof the forms are unavailable or withdrawn. Obtain current P-1/P-2 and written confirmation of all accepted form versions directly from Elections Ontario before any reliance.
+
+The 2026 guideline states that pre-registration membership acceptance is limited to memberships of $25 or less, read with EFA s. 30 membership-list and allocation requirements. This is not authority for broader pre-registration fundraising, contribution intake, expenses, or campaigning. No form completion, name reservation, petition collection, personal-data handling, appointment, account, contribution, registration, endorsement, advertising, or campaign activity was performed.
