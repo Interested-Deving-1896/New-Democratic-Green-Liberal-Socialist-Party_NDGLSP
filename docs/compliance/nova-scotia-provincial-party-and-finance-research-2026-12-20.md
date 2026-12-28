@@ -137,3 +137,9 @@ Sources:
 - Government of Nova Scotia, [26 February 2026 release](https://news.novascotia.ca/en/2026/02/26/amendments-modernize-electoral-process).
 - Nova Scotia Legislature, [Bill 205 official bill page](https://nslegislature.ca/legislative-business/bills-statutes/bills/assembly-65-session-1/bill-205) (automated access rejected in this check).
 - [Bill 205 full text and timeline on a page attributed to the Office of the Legislative Counsel](https://www.civicsproject.org/regions/nova-scotia/bill/65/1/205); independently confirm against the official enacted chapter and Royal Gazette.
+
+## 11. Bill 205 commencement and current-form reconciliation — 28 December 2026
+
+See [Nova Scotia Bill 205 commencement and registration-source reconciliation](nova-scotia-bill-205-commencement-reconciliation-2026-12-28.md). The official Royal Gazette Part I issue page identified 16 December 2026 as the current issue. The 2026 annual index lists only the Chéticamp-Margarees-Pleasant Bay by-election notice under the *Elections Act*; no Bill 205 clause 21 commencement proclamation was located. Clause 42(1) requires proclamation before clause 21 / proposed s. 139C takes effect, so its commencement remains unverified. The available 26 March 2025 Act consolidation predates Bill 205, and the Form 3 PDF displays footer 16/05; neither should be treated as a current authoritative application package without Elections Nova Scotia confirmation.
+
+This update does not authorize or perform any elector-register access, petition or membership data collection, application, appointment, account, contribution, endorsement, advertising, or campaign activity.
