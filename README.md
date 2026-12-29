@@ -81,6 +81,7 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `CONTRIBUTING.md` — contribution and review expectations.
 
 ## Status and safeguards
+- `docs/compliance/nl-current-statute-forms-reconciliation-2026-12-29.md` — 29 December reconciliation of the official House of Assembly *Elections Act, 1991*, three party-registration routes, Form 301/petition currency, CFO-before-application vs auditor-within-30-days statutory timing, 90-day audited assets/liabilities statement and annual/campaign reporting deadlines.
 
 - All constitutional, policy, registration, privacy, and finance materials are drafts.
 - Legal requirements, forms, thresholds, deadlines, eligibility rules, and jurisdictional powers must be checked against current official sources before action.
