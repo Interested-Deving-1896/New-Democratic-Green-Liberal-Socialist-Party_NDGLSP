@@ -116,3 +116,8 @@ A community project must be genuinely separate from a candidate campaign. If it 
 ## Status
 
 Research only. No party registration, candidate, endorsement, financial agent, campaign account, contribution, fundraising, advertising, personal-data collection, municipal slate, or Open Collective host has been selected or approved.
+
+
+## 7. Current consolidation and local-finance clarification — 29 December 2026
+
+See [Nunavut current consolidation and local finance refresh](nunavut-current-consolidation-and-local-finance-refresh-2026-12-29.md). The official *Nunavut Elections Act* consolidation is current to 22 September 2025 and includes 2024 c.11, effective that date. Elections Nunavut currently links its 2025 Guide for Financial Agents. Section 224.12(1) is located in Part VIII.1 (Municipal Elections, including municipal councils and DEAs) and disapplies financial-agent provisions for elections under that Part; it does not displace the territorial candidate financial-agent rules in Part VII. No separate territorial party registration/party-finance route was identified.
