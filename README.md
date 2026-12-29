@@ -81,6 +81,7 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `CONTRIBUTING.md` — contribution and review expectations.
 
 ## Status and safeguards
+- `docs/compliance/nunavut-current-consolidation-and-local-finance-refresh-2026-12-29.md` — 29 December check of the official *Nunavut Elections Act* consolidation current 22 September 2025, the 2025 Financial Agent Guide, the candidate-only territorial finance model, and s.224.12's Part VIII.1 local-election financial-agent exception.
 
 - All constitutional, policy, registration, privacy, and finance materials are drafts.
 - Legal requirements, forms, thresholds, deadlines, eligibility rules, and jurisdictional powers must be checked against current official sources before action.
