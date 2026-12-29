@@ -81,6 +81,7 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `CONTRIBUTING.md` — contribution and review expectations.
 
 ## Status and safeguards
+- `docs/compliance/nwt-bill-58-committee-status-2026-12-29.md` — 29 December status check: Bill 58 is in committee after second reading, report requested for first sitting day February 2027; as-introduced third-party sponsor regime is proposed only and does not create registered political parties.
 
 - All constitutional, policy, registration, privacy, and finance materials are drafts.
 - Legal requirements, forms, thresholds, deadlines, eligibility rules, and jurisdictional powers must be checked against current official sources before action.

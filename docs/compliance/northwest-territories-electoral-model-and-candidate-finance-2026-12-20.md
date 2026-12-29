@@ -133,3 +133,8 @@ Material proposed changes relevant to future research include:
 - OpenNWT Hansard mirror, [Bill 58 debate and committee status](https://hansard.opennwt.ca/bills/20-1/58/debate/) (bill referred to committee; report requested February 2027; committee meeting records).
 - OpenNWT Hansard mirror, [Bill 58 text as introduced 28 October 2026](https://hansard.opennwt.ca/bills/20-1/58/text/). This is not a government website; verify against official Legislative Assembly bill documents before relying on the text.
 - Elections NWT, [About Elections NWT — consensus government and no party-registration mechanism under the current Act](https://www.electionsnwt.ca/en/about-elections-nwt).
+
+
+## 7. Bill 58 legislative status — 29 December 2026
+
+See [NWT Bill 58 committee-status update](nwt-bill-58-committee-status-2026-12-29.md). Bill 58 received second reading and was referred to the Standing Committee on Procedures and Privileges on 29 October 2026, with a motion requesting a report on the first sitting day of February 2027. The Committee's 18 December agenda listed in-camera briefings on Bill 58 and an updated submission table; no public report or amended bill text was located by 29 December. The as-introduced bill proposes a registered third-party sponsor regime, but no registered political-party category or party-finance regime. Bill 58 remains proposed and does not change the current-law baseline.
