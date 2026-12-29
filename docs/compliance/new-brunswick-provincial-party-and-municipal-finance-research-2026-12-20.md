@@ -154,3 +154,30 @@ The enacted Bill 18 text confirms, among other changes:
 - Government of New Brunswick, [3 December 2026 announcement of proposed amendments](https://www.gnb.ca/en/news/n-b.2026.12.proposed-amendments-political-process-financing-act.html) (historical introduction announcement; not final enactment status).
 - New Brunswick, [Political Process Financing Act, chapter P-9.3](https://laws.gnb.ca/en/document/cs/p-9.3) (consolidated Act page; check for incorporation of Bill 18 amendments).
 
+
+
+## 10. Current Elections NB form and guide refresh — 29 December 2026
+
+The live Elections NB forms inventory was rechecked on 29 December 2026. It now lists:
+
+- **P 04 403 — Guide to Registration of a New Political Party**, revised **23 October 2026**;
+- **P 04 801 — Application for Registration of a New Political Party**, revised **2 July 2026**; and
+- the officer, official-representative, chief-agent, name-variation, and cancellation forms, whose displayed revision dates vary.
+
+This replaces the 2022 P 04 403 guide cited in the original research note as the current guide. The current 2026 guide confirms the s. 131(d) prerequisites: a convention-elected leader, district associations in at least 10 electoral districts, and an undertaking to present official candidates in at least 10 districts at the next general election. It explains that the district associations need not themselves be registered when the party applies, but their existence must be proven to the CEO's satisfaction. The application remains a leader-signed P 04 801 with the statutory party identity, officer, communications, and records information; additional affidavit-backed material is required for the s. 131(d) route.
+
+The current guide also states that the party's chief agent must be filed within ten days after registration and describes the chief-agent eligibility criteria. It says the official representative must appoint an accountant practising in New Brunswick as auditor within 60 days after registration, and notify the Supervisor within 30 days after the appointment. These are separate deadlines and roles; do not collapse them into one generic officer appointment.
+
+**Finance-law currency caution:** The live *Political Process Financing Act* consolidation page and Bill 18 enactment must be read together. The current consolidated page still displays pre-amendment wording in at least some places, including the general contributor eligibility text. Bill 18 received Royal Assent on 11 December 2026 and changes contributor residency, annual limits, non-election advertising and other provisions. The earlier blanket inference about commencement should not replace a provision-by-provision reading of the enacted Bill and transitional provisions. Obtain written Supervisor confirmation of the post-Bill-18 rules, especially treatment of contributions made before and after 11 December 2026 and the exact 2027 indexed limits, before any financial implementation.
+
+**No-action boundary:** This refresh is an inventory of public forms and guidance only. Do not create the ten associations, hold a leadership convention, solicit members, collect addresses, appoint statutory officers, submit P 04 801, accept dues or contributions, or begin campaign activity from this documentation.
+
+### Additional official sources checked 29 December 2026
+
+- Elections NB, [Forms — Political Registry Forms](https://www.electionsnb.ca/content/enb/en/resources/forms.html), including current P 04 403 and P 04 801 revision dates.
+- Elections NB, [Guide to Registration of a New Political Party — P 04 403 (2026-10-23)](https://www.gnb.ca/content/dam/enb/pdf/forms/p-04-403-guide-to-registration-of-a-new-political-party.pdf).
+- Elections NB, [Application for Registration of a New Political Party — P 04 801 (2026-07-02)](https://www.gnb.ca/content/dam/enb/pdf/forms/p-04-801-application-for-registration-new-political-party-2024-12-09.pdf).
+- New Brunswick, [*Elections Act*, R.S.N.B. 1973, c. E-3](https://laws.gnb.ca/en/document/cs/E-3).
+- New Brunswick, [*Political Process Financing Act*, c. P-9.3](https://laws.gnb.ca/en/document/cs/P-9.3) (consolidated text; verify incorporation of Bill 18).
+- Legislative Assembly of New Brunswick, [Bill 18 status and enacted text](https://www.legnb.ca/en/legislation/bills/61/3/18/an-act-to-amend-the-political-process-financi).
+
