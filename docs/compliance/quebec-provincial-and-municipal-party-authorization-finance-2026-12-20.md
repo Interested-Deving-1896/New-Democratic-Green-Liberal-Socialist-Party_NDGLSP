@@ -144,3 +144,25 @@ Open Collective must not be used as a fiscal host or pass-through for provincial
 ## Status
 
 Research only. No NDGLSP name reservation, provincial or municipal authorization, membership recruitment, signature collection, deposit, bylaws adoption, officer appointment, account, contribution, data collection, candidate endorsement, or Open Collective host has been selected or approved.
+
+
+## 7. Current 2026 codification and guide cross-check — 29 December 2026
+
+The official Élections Québec administrative codification of the *Election Act* and regulations is stated to be **in force on 1 July 2026**, updated **19 June 2026**. Its foreword says it incorporates S.Q. 2025, c. 15 (including provisions coming into force on 1 July 2026, with specified earlier commencement dates) and other amendments through the listed 2026 enactments. It also expressly says the authentic texts published by the Québec Official Publisher should be consulted when interpreting or applying the law. The 1 July 2026 codification is therefore a useful consolidated research baseline, not a substitute for the authentic legislation or a later amendment check.
+
+The live Élections Québec application guidance and June 2026 DGE-202.2 guide confirm the provincial authorization route and the data fields on support slips. At least 100 members must be qualified electors, hold valid membership cards, and sign support slips. The slips collect names, domiciliary addresses, membership-card details, signatures, and optional contact details requested to facilitate verification. The application and support-slip information becomes public information after authorization, except for members' telephone numbers and email addresses as described in the guide. This is a material disclosure risk, not a reason to place real member records in project systems.
+
+The 2026 law also makes the ongoing threshold explicit: an authorized provincial party must continuously have at least 100 qualified-elector members with valid membership cards and must provide, by 30 April each year, a list of the names and addresses of at least 100 qualifying members. The CEO may verify the information. The undertaking to present at least two candidates in every general election is a continuing authorization condition; the current Élections Québec guidance says the two-candidate requirement applies starting with the 2026 general elections.
+
+**Current forms inventory:** Élections Québec's live forms-and-guides page lists DGE-202 (provincial authorization application), DGE-202.1 (member support slips), DGE-202.2 (application instructions), and DGE-207 / DGE-207.2 (name reservation and procedure). The June 2026 DGE-202.2-VA guide is the current date-stamped application guide located in this check. Obtain the actual forms directly from Élections Québec and verify their current editions before any future reliance; this repository does not reproduce or complete them.
+
+**No-action boundary:** No name reservation, member recruitment, support-slip collection, membership-card issuance, data processing, authorization application, deposit, officer appointment, account, contribution, or election activity has occurred or is authorized by this refresh.
+
+### Additional official sources checked 29 December 2026
+
+- Élections Québec, [Obtaining the right to collect contributions or incur expenses](https://www.electionsquebec.qc.ca/en/understand/understanding-political-financing/obtaining-the-right-to-collect-contributions-or-incur-expenses/).
+- Élections Québec, [Forms and guides](https://www.electionsquebec.qc.ca/en/financing-expenses-and-contributions/forms-and-guides/).
+- Élections Québec, [Submitting an application for authorization of a provincial political party — DGE-202.2-VA (June 2026)](https://docs.electionsquebec.qc.ca/PRO/620c179c34550/DGE-202.2-VA.pdf).
+- Élections Québec, [*Election Act* and regulations — administrative codification in force 1 July 2026](https://docs.electionsquebec.qc.ca/PRO/69e8cf339f96a/DGE-700-VA.pdf).
+- Québec Official Publisher, [*Election Act*, CQLR c. E-3.3](https://www.legisquebec.gouv.qc.ca/en/document/cs/E-3.3).
+
