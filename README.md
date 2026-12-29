@@ -81,6 +81,7 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `CONTRIBUTING.md` — contribution and review expectations.
 
 ## Status and safeguards
+- `docs/compliance/pei-current-forms-and-statutory-currency-2026-12-29.md` — 29 December reconciliation of the *Election Act* (office consolidation current 29 May 2026), *Election Expenses Act* (office consolidation current 28 November 2019), January 2026 Table of Public Acts, Elections PEI forms/reporting guidance, 2026 indexed contribution limit and 2027 refresh requirement.
 
 - All constitutional, policy, registration, privacy, and finance materials are drafts.
 - Legal requirements, forms, thresholds, deadlines, eligibility rules, and jurisdictional powers must be checked against current official sources before action.

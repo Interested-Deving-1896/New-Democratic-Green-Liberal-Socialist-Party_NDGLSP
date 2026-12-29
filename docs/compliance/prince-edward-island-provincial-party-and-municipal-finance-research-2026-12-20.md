@@ -117,3 +117,8 @@ Open Collective may be evaluated as software for transparent, genuinely separate
 ## Status
 
 Research only. No NDGLSP legal name, jurisdiction, entity, officer, official agent, auditor, financial account, contribution policy, membership-fee policy, municipal structure, or Open Collective host has been selected or approved.
+
+
+## 7. Current forms and statutory currency — 29 December 2026
+
+See [PEI current forms and statutory currency](pei-current-forms-and-statutory-currency-2026-12-29.md). The linked *Election Act* office consolidation is current to 29 May 2026; the linked *Election Expenses Act* office consolidation remains current to 28 November 2019. The January 2026 Table of Public Acts (an unofficial legislative-history table, coverage through 1 January 2026) lists EEA amendments through 2019 c.27, but does not resolve enactments after 1 January 2026 or make the 2019 PDF an official current consolidation. Elections PEI's live pages confirm the 2026 $3,400 per-party contribution limit, annual contribution reporting by 31 May, and post-election reporting within 120 days after Determination Day. The new-party application and report workbooks are currently linked but their version dates were not visible in the inspected materials. Do not reuse 2026 indexed limits in 2027.
