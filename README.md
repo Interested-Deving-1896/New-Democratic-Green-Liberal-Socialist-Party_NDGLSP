@@ -81,7 +81,7 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `CONTRIBUTING.md` — contribution and review expectations.
 
 ## Status and safeguards
-- `docs/compliance/manitoba-current-forms-and-statute-reconciliation-2026-12-29.md` — 29 December check of the official bilingual Act PDF currency through 23 November, later unofficial HTML snapshot, current Elections Manitoba party-form inventory, and apparent conflict between amended EFA s. 6 and the still-linked 2022 Form 906B; do not use that form without direct regulator confirmation.
+- `docs/compliance/manitoba-current-forms-and-statute-reconciliation-2026-12-29.md` — 29 December check of the official bilingual Act PDF currency through 28 November, later unofficial HTML snapshot, current Elections Manitoba party-form inventory, and apparent conflict between amended EFA s. 6 and the still-linked 2022 Form 906B; do not use that form without direct regulator confirmation.
 
 - All constitutional, policy, registration, privacy, and finance materials are drafts.
 - Legal requirements, forms, thresholds, deadlines, eligibility rules, and jurisdictional powers must be checked against current official sources before action.
