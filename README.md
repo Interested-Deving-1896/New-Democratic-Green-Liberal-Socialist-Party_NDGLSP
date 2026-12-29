@@ -81,6 +81,7 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `CONTRIBUTING.md` — contribution and review expectations.
 
 ## Status and safeguards
+- `docs/compliance/yukon-current-statute-and-finance-refresh-2026-12-29.md` — 29 December check of the Legislative Counsel Office consolidation (amendments through 2023), the 100-member registration requirement and CEO meeting process, 31 March annual return, 90-day election return, and latest 2025 reports.
 
 - All constitutional, policy, registration, privacy, and finance materials are drafts.
 - Legal requirements, forms, thresholds, deadlines, eligibility rules, and jurisdictional powers must be checked against current official sources before action.
