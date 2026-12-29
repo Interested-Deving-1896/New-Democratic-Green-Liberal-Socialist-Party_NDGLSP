@@ -144,3 +144,8 @@ Open Collective may be evaluated only for genuinely separate non-election commun
 ## Status
 
 Research only. No NDGLSP name, legal entity, petition, registration, CFO, auditor, bank account, contribution/dues policy, municipal branch, candidate, or Open Collective host has been selected or approved.
+
+
+## 7. Current statute and forms reconciliation — 29 December 2026
+
+See [Newfoundland and Labrador current statute and forms reconciliation](nl-current-statute-forms-reconciliation-2026-12-29.md). The House of Assembly now exposes the *Elections Act, 1991* as an official online version with amendment history through 2019 c. P-44.01, s. 35, superseding reliance on the earlier point-in-time copy ending 2 February 2025. Section 278(2) contains three registration routes (12 candidates in the prior general election, 12 candidates after a general-election writ, or a 1,000-elector petition outside the campaign period); s. 278(4) specifies the application contents and a 90-day assets/liabilities statement. A material timing clarification remains: s. 298(1) requires the CFO before application, s. 278(4)(f) requires auditor details in the application, but s. 302(1) gives a registered party 30 days after registration to appoint a qualified auditor. Elections NL's webpage says both CFO and auditor should be appointed before registration. Obtain written CEO confirmation rather than inferring the process. Current Form 301/petition PDFs are linked but no version dates were visible. Annual statements are due 1 April and campaign statements within four months after polling day.
