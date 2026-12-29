@@ -171,3 +171,8 @@ The bilingual PDF and online HTML have different currency cut-offs: the PDF foot
 - Elections Manitoba, Contributions: https://www.electionsmanitoba.ca/En/Political_Participation/Making_Political_Contribution
 
 **Currentness status:** current online statutory text and Elections Manitoba guidance checked. The Manitoba Laws HTML version is expressly unofficial; confirm the bilingual PDF and current prescribed forms before operational reliance.
+
+
+## 9. Current forms and statutory reconciliation — 29 December 2026
+
+See [Manitoba current forms and statutory reconciliation](manitoba-current-forms-and-statute-reconciliation-2026-12-29.md). The official bilingual PDF of *The Election Financing Act* is current from 1 January through 23 November 2026, while the later Manitoba Laws HTML snapshot is expressly unofficial and reports a 25 December 2026 currency date. More importantly, the live Elections Manitoba Forms and Guides page lists Form 906B, but the linked PDF is marked 2022 and its signer declaration appears to use the pre-amendment “eligible voter in the most recent general election” test. Current s. 6 instead requires signers whose names are included in the register of voters. Do not use the linked 2022 form without direct written confirmation and an updated prescribed form from Elections Manitoba. No signatures, elector data, forms or filings were collected or submitted.
