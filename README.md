@@ -81,6 +81,8 @@ Not every province uses every tier or permits a party-branded organization at ev
 - `CONTRIBUTING.md` — contribution and review expectations.
 
 ## Status and safeguards
+- `docs/compliance/new-brunswick-provincial-party-and-municipal-finance-research-2026-12-20.md` — 29 December refresh of Elections NB's current P 04 403 (23 October 2026) and P 04 801 (2 July 2026), party-registration prerequisites and officer deadlines; flags that the live PPFA consolidation still needs provision-by-provision reconciliation with enacted Bill 18.
+- `docs/compliance/quebec-provincial-and-municipal-party-authorization-finance-2026-12-20.md` — 29 December cross-check of the 1 July 2026 *Election Act* codification, June 2026 DGE-202.2 guide, current forms inventory, public member-data disclosures, and continuing 100-member/30 April list requirements.
 - `docs/compliance/manitoba-current-forms-and-statute-reconciliation-2026-12-29.md` — 29 December check of the official bilingual Act PDF currency through 28 November, later unofficial HTML snapshot, current Elections Manitoba party-form inventory, and apparent conflict between amended EFA s. 6 and the still-linked 2022 Form 906B; do not use that form without direct regulator confirmation.
 
 - All constitutional, policy, registration, privacy, and finance materials are drafts.
