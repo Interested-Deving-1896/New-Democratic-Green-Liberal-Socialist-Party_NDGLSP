@@ -18,11 +18,15 @@ The same live page states that an applicant must be incorporated under one of th
 
 The current name-reservation page lists the words “democratic”, “green”, and “liberal” among words a proposed party name cannot include. All three appear in the NDGLSP working name. However, Elections Alberta's party-registration and legislation pages expressly warn that linked pages and guides may be outdated while being updated after Bills 54, 14 and 23. Treat this as a **high-priority unresolved regulator-screening risk**, not a final legal conclusion. The live page describes a six-month initial reservation and possible extensions, but no name reservation is requested or made here.
 
-### Bill 44 — enacted, but commencement must be resolved by provision
+### Bill 44 — enacted commencement: electoral amendments effective on Royal Assent
 
-The Legislative Assembly dashboard records Bill 44, *Justice, Public Safety and Information Statutes Amendment Act, 2026*, as SA 2026, c. 21, receiving Royal Assent on 3 December 2026. The dashboard's commencement field reads **“on Proclamation, with exceptions.”** Alberta's public information page describes amendments concerning access to the list of electors by registered parties, stronger protection and breach notification, and related consequences. The Fall 2026 fact sheet describes proposed changes including party eligibility conditions for access, refundable security deposits, restrictions on unauthorized use/disclosure and out-of-Alberta storage, and increased penalties.
+The Legislative Assembly dashboard records Bill 44, *Justice, Public Safety and Information Statutes Amendment Act, 2026*, as SA 2026, c. 21, receiving Royal Assent on 3 December 2026. Its status field reads **“on Proclamation, with exceptions.”** That summary must be read with the enacted bill text and the *Interpretation Act*, not as meaning every section waits for proclamation.
 
-Because the Assembly dashboard records proclamation commencement with exceptions, this note does **not** assume every Bill 44 provision became operative on Royal Assent. The exact commencement date and section-by-section effect must be checked against the enacted chapter, applicable proclamation(s), and current consolidated *Election Act* / EFCDA text. Do not use, request, copy, store, or process an Alberta elector list. The fact sheet is explanatory material and is not a substitute for the enacted law.
+The official Bill 44 text identifies **section 4** as amendments to the *Election Act* and **section 5** as amendments to the *Election Finances and Contributions Disclosure Act* (EFCDA). Those two sections contain no separate delayed-commencement clause. Under *Interpretation Act* s. 4(1), where an Act or portion has no other commencement date provided in the Act, its commencement date is the date of assent. On that statutory reading, the electoral-list amendments in Bill 44 ss. 4–5 took effect on **3 December 2026**. This is a source-based commencement analysis, not legal advice; confirm the current consolidated *Election Act* and EFCDA text and any implementation directions with Elections Alberta before reliance.
+
+The Alberta Government's proclamation list, updated **18 December 2026**, separately records **ss. 14 and 18, except subsections (2) and (4),** as proclaimed for **1 January 2027**, amending the *Provincial Administrative Penalties Act* and *Traffic Safety Act*. Those are not the electoral-list amendments in ss. 4–5. Other Bill 44 provisions that expressly require proclamation must be tracked separately; do not infer that they are operative merely because the Act received Royal Assent.
+
+The Bill 44 electoral amendments introduce an “eligible registered political party” test for access to elector lists, a $100,000 party deposit and $2,000 candidate/MLA deposits, restrictions on elector-list and record use/storage, breach-related duties, and increased penalties for wilful misuse. These provisions create no authority for NDGLSP to request or use elector data. Do not use, request, copy, store, or process an Alberta elector list. The government's fact sheet is explanatory material; the enacted text and applicable law control.
 
 ### Finance and reporting currentness
 
@@ -40,6 +44,9 @@ The current public reporting page states quarterly contribution reports are due 
 - Elections Alberta, [Quarterly Financial Disclosure](https://efpublic.elections.ab.ca/efEvents.cfm?MID=FE_Q).
 - Alberta, [Bill 44 status and information](https://www.alberta.ca/protecting-personal-information-and-public-safety).
 - Alberta, [Bill 44 fact sheet](https://www.alberta.ca/system/files/justice-public-safety-and-information-statutes-amendment-act-fact-sheet.pdf).
+- Legislative Assembly of Alberta, [Bill 44 text (official PDF)](https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-044.pdf) (ss. 4–5; compare express commencement clauses elsewhere in the bill).
+- Alberta, [Proclamations](https://www.alberta.ca/proclamations) (updated 18 December 2026; ss. 14 and 18, with exceptions, proclaimed for 1 January 2027).
+- Alberta *Interpretation Act*, RSA 2000, c. I-8, s. 4(1) (default commencement on assent where no other date is provided).
 - Legislative Assembly of Alberta, [Bill 44 dashboard — SA 2026, c. 21](https://www.assembly.ab.ca/assembly-business/assembly-dashboard?anchor=g12094&billinfoid=12094&legl=24&sectionb=d12094&session=4).
 - Elections Alberta, [Registered Parties Must Be Incorporated by January 1, 2026](https://www.elections.ab.ca/resources/media/news-releases/registered-parties-must-be-incorporated-by-jan-1-2026/).
 
@@ -94,7 +101,7 @@ The official CEO communique states that a party must not leave the Chief Officia
 
 ## 3. Outstanding verification work
 
-1. Alberta: reconcile Bill 44 section-by-section against its commencement clause, proclamations, and current consolidated statutes; do not infer commencement from Royal Assent alone.
+1. Alberta: confirm the current consolidated *Election Act* / EFCDA text and Elections Alberta implementation guidance after Bill 44 ss. 4–5 took effect on Royal Assent; separately track provisions that expressly await proclamation.
 2. Alberta: obtain written Elections Alberta confirmation of the exact NDGLSP name/abbreviation screening and current name rules before any branding reservation or legal step.
 3. Alberta: obtain current confirmation of petition count, form versions, contribution eligibility/limits, dues, transfers, reporting, audits, and nil-return rules after Bills 54, 14, 23, and 44.
 4. Saskatchewan: obtain confirmation that the linked E-509/E-510/E-511/E-512 2020 editions remain the prescribed current forms and that the E-509 submission window remains accurate under current law.
